@@ -1,0 +1,14 @@
+{
+  "removed_from_workspace": [
+    "CV_officical.pdf",
+    "jd.docx",
+    "jd2.docx",
+    "jd3.docx",
+    "~$jd.docx",
+    "docker-compose.yml",
+    "alembic/.gitkeep",
+    "storage/.gitkeep"
+  ],
+  "local_backup_directory": "MatchingCVandJD_cleanup_20261215",
+  "note": "Backup is outside the repository in the local temporary directory."
+}

@@ -1,122 +1,69 @@
 # CV–JD Matching
 
-Hệ thống tải CV, trích xuất thông tin có cấu trúc và đánh giá mức độ phù hợp với Job Description (JD). Mục tiêu MVP là tạo kết quả **có thể giải thích được**: điểm tổng, từng tiêu chí đóng góp, kỹ năng khớp/thiếu và bằng chứng được trích từ CV.
+Ứng dụng FastAPI trích xuất CV/JD và tính điểm phù hợp có kèm bằng chứng. Nhận TXT, DOCX và PDF có lớp văn bản; chưa có OCR. Matcher hiện tại: **2.0.0**. Dữ liệu và kết quả đánh giá cũ nằm trong `evaluation_results/legacy_pre_v2/`, không dùng làm ground truth cho phiên bản mới.
 
-## Phạm vi MVP
+## Cài và chạy
 
-- Nhận CV/JD bằng text dán trực tiếp, TXT hoặc PDF có lớp text; hiển thị raw text trước khi phân tích.
-- Trích xuất hồ sơ chuẩn hoá: thông tin cơ bản, kỹ năng, kinh nghiệm, học vấn, chứng chỉ, ngôn ngữ.
-- Phân tích yêu cầu JD và phân loại bắt buộc/ưu tiên.
-- Tính điểm theo các nhóm kỹ năng, kinh nghiệm, học vấn/ngôn ngữ; trả về lý do và các kỹ năng còn thiếu.
-- Lưu hồ sơ, tệp gốc (cục bộ ở môi trường phát triển) và kết quả phân tích.
-
-MVP **không** tự động loại ứng viên, không suy luận thuộc tính nhạy cảm (tuổi, giới tính, dân tộc, tôn giáo, tình trạng hôn nhân...) và luôn coi điểm số là công cụ hỗ trợ người tuyển dụng.
-
-## Kiến trúc
-
-```text
-Client / Admin UI
-       │ HTTP
-       ▼
-FastAPI routers ──► application services ──► domain (CV, JD, scoring)
-       │                       │                    │
-       │                       ▼                    ▼
-       └────────────► adapters: parser, OCR, NLP/LLM, repository
-                                           │
-                                      PostgreSQL / Object storage
-```
-
-Luồng xử lý MVP: `upload/dán text → kiểm tra tệp → trích raw text → hiển thị text → chuẩn hoá schema → phân tích JD → matching → trả kết quả`. Chỉ nhận TXT, Word `.docx` và PDF có lớp text; PDF scan/ảnh không được trích text trong MVP vì không dùng OCR.
-
-## Cấu trúc thư mục
-
-```text
-.
-├── app/
-│   ├── api/                 # HTTP routers, request/response schemas, dependency injection
-│   ├── application/         # Use-cases: ingest CV, parse JD, run matching
-│   ├── core/                # Settings, logging, security, exception handlers
-│   ├── domain/              # Entity/value objects, interfaces, scoring thuần nghiệp vụ
-│   ├── infrastructure/      # SQLAlchemy, storage, parser PDF/DOCX, OCR, LLM clients
-│   ├── workers/             # Background jobs khi xử lý tệp lớn
-│   └── main.py              # FastAPI application factory
-├── tests/                   # unit / integration / e2e tests, không dùng dữ liệu CV thật
-├── alembic/                 # Database migrations
-├── docs/                    # Roadmap, kiến trúc, API contract, quyết định kỹ thuật
-├── scripts/                 # Seed dữ liệu giả, tác vụ phát triển lặp lại được
-├── pyproject.toml           # Dependencies, tooling và cấu hình Python
-├── docker-compose.yml       # API + PostgreSQL (và Redis khi bật worker)
-└── README.md
-```
-
-## Công nghệ đề xuất
-
-| Nhu cầu | Lựa chọn MVP | Lý do |
-| --- | --- | --- |
-| API | FastAPI + Pydantic | Type-safe, có OpenAPI sẵn |
-| DB | PostgreSQL + SQLAlchemy + Alembic | Dữ liệu quan hệ, truy vết phiên bản kết quả |
-| Đọc tài liệu | PyMuPDF | Trích text từ digital PDF |
-| OCR (sau MVP) | Tesseract/pytesseract | Cần thiết nếu muốn ảnh/PDF scan → text |
-| NLP | Token hóa Unicode + TF-IDF cosine + RapidFuzz; spaCy cho mở rộng | Chuẩn hoá và so khớp có giải thích được |
-| Semantic matching (giai đoạn 2) | sentence-transformers | Bổ sung ngữ nghĩa, không thay thế luật |
-| Queue (khi cần) | Redis + Celery | Tách OCR/LLM dài khỏi request HTTP |
-| Test/quality | pytest, ruff, mypy | Giữ chất lượng khi mở rộng |
-
-Không nên gọi LLM trực tiếp trong router. Nếu dùng LLM, chỉ dùng ở adapter để tạo cấu trúc theo JSON Schema, lưu prompt/model/version và luôn có đường fallback dựa trên rule.
-
-## Khởi động
-
-Xem hướng dẫn từng bước ở mục [Cách chạy project](#cách-chạy-project) cuối README.
-
-## Nguyên tắc scoring
-
-Điểm nền lấy JD làm trung tâm: mô tả công việc 40%, kỹ năng ứng viên 35%, số năm kinh nghiệm 15% và học vấn 10%. Chỉ các tiêu chí JD có dữ liệu mới được tính và trọng số còn lại được chuẩn hoá. Kỹ năng bắt buộc được tính gấp đôi kỹ năng ưu tiên trong điểm kỹ năng. Kỹ năng JD xuất hiện trong phần dự án của CV tạo điểm cộng tối đa 10 điểm; kỹ năng bắt buộc thiếu được cảnh báo, không tự động loại ứng viên. Mỗi kết quả có bằng chứng từ CV/JD và phiên bản thuật toán để kiểm tra lại.
-
-## Bảo mật & dữ liệu cá nhân
-
-- CV là PII: mã hoá khi lưu, dùng URL tải lên có thời hạn, RBAC và audit log cho thao tác xem/tải xuống.
-- Không commit CV/JD thật, token API hoặc file `.env`.
-- Đặt thời hạn xoá tệp, hỗ trợ xoá ứng viên theo yêu cầu và chỉ lưu tối thiểu dữ liệu cần thiết.
-- Kiểm thử với dữ liệu tổng hợp/đã ẩn danh.
-
-Chi tiết triển khai theo giai đoạn ở [docs/MVP_ROADMAP.md](docs/MVP_ROADMAP.md) và các quyết định kiến trúc ở [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
-
-## Cách chạy project
-
-Yêu cầu **Python 3.11 trở lên**. Mở PowerShell tại thư mục gốc của project (thư mục chứa `pyproject.toml`), rồi chạy:
+Python 3.11 trở lên. Từ thư mục gốc:
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -e ".[dev]"
-.\.venv\Scripts\python.exe -m uvicorn app.main:app --reload
+.venv/Scripts/python.exe -m pip install -e ".[dev,semantic]"
+.venv/Scripts/python.exe -m uvicorn app.main:app --reload
 ```
 
-Sau khi server khởi động, mở:
+Mở http://127.0.0.1:8000 để dùng giao diện; `/docs` để xem hợp đồng API. Nếu chỉ chạy matcher theo luật, có thể cài `.[dev]`; SBERT là baseline tùy chọn, khác với tầng semantic theo từ điển/TF-IDF của matcher.
 
-- Giao diện: <http://127.0.0.1:8000/>
-- Tài liệu API (Swagger): <http://127.0.0.1:8000/docs>
-- Kiểm tra server: <http://127.0.0.1:8000/health> (trả về `{"status":"ok"}`)
-
-Trên giao diện, dán nội dung CV và JD, hoặc tải hai tệp TXT, DOCX hay PDF có lớp text (tối đa 10 MB mỗi tệp). Nếu tải tệp, bấm **Trích xuất văn bản** trước và kiểm tra/chỉnh sửa nội dung trong hai ô nhập. Sau đó bấm **Trích xuất thông tin** để xem dữ liệu CV/JD, rồi bấm **Đánh giá phù hợp** để xem từng nhiệm vụ JD có bằng chứng nào trong CV, bốn tiêu chí chính, điểm cộng dự án và nguồn tính điểm. Có thể dùng `tests/textcv.txt` và `tests/testjd.txt` để thử. Tiêu chí JD không có dữ liệu được hiển thị `N/A` và trọng số được phân bổ lại cho các tiêu chí còn lại.
-
-Phiên bản hiện tại chạy trực tiếp, không cần tạo `.env` hoặc khởi động PostgreSQL. Dừng server bằng `Ctrl+C`. Muốn chạy kiểm thử:
+SBERT dùng `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`. Cần tải model một lần trên máy có mạng; khi đánh giá chỉ đọc cache cục bộ:
 
 ```powershell
-.\.venv\Scripts\python.exe -m pytest
+.venv/Scripts/python.exe -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2')"
 ```
 
-### Matching và cách tính điểm
+Các endpoint chính: `/health`, `/api/extract-text`, `/api/extract-information`, `/api/match`, `/api/match-batch`, `/api/dataset-presets`, `/api/translate-texts`. Giới hạn upload 10 MiB/tệp, batch tối đa 100 CV. Chức năng dịch có thể gửi văn bản đến dịch vụ dịch bên ngoài; quá trình tái lập thực nghiệm không gọi chức năng này. Ứng dụng hiện không có tầng lưu cơ sở dữ liệu hay hàng đợi tác vụ.
 
-Nút **Đánh giá phù hợp** gọi `POST /api/match` với JSON `{"cv_text":"...","jd_text":"..."}`. API trích xuất lại CV/JD từ văn bản hiện tại rồi trả về `matched_skills`, `missing_required_skills`, `scores`, `overall_score` và bằng chứng nguồn. Có thể thử trực tiếp trong Swagger ở `/docs`.
+## Kiểm tra và tái lập
 
-- Skill: khớp `exact` (100%), `normalized` bằng alias, TF-IDF cosine hoặc RapidFuzz (tối đa 95%), rồi `semantic` theo mapping có kiểm soát (80%). Một skill CV chỉ được gán cho một yêu cầu JD; yêu cầu bắt buộc có trọng số gấp đôi yêu cầu ưu tiên. Hai lựa chọn nối bằng “or/hoặc” được tính là một yêu cầu.
-- Mô tả công việc: mỗi nhiệm vụ JD được so với các câu trong **Experience** và **Projects** của CV bằng kỹ năng được nhận diện, hành động tương ứng và TF-IDF cosine. Có bằng chứng trực tiếp thì hiện *Phù hợp rõ*; có kinh nghiệm cùng công nghệ hoặc công việc liên quan thì hiện *Phù hợp một phần*; chưa có bằng chứng thì hiện *Chưa có bằng chứng*. Điểm mục này là trung bình điểm các nhiệm vụ JD; từng nhiệm vụ hiển thị câu CV làm bằng chứng. Kỹ năng cụ thể chưa được chứng minh không được coi là đã có chỉ vì CV nhắc đến lĩnh vực rộng hơn.
-- Experience: `min(số năm CV / số năm JD, 1) × 100`; các khoảng thời gian làm việc trùng nhau chỉ được tính một lần. JD không nêu số năm hoặc CV có kinh nghiệm nhưng không thể định lượng thì hiển thị N/A.
-- Education: so học vị tối thiểu và ngành học (kể cả alias tiếng Việt/Anh); JD không có yêu cầu tương ứng thì N/A.
-- Project relevance: số yêu cầu skill JD xuất hiện trong **Projects** của CV chia cho tổng số yêu cầu skill JD; chỉ tạo điểm cộng, không lấy skill từ phần khác của CV.
+```powershell
+.venv/Scripts/python.exe -m scripts.reproduce_all
+```
 
-`base_score` được tính từ Mô tả công việc 40%, Skill 35%, Experience 15% và Education 10%; tiêu chí N/A được bỏ qua rồi chuẩn hoá lại trọng số còn lại. Kỹ năng JD có bằng chứng trong mục Projects của CV tạo **điểm cộng tối đa 10 điểm**: `project_bonus_points = 10 × số kỹ năng JD có trong Projects / tổng số kỹ năng JD`. `overall_score = min(100, base_score + project_bonus_points)`; không có dự án phù hợp thì không bị trừ điểm. `project_relevance` vẫn là tỷ lệ tham khảo, không có trọng số trong điểm nền. Các skill bắt buộc còn thiếu luôn hiện cảnh báo; điểm số không tự động loại ứng viên. Taxonomy và ánh xạ semantic nằm trong `app/data/skill_taxonomy.json` để có thể kiểm tra/chỉnh sửa.
+Lệnh trên chạy pytest, Ruff, rồi toàn bộ thực nghiệm. Hoặc chỉ chạy thực nghiệm:
 
-Nhiệm vụ trong mô tả công việc có điểm riêng; dự án cũng có thể là bằng chứng cho nhiệm vụ và vẫn chỉ cộng thưởng kỹ năng dự án theo công thức trên. Yêu cầu về động lực, cách làm việc, dự án/cuộc thi và công cụ AI hỗ trợ lập trình được ghi nhận theo **bằng chứng cụ thể** hoặc **cần xác minh thêm**, không đưa vào điểm số vì CV không thể chứng minh đầy đủ phẩm chất. Ví dụ, chỉ ghi nhận công cụ AI hỗ trợ lập trình khi CV nêu Copilot/Cursor hoặc nêu rõ ChatGPT/Claude được dùng để viết mã. Bộ so khớp nhiệm vụ hiện dùng quy tắc, taxonomy và TF-IDF cosine; chưa dùng embedding và vẫn cần người đọc xác minh ngữ cảnh.
+```powershell
+.venv/Scripts/python.exe -m scripts.reproduce
+```
 
-**NLP đang sử dụng:** văn bản CV/JD được tách mục; các cụm skill được chuẩn hóa Unicode và tách token (giữ nguyên `C#`, `C++`). Khi matching tên skill, hệ thống tạo hai vector TF-IDF: một theo token, một theo n-gram ký tự dài 3–4; lấy điểm cosine cao hơn. Với `tf = 1 + log(số lần xuất hiện)` và `idf = log((N + 1)/(df + 1)) + 1`, điểm cosine từ `0` đến `1` được dùng cho tầng normalized khi đạt ngưỡng `0.82`. API trả `cosine_similarity` và `match_method` cho từng cặp để kiểm tra. TF-IDF cosine đo mức giống **từ vựng**, không phải độ gần nghĩa đã học từ dữ liệu; ví dụ `Relational Database` ↔ `PostgreSQL` vẫn do taxonomy semantic quyết định. Dự án chưa tải/chạy mô hình embedding huấn luyện sẵn, nên có thể chạy offline. Tách token tiếng Việt hiện dựa trên ranh giới ký tự/khoảng trắng, chưa dùng mô hình tách từ tiếng Việt.
+Đầu ra: `evaluation_results/v2/run_status.json` và các thư mục `development/`, `holdout/`. Seed mặc định 7; 2.000 lần bootstrap; ngày quy chiếu kinh nghiệm cố định **2026-11-22** để so sánh lặp lại được. JSON ghi cấu hình, SHA-256 mã nguồn/dữ liệu/nhãn và phiên bản thư viện chính.
+
+**Mã thoát 2 nghĩa là đánh giá chưa đầy đủ** (ví dụ thiếu nhãn thật hoặc 20 CV giữ riêng). Dùng `--allow-pending` khi chỉ cần chạy chẩn đoán: mã thoát 0 nhưng `official_results_complete` vẫn là `false`. `--skip-sbert` cũng làm kết quả chính thức chưa đầy đủ. Không suy luận chất lượng xếp hạng từ điểm hệ thống tự cho.
+
+## Dữ liệu và nhãn
+
+Tập phát triển hiện có 4 JD × 20 CV. Các mẫu khớp đúng tên và hash dữ liệu hiện tại được tạo trong `labeling_kit/current_dataset/`; mẫu cũ ở gốc ZIP có một số tên khác dữ liệu hiện tại, nên không nhập trực tiếp theo thứ tự dòng.
+
+- `rater_1_labels.csv`, `rater_2_labels.csv`: hai người chấm độc lập 80 CV, điền `score_1_5`, `reviewer`, `source=human` và ghi chú căn cứ.
+- `evidence_rater_1.csv`, `evidence_rater_2.csv`: kiểm tra cùng 32 bằng chứng đã đóng băng, điền `verdict=dung|mot_phan|sai`, người chấm và nguồn.
+- `extraction_ground_truth.jsonl`: nhập đáp án trích xuất độc lập từ CV gốc cho tối thiểu 50 CV. Không sao chép đầu ra parser làm đáp án.
+- `labeling_kit/current_dataset/AI_evidence_review_NOT_HUMAN.csv`: nhận xét AI cho 32 đoạn trích, có nhãn gợi ý và lý do; chưa xác minh lại CV gốc và không phải hai người chấm độc lập.
+- `evaluation_results/v2/development/automated_suggestions_NOT_HUMAN.csv`: gợi ý tự động 80 điểm theo nhóm điểm matcher. Đây là đầu ra của hệ thống, chưa phải nhãn kiểm chứng hoặc chấm độc lập bằng AI.
+
+Không ghi AI thành người chấm. Script không tự điền các cột nhãn người và không ghi đè mẫu đã có. Các nhãn trống, sai hash, trùng khóa, hai mã người chấm giống nhau hoặc nguồn tự động đều bị chặn. Xem [quy trình đánh giá](docs/EVALUATION_PROTOCOL.md) và [hướng dẫn phiếu](labeling_kit/HUONG_DAN.md).
+
+## Tập giữ riêng bổ sung sau
+
+Tạo `CV_JD_Holdout/` với tổng đúng 20 CV mới. Mỗi thư mục JD có đúng một tệp JD và thư mục `CVs/`, cùng cấu trúc tập phát triển. Có thể dùng lại 4 JD và thêm 5 CV mới cho mỗi JD. Các CV trùng nội dung chuẩn hóa với tập phát triển bị từ chối dù đổi tên. Bộ nhãn riêng được tạo trong `labeling_kit/holdout/`; không trộn hai tập. Khóa cấu hình trước khi xem kết quả giữ riêng; thay đổi sau đó phải báo cáo là thí nghiệm mới. Kiểm tra trùng lặp theo hash không thay thế rà soát CV gần trùng hoặc cùng mẫu sinh.
+
+## Thay đổi thuật toán và thực nghiệm
+
+Matcher xét phủ định theo mệnh đề, hạ mức bằng chứng chỉ học/tiếp xúc, nhận dạng một số cách viết tiếng Việt không dấu và tách một số nhiệm vụ ghép. Đây là luật có phạm vi hữu hạn, chưa phải bộ phân tích ngữ nghĩa tiếng Việt tổng quát. Điểm mạnh yêu cầu đủ các nhiệm vụ con. Mỗi kết quả giữ nguyên câu bằng chứng để kiểm tra.
+
+Cấu hình mặc định: trọng số Job Fit/kỹ năng/kinh nghiệm/học vấn 40/35/15/10, ngưỡng nhiệm vụ 30/80, điểm thưởng dự án tối đa 10; các giá trị khác trong `scoring_config.py`. Các giá trị này là giả thuyết thiết kế, chưa được chứng minh tối ưu. Pipeline chạy ablation 7 thành phần và nhiều cấu hình độ nhạy: ngưỡng cosine/fuzzy, độ tin cậy alias/semantic/chuẩn hóa, trọng số, ngưỡng nhiệm vụ và điểm thưởng.
+
+Ba baseline keyword, TF-IDF toàn văn và SBERT dùng cùng tập CV/JD. Spearman, Kendall, nDCG@5, Precision@5, đồng thuận, khoảng tin cậy và sai số chỉ sinh khi có nhãn hợp lệ. Bootstrap lấy mẫu theo JD, xử lý hòa điểm để tránh ưu tiên tên tệp. Với 4 JD, suy rộng và kiểm định có giới hạn lớn.
+
+Bộ `tests/data/challenge_cases.json` gồm 40 ca phát triển được viết để kiểm tra hành vi và dùng khi sửa luật. Kết quả 40/40 không phải độ chính xác tuyển dụng và không thay thế tập giữ riêng.
+
+## Trạng thái
+
+114 kiểm thử đạt; Ruff đạt ở lần kiểm tra ngày 15/12/2026. Thực nghiệm kỹ thuật trên 80 CV và 40 ca thử thách đã chạy. Đánh giá chính thức còn thiếu phiếu người chấm, đáp án trích xuất độc lập và 20 CV giữ riêng. Không có cơ sở bảo đảm điểm báo cáo 8,5–10/10 trước khi hoàn tất các bằng chứng này và cập nhật lại báo cáo.

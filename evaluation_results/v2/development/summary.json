@@ -1,0 +1,21 @@
+{
+  "split": "development",
+  "n_cvs": 80,
+  "n_jds": 4,
+  "as_of": "2026-11-22",
+  "pending": {
+    "human_ratings": "Human annotations require source=human and reviewer ID",
+    "extraction_ground_truth": "Need >= 50 independent extraction labels; have 0",
+    "evidence_review": "Missing/invalid evidence verdict: ('E32',)"
+  },
+  "ranking": null,
+  "extraction": null,
+  "human_evidence": null,
+  "baseline_sbert": "complete",
+  "development_challenges": {
+    "n": 40,
+    "passed": 40,
+    "label_source": "authored_not_human"
+  },
+  "complete": false
+}

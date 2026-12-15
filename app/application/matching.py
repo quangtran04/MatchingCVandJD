@@ -3,14 +3,17 @@
 from __future__ import annotations
 
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import UTC, date, datetime
+from math import isfinite
 
+from app.application.evidence_context import affirmative_text
 from app.application.job_alignment import compare_job_description
 from app.application.requirement_evidence import (
     compare_other_requirements,
     extra_kind,
 )
+from app.application.scoring_config import SkillTuning
 from app.application.skill_matching import (
     assign_skills,
     match_tier,
@@ -19,6 +22,7 @@ from app.application.skill_matching import (
     skills_from_lines,
     taxonomy,
 )
+
 
 @dataclass(frozen=True)
 class MatchConfig:
@@ -30,6 +34,24 @@ class MatchConfig:
     enable_dynamic_weights: bool = True
     enable_project_bonus: bool = True
     weights: dict[str, float] | None = None
+    tuning: SkillTuning = field(default_factory=SkillTuning)
+    partial_threshold: float = 30.0
+    strong_threshold: float = 80.0
+    project_bonus_max: float = 10.0
+    enable_context: bool = True
+    enable_atomic_tasks: bool = True
+
+    def __post_init__(self):
+        if not 0 <= self.partial_threshold < self.strong_threshold <= 100:
+            raise ValueError("Task thresholds must satisfy 0 <= partial < strong <= 100")
+        if not isfinite(self.project_bonus_max) or not 0 <= self.project_bonus_max <= 100:
+            raise ValueError("project_bonus_max must be finite and in [0, 100]")
+        if self.weights is not None:
+            allowed = {"job_fit", "skill_match", "experience_match", "education_match"}
+            if set(self.weights) - allowed or any(
+                not isfinite(v) or v < 0 for v in self.weights.values()
+            ):
+                raise ValueError("Weights must be finite, nonnegative and use known criteria")
 
 
 WEIGHTS = {
@@ -192,7 +214,12 @@ def match_profiles(
     as_of = as_of or datetime.now(UTC).astimezone().date()
     requirements = _as_dict(jd_profile.get("requirements"))
     responsibility_matches = (
-        compare_job_description(cv_profile, jd_profile) if cfg.enable_job_fit else []
+        compare_job_description(
+            cv_profile, jd_profile, enable_semantic=cfg.enable_semantic,
+            enable_one_to_one=cfg.enable_one_to_one, tuning=cfg.tuning,
+            enable_context=cfg.enable_context, enable_atomic_tasks=cfg.enable_atomic_tasks,
+            partial_threshold=cfg.partial_threshold, strong_threshold=cfg.strong_threshold,
+        ) if cfg.enable_job_fit else []
     )
     job_fit_score = (
         sum(item["score"] for item in responsibility_matches) / len(responsibility_matches)
@@ -233,14 +260,15 @@ def match_profiles(
         for skill in preferred
         if not all(option["canonical"] in required_keys for option in skill["options"])
     ]
-    cv_skills = skills_from_lines(_strings(cv_profile.get("skills")), standalone=True)
+    cv_skills = skills_from_lines(_strings(cv_profile.get("skills")), standalone=True,
+                                 enable_context=cfg.enable_context)
     seen_cv_skills = {item["canonical"].casefold() for item in cv_skills}
     evidence_lines = [
         _entry_text(entry)
         for section in ("experience", "projects")
         for entry in _as_list(cv_profile.get(section))
     ]
-    for mention in skills_from_lines(evidence_lines):
+    for mention in skills_from_lines(evidence_lines, enable_context=cfg.enable_context):
         key = mention["canonical"].casefold()
         if key not in seen_cv_skills:
             cv_skills.append(mention)
@@ -252,6 +280,7 @@ def match_profiles(
         cv_skills,
         enable_semantic=cfg.enable_semantic,
         enable_one_to_one=cfg.enable_one_to_one,
+        tuning=cfg.tuning,
     )
     skill_denominator = 2 * len(required) + len(preferred)
     skill_numerator = sum(
@@ -316,9 +345,11 @@ def match_profiles(
         best = None
         for entry in project_entries:
             text = _entry_text(entry)
-            for mention in skill_mentions(text):
+            for mention in [m for part in (affirmative_text(text) if cfg.enable_context else [text])
+                            for m in skill_mentions(part)]:
                 for option in jd_skill["options"]:
-                    result = match_tier(option["name"], mention["name"])
+                    result = match_tier(option["name"], mention["name"],
+                                        enable_semantic=cfg.enable_semantic, tuning=cfg.tuning)
                     if result and result[0] in {"exact", "normalized"}:
                         best = {
                             "jd_skill": jd_skill["name"],
@@ -337,7 +368,7 @@ def match_profiles(
     project_score = 100 * len(project_matches) / len(jd_skills) if jd_skills else None
     project_reason = (
         f"{len(project_matches)}/{len(jd_skills)} kỹ năng JD xuất hiện trong mục Projects của CV "
-        f"(exact/normalized); tối đa +{PROJECT_BONUS_MAX:g} điểm, không trừ điểm khi thiếu."
+        f"(exact/normalized); tối đa +{cfg.project_bonus_max:g} điểm, không trừ điểm khi thiếu."
         if jd_skills
         else "JD không nêu kỹ năng để đối chiếu với Projects; không có điểm cộng."
     )
@@ -422,7 +453,7 @@ def match_profiles(
         else None
     )
     project_bonus_points = (
-        round(PROJECT_BONUS_MAX * len(project_matches) / len(jd_skills), 2)
+        round(cfg.project_bonus_max * len(project_matches) / len(jd_skills), 2)
         if (jd_skills and cfg.enable_project_bonus)
         else 0.0
     )
@@ -435,7 +466,7 @@ def match_profiles(
     overall = round(base_score + applied_bonus_points, 1) if base_score is not None else None
     other_requirements = compare_other_requirements(cv_profile, jd_profile)
     return {
-        "matcher_version": "1.2.0",
+        "matcher_version": "2.0.0",
         "taxonomy_version": taxonomy()["version"],
         "as_of": as_of.isoformat(),
         "scores": scores,

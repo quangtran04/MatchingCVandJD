@@ -1,0 +1,93 @@
+{
+  "matcher_version": "2.0.0",
+  "official_results_complete": false,
+  "configuration": {
+    "enable_semantic": true,
+    "enable_one_to_one": true,
+    "enable_job_fit": true,
+    "enable_dynamic_weights": true,
+    "enable_project_bonus": true,
+    "weights": null,
+    "tuning": {
+      "cosine_threshold": 0.82,
+      "fuzzy_threshold": 92.0,
+      "alias_confidence": 0.95,
+      "normalized_multiplier": 0.9,
+      "semantic_confidence": 0.8
+    },
+    "partial_threshold": 30.0,
+    "strong_threshold": 80.0,
+    "project_bonus_max": 10.0,
+    "enable_context": true,
+    "enable_atomic_tasks": true
+  },
+  "seed": 7,
+  "python": "3.13.14",
+  "tie_policy": "expected_gain_over_tied_blocks",
+  "packages": {
+    "fastapi": "0.141.1",
+    "pydantic": "2.13.5",
+    "pymupdf": "1.28.2",
+    "python-docx": "1.2.0",
+    "rapidfuzz": "3.14.6"
+  },
+  "source_hashes": {
+    "app/application/baselines.py": "e1202831b807753e20d349090249569134e519e6d1975f45094192adf766161c",
+    "app/application/evidence_context.py": "5cffd80857d3950c7d644009b077a8f9a4a4a531ee440fa5d8958358d7ebaddb",
+    "app/application/job_alignment.py": "43e6e50369f5390c246e8e795402d1e6d3e4164d883626cf4acf27b8647798bf",
+    "app/application/job_extraction.py": "2e44f71ebc44151415d390fa46f2eba5ea53aa4c7bfdd701ea9c1272e01ac4a6",
+    "app/application/matching.py": "a18db3cd144bef4de464ef4bcb9e53df0b670c963cc7cd623811d9acbcc6a541",
+    "app/application/nlp_text.py": "79dfa6fac550536d3eea2741b3d6f8af928f7d40bab942e9e15100f647efc310",
+    "app/application/profile_extraction.py": "0d904375e18a90ab881e3e5db3fb759dde7d296b30a729e93b60574b8adfe6b2",
+    "app/application/requirement_evidence.py": "4c6ce544d95de6a5388b1b3a49887b5a2c57c90e66ab07c9c5d951fedd7559a2",
+    "app/application/scoring_config.py": "cf95ba621c3c62dfe929b4efb969e4655b5b63535709e5c5497fe581056ae8b2",
+    "app/application/skill_matching.py": "6fa76bfe2f13410d8a5277f28967398f5ff7977483c0551c56a6cc692bb15857",
+    "app/application/text_extraction.py": "cec9e285ae7666fcba56364a8764f28f955eb6a7eb76603fe1f9e575545531c0",
+    "app/application/translation.py": "4f0c1bf60f0d415e3454bff976eeb66d109cf29306c81cb76a611e8a3a351b8a",
+    "scripts/analyze_labels.py": "1d90d0695ea4bc2be19fcc32f6743aca9ace0036de6b791c8adcf0317030cb94",
+    "scripts/bootstrap_compare.py": "d09593e22f97b27856e2142d2e54bcd05a5f0ca6438ce7ab179a8420ad834fb0",
+    "scripts/evaluate_dataset.py": "6d4cf1a4d2dd0c38251617c5026386d8b23666573aa37430795e96fc22afe3c9",
+    "scripts/evaluate_validation.py": "103b81ce7a5786a85fb43accc0fb338090df2c2a2657c534999f008a62a331ca",
+    "scripts/evaluation_data.py": "69079a403ee89b4ee2e17afdc26e18da80520cb4397ffdd244bd1a0a8878f013",
+    "scripts/evaluation_metrics.py": "96d79f0322d8a06568e5611430224157d468658e9f880d943d8026ca9a7a4ca0",
+    "scripts/reproduce.py": "eb2450e4028f1d851f6c02ca4bf4a9f80b44144187fc4bedde2aa0ded2da7617",
+    "scripts/reproduce_all.py": "d8ea7e2bd41012e73f8fbd027087c5cda49423a325f465772efc2a1bf3bc8f48"
+  },
+  "development": {
+    "split": "development",
+    "n_cvs": 80,
+    "n_jds": 4,
+    "as_of": "2026-11-22",
+    "pending": {
+      "human_ratings": "Human annotations require source=human and reviewer ID",
+      "extraction_ground_truth": "Need >= 50 independent extraction labels; have 0",
+      "evidence_review": "Missing/invalid evidence verdict: ('E32',)"
+    },
+    "ranking": null,
+    "extraction": null,
+    "human_evidence": null,
+    "baseline_sbert": "complete",
+    "development_challenges": {
+      "n": 40,
+      "passed": 40,
+      "label_source": "authored_not_human"
+    },
+    "complete": false
+  },
+  "holdout": {
+    "complete": false,
+    "status": "pending_20_heldout_cvs",
+    "available": 0,
+    "required": 20
+  },
+  "development_annotation_hashes": {
+    "AI_evidence_review_NOT_HUMAN.csv": "18ce95cbe750848dc6345a06b9a3d1ee6d3e333e5ae630f031ed2da98c849663",
+    "evidence_rater_1.csv": "f8b30d04a7397161440bd168b0cd59934349145cb40175aa6b38c45ca25c1e14",
+    "evidence_rater_2.csv": "0678639306e5072c997f503e729b7f364739ce043c58531c39462b66ea418054",
+    "evidence_snapshot.json": "20d07e8da7fe26e0ddb2352bb8d21f7d1fa363457843ca8351fbfaa6695687eb",
+    "extraction_ground_truth.jsonl": "435fa62806f2b9de646fc69bc8b22faf7bc319fecdac3ec9ec80306bb953ad93",
+    "rater_1_labels.csv": "96ffa5a755dd2cba0fc3461672f17d43fd9f5f1d7e2f9d53a357783013817bfd",
+    "rater_2_labels.csv": "bf5160f74cc64180f6a172fb5627a230e0a9b4c7d1eea3d2744efd03febbe2b7"
+  },
+  "holdout_annotation_hashes": {}
+}

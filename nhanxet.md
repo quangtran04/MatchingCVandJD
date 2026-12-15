@@ -1,25 +1,23 @@
-Điểm yếu
-Thực nghiệm chỉ trên 1 cặp CV–JD:
-Không đo độ chính xác trích xuất trên nhiều CV.
-Không so điểm phù hợp với đánh giá của người.
-Không có số liệu xếp hạng (Precision@K, nDCG, tương quan Spearman).
-37 kiểm thử đơn vị chỉ chứng minh mã chạy đúng như thiết kế, không chứng minh cách chấm điểm phản ánh đúng mức phù hợp thật.
-Không có baseline, dù chính Chương 1 phê phán TF-IDF cosine toàn văn và SBERT. Không có số liệu nào cho thấy cách làm của nhóm tốt hơn hai phương pháp này.
-Nhiều tham số chủ quan: trọng số 40/35/15/10, ngưỡng "phù hợp một phần", độ tin cậy 0,8/0,9 của từng tầng, điểm thưởng dự án tối đa +10. Không có thí nghiệm nào để chọn hay kiểm tra độ nhạy của chúng. Độ phủ của từ điển phân loại cũng chưa được đo.
-Kết luận vượt quá bằng chứng: các câu "phản ánh rất sát thực tế chuyên môn", "hoạt động chính xác", "giải quyết hiệu quả" chỉ dựa trên 1 ví dụ do nhóm tự chọn.
-Xử lý tiếng Việt còn hạn chế: không tách từ ghép (nhóm đã tự nêu). Không rõ hệ thống làm tốt thế nào với CV hoàn toàn tiếng Việt, vì ví dụ duy nhất là CV tiếng Anh so với JD tiếng Việt.
-Hình thức: văn phong nhiều câu rất dài, khó đọc. Tài liệu tham khảo ít (6 tài liệu học thuật). Không có bảng phân công.
-Góp ý cho Nhóm 06 (N05): những việc cần sửa
-Xây tập đánh giá:
-Tối thiểu 3–4 JD thuộc các vị trí khác nhau, mỗi JD khoảng 20 CV (tự tạo hoặc đã ẩn danh), có cả CV tiếng Việt, tiếng Anh và song ngữ.
-Hai thành viên chấm mức phù hợp độc lập (thang 1–5), báo cáo mức đồng thuận giữa hai người.
-Đo hai mặt của hệ thống:
-Trích xuất: độ chính xác theo trường và precision/recall của kỹ năng trên tối thiểu khoảng 50 CV.
-Xếp hạng: tương quan Spearman/Kendall với điểm do người chấm, nDCG@5 cho từng JD.
-Thêm baseline: TF-IDF cosine toàn văn, SBERT đa ngôn ngữ (cosine CV–JD) và so khớp từ khóa thuần, chạy trên cùng tập dữ liệu. Đây là bằng chứng cần có cho các khoảng trống mà nhóm đã nêu.
-Ablation và độ nhạy:
-Bỏ lần lượt tầng ngữ nghĩa, ghép cặp một-một, đối chiếu nhiệm vụ, tái phân bổ trọng số động.
-Thử thay đổi bộ trọng số 40/35/15/10 để xem thứ hạng có ổn định không.
-Đánh giá tính giải thích: lấy khoảng 30 câu bằng chứng do hệ thống đưa ra cho người kiểm tra xem câu đó có thật sự chứng minh nhiệm vụ tương ứng không. Báo cáo tỷ lệ bằng chứng đúng.
+# Đối chiếu việc sửa theo chamlai.txt — 15/12/2026
 
-Viết lại kết luận cho đúng mức bằng chứng, rút gọn các câu quá dài, bổ sung tài liệu tham khảo về trích xuất thông tin CV và person–job fit cho tiếng Việt, thêm bảng phân công công việc.
+Nhận xét gốc của thầy giữ nguyên trong `chamlai.txt`. Tệp này ghi trạng thái thực hiện, không phải đánh giá mới của thầy hoặc cam kết điểm số.
+
+| Yêu cầu | Trạng thái hiện tại |
+| --- | --- |
+| 4 JD × 20 CV, đa ngôn ngữ | Dataset hiện có; manifest và hash trong evaluation_results/v2/development. |
+| Xóa tự sinh nhãn người | Đã thay pipeline cũ; nhãn tự động không được nhận làm ground truth. |
+| Hai người chấm độc lập 80 CV | Chưa có phiếu điền hợp lệ trong ZIP; đã tạo mẫu khớp dataset. |
+| Kiểm tra 32 bằng chứng | Đã đóng băng, tạo hai phiếu và file nhận xét AI riêng; chưa có verdict người chấm hợp lệ. |
+| Trích xuất trên ít nhất 50 CV | Đã có validator/metric, chưa có đáp án độc lập điền đủ. |
+| Job Fit, phủ định, tiếng Việt | Đã sửa luật, giữ bằng chứng/mức độ; phạm vi xử lý hữu hạn. |
+| 40 ca thử thách | Đã có 40 ca phát triển, đạt 40/40; không phải tập giữ riêng. |
+| 3 baseline | Đã chạy điểm keyword/TF-IDF/SBERT cho cùng 80 CV. Chưa có nhãn để kết luận hệ thống nào tốt hơn. |
+| Ablation/độ nhạy | Đã chạy nhiều cấu hình, có điểm từng CV và số ca hành vi đạt; thống kê so nhãn đang chờ. |
+| CI, đồng thuận, phân tích lỗi | Đã triển khai, chặn khi thiếu nhãn; bootstrap theo JD, xử lý hòa điểm/metric không xác định. |
+| Độ phủ taxonomy | Có phép đo trên kỹ năng gold; chưa có gold để xuất giá trị. |
+| 20 CV giữ riêng | Chờ người dùng bổ sung; có loader chống trùng và luồng đánh giá riêng. |
+| Dọn mã/dữ liệu cá nhân | Đã bỏ phụ thuộc và placeholder không dùng, ẩn danh fixture, chuyển kết quả cũ vào legacy; có bản sao lưu cục bộ các tệp đã bỏ. |
+| Pytest/lint/tái lập | 114 test đạt, Ruff đạt; script reproduce_all chạy toàn bộ. |
+| DOCX: kết luận, tham khảo, phân công, văn phong | Chưa cập nhật theo số liệu v2 trong đợt sửa mã này. Cần chốt nhãn và thực nghiệm trước khi thay các bảng kết quả. |
+
+Xem `evaluation_results/v2/run_status.json` để biết đầu ra nào đầy đủ. Hiện `official_results_complete=false`; không đủ căn cứ kết luận đạt 8,5–10 điểm. Điểm gợi ý tự động được ghi rõ nguồn, không gán cho Quang hoặc Lâm. Hướng dẫn: `docs/EVALUATION_PROTOCOL.md`.

@@ -1,0 +1,562 @@
+[
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV01_en.docx",
+    "sha256": "bd4691faa45fd0b4893d1dfe9187b201e8c4ab04e7617de4e38377ad81037db6",
+    "text_sha256": "da21f206df6406a16b174715fad536e5802d975d11d5d430fc5396cd38cd3378",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV02_vi.pdf",
+    "sha256": "1e6944087fe8a1396a7260fa6c06a37a6e0902e0c6e6baa086b2ea36edf1ecd7",
+    "text_sha256": "cc77b83ee33f3106b165cd84e7a7d86ffcc0ae0411b7c68f0070593a881503f4",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV03_en.pdf",
+    "sha256": "5cc3723e579f4ae3abdda501348dfec21812ce49018ee97c0edc2a432315a033",
+    "text_sha256": "7142471d87716c4df78da99106a9224883afbac07a4527a7ab9bb545b1060694",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV04_en.docx",
+    "sha256": "b037b8a21a20417a2ee663317b64b6a7ad7fa7e99590fe3c9584d6ba9cb89011",
+    "text_sha256": "4023ef052657deacbc0b4f519c96d77804c4db568312f9465a6822ab3a79355e",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV05_bi.txt",
+    "sha256": "e1f2552619c1f235e88d3abd0c15d4108ae6dd5bdd1c9919f5c8399ccba606ae",
+    "text_sha256": "afda8cb97476f892eb0ea2b782b3d600d5c166057700bf3fb3ef9d510d2290a1",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV06_en.pdf",
+    "sha256": "1e3ed0ae7813ed9fd65e1f546155c08db33e51196114553c2f32a50ed76d0eca",
+    "text_sha256": "bc50c2102a3aa612ce58c9a9fc6c225bc1186a6432cf1976b6b63d9d78f34f21",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV07_vi.txt",
+    "sha256": "d0af8cf76c10439ab7cfa1093dedc9f2cadce4b6692a6b89f987a5c48b954027",
+    "text_sha256": "6838c2edebc8e602ec1d40a2244bde50ebcb6747b5f3f431bcd95fde0e25aa8c",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV08_vi.pdf",
+    "sha256": "c2239af6f32df9f1f90ce046d1fe2a492c3431fabc572767a5ee9c76d26e2055",
+    "text_sha256": "81660befa972a86eb23729aa18d85104f0dd284da7eb687342fadcdd9de88c50",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV09_vi.pdf",
+    "sha256": "2ca0e07ff1006a262739a075630c6e91bf772f009f2b1d6ef0783d2b61cfc39c",
+    "text_sha256": "e4bdf40ee4c3daea49a5afac3f1b2b7d8e7e73798cff816dbc2ff6dca8a6fd64",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV10_bi.pdf",
+    "sha256": "04b810421cfbfb53f7d5989073f88034ceedb358aee466aa0bc9e1d93735b99b",
+    "text_sha256": "19763f7854781bb258ef08065ee17ba57027fc81b3638dd93328bd96a2a539fd",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV11_vi.txt",
+    "sha256": "8c8cc00f8214e0be1e4bdc167077aac858012e3463766c5979ea2cc1de5d99e5",
+    "text_sha256": "2f673756867d84f0713f4b4d0218c2501f3a6408cff7457b915a55f8a78218ef",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV12_bi.docx",
+    "sha256": "11602b7ae8ef9cd1a0abf01d25546866f5b58ed044e58121d24aebadb46d9e86",
+    "text_sha256": "680294b2ce3262a653f9963ce5ead7a45b9d11f1cdbbd3f82fe7e331f420f4cf",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV13_vi.docx",
+    "sha256": "d0e26b56143689f718b2cf28b789165223b676230bb7bd2eeb3e94ab13c0c51d",
+    "text_sha256": "b3cc47d9db59c6459a6dd6cabd7cd618552afaf300b1b47a5262249fd695e112",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV14_en.txt",
+    "sha256": "7d024b364847a304ea0c3060be7bfc1f4cbe1be3d85dde63f9a9defede7c0c7f",
+    "text_sha256": "d1f35ce3305409ece3ba67392f0ad359a65a7664287b165a966a9b66ea422351",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV15_en.docx",
+    "sha256": "684757e3ac504db44f23af75ff76e2cb7667fa5b796cd8fea57b4ad5d2cc0980",
+    "text_sha256": "3dfc2057f7c86bf689e68383cf5c14b84d287f86833eb0a381ef27bb08acf966",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV16_vi.txt",
+    "sha256": "8535cdf165db4f6965d1a0055c0b852a78f236745fa89bad44773d1bb2d96dd5",
+    "text_sha256": "779ac4ca41f049fcae3cead458e7517dbd7cd8c8d3e1ef1e410cea74d2b96983",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV17_en.docx",
+    "sha256": "90f9c056ebe667a1cb826691018a34c0d520930483009ed52466dd95eea7a869",
+    "text_sha256": "b42ab345a67568f4acec1cabc29ce616e8769026bcef031dc2115a314aa166dc",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV18_bi.txt",
+    "sha256": "83994b0bb2aad5d10d6a2825989231cef70e1826009f777cd7e6b6be13a221d4",
+    "text_sha256": "32a623ade8d6dfb54c557227412232d0d3a3636112e6ac7f4f9ba27d10f288fb",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV19_en.txt",
+    "sha256": "406a5e0cdb144898d2d8f509c69622b34327dd588433e99eafceaa52b2fafcfc",
+    "text_sha256": "773ba8ee22468ea1013ce370cc70633fe6e6c55d561471ccae5a1fc098ccf564",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD01_Backend_Developer",
+    "cv_file": "JD01_CV20_vi.pdf",
+    "sha256": "6545d53dd434e30b2529b65d7f8463a635fe5329d2f76b506875326357227165",
+    "text_sha256": "cc7fbf25eccd8d68e2e459335e1615461f32f95555395cc7b907acf1655c1ae0",
+    "jd_sha256": "da9ac436e28b490518704aecf6c4c26f0f3df5906472db1d3988500994e49e47"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV01_vi.txt",
+    "sha256": "7e7506f18247ac98d4d1f69dd05ac3a0708c3c601f7b2c4827b049ce5df9e668",
+    "text_sha256": "384c1268001b5fe9fcba0161cc7fc184d324ea2ee15bdd597be3cf037bdde8ec",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV02_en.docx",
+    "sha256": "61d68d8ae1c35a04d3742f5b06347c4ae414b9685ffe2b11c9edf6136cd15764",
+    "text_sha256": "b04630359f3ae4057dd348b78cbf5cbebe91201bf8b4be3b434f9b67e438ef35",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV03_en.txt",
+    "sha256": "3f3b31ab37c393db517987e05cf340ed8dc3e0de6ba1345a6c0eb27ec9d2ce83",
+    "text_sha256": "169d302e27e3a3cbdc498c4e4f1bb4d0d41d8b09774ab6a90430f9ff3755a713",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV04_en.txt",
+    "sha256": "cc9c0d67c5f008c682fda624c1e1e435303ba1d36ad98013d2d0b589cc96fa19",
+    "text_sha256": "97ae786391db239d8453b4f45f77c51d767883f7d929e1a10ee0a1f6af68524a",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV05_en.pdf",
+    "sha256": "3274433db96cde1d07369a73483937cef8da74342fc5dd888193c770a5947b87",
+    "text_sha256": "a96e8034fc21d88d466ac5a52d18b9d7c374dcae4ece5c691fa6526cec8b5a6a",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV06_en.pdf",
+    "sha256": "8bf04ff3cf27e1d7f526d5b8ba411e6919c841d156f2be314e7dade7ce78da86",
+    "text_sha256": "c4f940e8dc34ff1d4e6661fd18b64d531bcced3b6676da212f5b4ce745422a41",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV07_vi.pdf",
+    "sha256": "5ad7ea1b07da702ff3851a84c3d9af0673de91ea75758944a41f1694038766fd",
+    "text_sha256": "40d464c3c59084bce7e0d3ce31048ac32b1d2b955d44cfee2b6762eeaff60bba",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV08_bi.docx",
+    "sha256": "362f1d3614b3a6bf1ec2ea16635d564930c9a6ed53f5322bb4e15cc8d0b03c84",
+    "text_sha256": "33fc14a05fcda85e7a0b3a78d908975c075c73eee45fd5a468fb0bd07d73ba03",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV09_vi.pdf",
+    "sha256": "a359f977b9df06bc1f43376ee1e15e9ed5655c65a672d08dd26ac989e030aad4",
+    "text_sha256": "e6c105d7d42c04d331115d1387f52f81e268d8196ca67f141077dad583215a90",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV10_vi.docx",
+    "sha256": "f69aa29aa654b1dadbcf73b69931a508c53822c7d85a1857bfd83305a21eeb59",
+    "text_sha256": "ee8a4949001fd99cad14d36adce3c5889cc89fb6fa8fc0b11d5a08b164d9f83a",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV11_vi.txt",
+    "sha256": "fe6e2d97cf4add3b74b275e2117117c98e829a663462d2ddc95e63bf476cbcd1",
+    "text_sha256": "33e2e3c28a74b690cd51759ba8c748223aa08ef9859fef929d5f1d081a8e70a4",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV12_en.pdf",
+    "sha256": "90a52cb9d0ecb1e0051a41af7e6e7bb9c963a647b191ca778a62c41de0f8ebcb",
+    "text_sha256": "d7524390f98c947f35b2744eed38acbfb1232018889dbebdc752e92a4dc4c4e4",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV13_bi.pdf",
+    "sha256": "29f4934df67eccdd1538e8f202d72592b1aa26c61a06828ff91b42cc5b8a5210",
+    "text_sha256": "4d04dc8317bb2ef63997540a7488a442978d5eac52b008170baf7384e5e6f4c5",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV14_vi.docx",
+    "sha256": "30e57e247f997bb00d0a77dc7215eece38a784911145bab4ed7e2ffaf39ab155",
+    "text_sha256": "bbe49675af1513414905afef90dac4a325721019490941140791de620301705e",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV15_en.docx",
+    "sha256": "b308a9db4b07f280f6ddc5713f9bb1f62735ae2c6ed874f8642ef555be59722e",
+    "text_sha256": "7c629c636a576dd81bc768d63f61f80a1d2ee54339d1465c276ec6db4e285d07",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV16_bi.pdf",
+    "sha256": "842540ee737e75bcb84f014df08cd21471e5a4eddc54f6ea1fe952304019387a",
+    "text_sha256": "73a34d580c5c0bb5a6659b6cebb2a5ad6022a241506945ff9c8c2b79112f4082",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV17_vi.txt",
+    "sha256": "d98853dd88e7331fd76be4d7cb1ce3c5f4fc6d622f0223fbf01d94b54d59832f",
+    "text_sha256": "bfaceed17f1262779a2b8831cea2ee75926e4299737531125fcb146b7bcc4a9b",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV18_bi.docx",
+    "sha256": "174ee5ee16659c8c97f5c553274037af8cc3a5c670bad8882bd2ba1c926cbe63",
+    "text_sha256": "de19b3de6b4feadf3cbe3be43980740c812d7aa228339f84b9cd4acee8ae67cf",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV19_vi.txt",
+    "sha256": "3451abdaa735e98aad13e429714c8474c02104123632fa088064fa5d2677f29d",
+    "text_sha256": "7b9232d57b8eb90339d3d16beea8ff56c0de759423a5b6d93ac5b689b65e74cd",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD02_Frontend_Developer",
+    "cv_file": "JD02_CV20_en.txt",
+    "sha256": "215c8c586e16ea588e8154108884c201a89e2ee995c5b5e596a180aa252ebe02",
+    "text_sha256": "d87ad203761c172ab9f73dd20cde955552c47649cd241851bea1e3193560110d",
+    "jd_sha256": "48dd8c18c86f77e300f90765f8639a557f824328eb29a1268b2f9048adf1abf9"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV01_vi.docx",
+    "sha256": "25fcc845251058d46f58c0595a8c2cec87b72f3adea5c55cdc9e765c6cac3e27",
+    "text_sha256": "d51a23f3a97f02a9f7bd8817931f78488bbb272d204d55524180c21a382e116d",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV02_bi.txt",
+    "sha256": "2b4c924e5a2467bb1cdac66930adf89174747763112733e8d6f0b47ec48ef1dc",
+    "text_sha256": "b89b347acd3f468ef52f106b7368caa320216b7ddc75492bbc82883e689e5554",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV03_en.pdf",
+    "sha256": "5708c128b40b962098fecbd42366ab8544480c0aff71af1abf2f49c234bfd5a5",
+    "text_sha256": "132d6b55bcb0fabd6780b344891342d2988d5b6ad78057e8aaa1ad565f9c1a74",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV04_vi.txt",
+    "sha256": "16fcfa0d7e0c2a39bb04c1dbfb0c38650919fc9fb00df0ce69892dca2687e957",
+    "text_sha256": "da36e26f2b59251cfe4f6071a1a21394b5cde388866ffc855afc5e5a165eaf4b",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV05_en.txt",
+    "sha256": "5dac954759f4162af49e93bc06af0ebfffef5664deb766cc7b02dd512f7b749f",
+    "text_sha256": "395de1d90acb503b6d93faeb5238ebecd1725e595e1d959a61c754c72ece7194",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV06_en.docx",
+    "sha256": "84ad410be565681e8a996e59b44992255f35d59c0416da83d5955b047496c23a",
+    "text_sha256": "13ef245e77280cc2fc0992900b26b1aae49b1628498eb9bf1a7100b62814d037",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV07_vi.docx",
+    "sha256": "e19a62896bcf2d632fa4cbc126fb3f5e298d32b7c8090580f1c86078b772843f",
+    "text_sha256": "43be945667648c13bd72c9dab31a18564e8e39b3d5436f1d1f831fd0a55f1b45",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV08_en.txt",
+    "sha256": "9370d79e0dc8af879a59153da01ee26186ccd554d7483279fb90367662706516",
+    "text_sha256": "3a58d38cfacda8e510c1b07e7e3e681e32325bbbd89a9b7fc59b824a1e7dafdf",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV09_en.txt",
+    "sha256": "45f6e30e222d6b3cb9bdacb45d64e025dabe09da7418b5ad9f2225aeaa8f3f61",
+    "text_sha256": "8982c11cfe3a77fb16578f3174b1f0012bf738ba4bd778d2e32a0b9a26c7a6be",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV10_vi.pdf",
+    "sha256": "82ee7d233e07ea15342187d2c54102b12f063e39dcbbafcaf4e11f7e50aefad6",
+    "text_sha256": "47e7def670cb1efef1a08a0457657e3f3d92504b1f52ab32f0e8e7526b7057e2",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV11_en.docx",
+    "sha256": "4c32105474863283f3c09b877646038f5e5e2ee818fb3ab713b8efcb8da03b59",
+    "text_sha256": "cb1fa80725a32145bb063732dcc549ad111ca6c07a5b3beb86a5502d537a9bf3",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV12_bi.txt",
+    "sha256": "9be7fc59c323f94795d4c8b288d1e4dec6230ddcd70f824dada813fd633d1a3b",
+    "text_sha256": "20143eb704c3f23b08d0c888c15dff02f01c2866a55a41fe075fb61dd994c5ea",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV13_bi.pdf",
+    "sha256": "d8e85c0a25c2eca5a8884671a8001a88d8fe99026ed84735241749fe549c4585",
+    "text_sha256": "d0395380c2f56922ff83eab4da49328d9d6a4a6b6d229ff8c46634a4f52e1f7f",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV14_vi.docx",
+    "sha256": "bf7c56eb83b8962460206809b6c83367715fa8c9d57f86759e1b55a68c12ecef",
+    "text_sha256": "6dc2f9fd81a33e138e3862894f7dcb28b453fd7cf515ee76b9bcbe175336549f",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV15_vi.txt",
+    "sha256": "39c52e376d9c4518226c8758b486e5e5a050dc824dca1f77f84bf1814f1cb7bf",
+    "text_sha256": "dea3a6a672da7efd3d9ff5dbd146624f6bd6792aaf4777c8c295649dc52f7312",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV16_en.pdf",
+    "sha256": "9bfbf1a25726eac45e78f69d7d0d29bfd8d6cf4bdec78f4cd484cdf6c0e9eec8",
+    "text_sha256": "eed5c9d922ffc1c64ccae5b4ca9078c5149e3e5fca0c609dd6e95e65bc799f75",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV17_bi.pdf",
+    "sha256": "98c79dbe2ef16f9040040b8aa5a3d3754b26f7411f6d32dbcfa59c02ec48e541",
+    "text_sha256": "1a8a5ece4ea1eff4c0e65e0c3dcf4478ec5bcf4dfac1efe118237dadecd91fd6",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV18_vi.pdf",
+    "sha256": "6bdc4664f07475105cd754e456ff26f9969118e474f6b001e9025ee3929a6d3c",
+    "text_sha256": "eaa8f2e5364cc25f6fcc6e9ce6174326c450851c092367641c78eeeeee9cc9c0",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV19_en.docx",
+    "sha256": "dafafff5377e3b0925144b2ff50b6196e6cff793350db424d152aa6d882c1359",
+    "text_sha256": "588028bba990c26bcfabe11268293d0da7a030d343e06439a48e7e6344309eeb",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD03_DevOps_Engineer",
+    "cv_file": "JD03_CV20_vi.pdf",
+    "sha256": "48f3905906232cc2a77ccd8f2bab2f43a1c70fc527190cf067e936a2dd3373c8",
+    "text_sha256": "fd4a142630ca371c85dbb0829679683e160771c8bbf900a635ae768a65d31369",
+    "jd_sha256": "53e78a49e0ace1d55ab68118194cbb6a090ae30110423448b8a45f1adb25bc4a"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV01_en.txt",
+    "sha256": "a23f62bd1049b3f1fbfe216a83595cf51d20b875c1d1f0e55ec6bfc46de9396e",
+    "text_sha256": "70c4517f4808ea89b3180d073c519ba6f8af83c326868063eb904b7da3f11216",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV02_vi.docx",
+    "sha256": "0efe2f3cdfff7275954dd984b096eec143b98f57e97147cb55a09d41311dfc67",
+    "text_sha256": "3e3acdbb83575b2be0052ece5ac15fa04649f70f7c1841e8739a6a198b5900c9",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV03_vi.docx",
+    "sha256": "8e2201af50c037e1066d297481db6eeabced9644ce5727d31831063baebb8601",
+    "text_sha256": "fe9f192140a015e484f0d8db60e7428ab1f13758599b13e2acecef9fc7b4f94b",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV04_vi.pdf",
+    "sha256": "56140a50c63d2a01e0a4f145e57b3c1bee073cea40773e9853d56dbbb7da7ba0",
+    "text_sha256": "63258dbef7076aa2a7d5805e16355dd1443fee0757934e3bbb64332861d7af60",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV05_bi.pdf",
+    "sha256": "445f93106fd0d9eee820b1a42dcf714313058bc397656b18d52c02fc883c0eb9",
+    "text_sha256": "36a3fe28c92bbf37574dbd652d7f99333849a27dbb956439c20e74cf1d7dadc2",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV06_vi.txt",
+    "sha256": "50475800667512a7fa0bae85575a91a3f384eb9548212ae702192c8030cdb897",
+    "text_sha256": "7f59aa6de7ae3588cb2d6d11609300915580e67b32128aa929378767d69d9440",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV07_en.txt",
+    "sha256": "29cecb6a24f76f04e13673fa37442f9f45a8c58e0348dc415e7c6a202f1a2c18",
+    "text_sha256": "8a410c01226ef73387eb1669f886e32c18d8c488a618c86c3ffd1bf6c36e13a8",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV08_vi.docx",
+    "sha256": "bd697dfec11707461180cddedb3ed7a82e6be6e71ccb16930b045d4bd147eaa9",
+    "text_sha256": "9f700d46d76aafff8dfda9456d3d488ca90bba422c8e492657f82a7f4a5edac1",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV09_bi.pdf",
+    "sha256": "fde40691ab23f70c622c3019cd7b1a548cfb8f95c3a91233d2f955026f2f6c38",
+    "text_sha256": "cd2789bb64fbb6c81b2eb8f7777371071c879e0d80abe38e42a0d6b142a10ab6",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV10_vi.pdf",
+    "sha256": "00687e8f61eaefd41aa8dca69f45c9d52999006c4a5e526bbeeb5b40dc405fa0",
+    "text_sha256": "fb8b9b74d6b2dee7ad3d0d3f1f3607bb8f509296df226e287b1d3c8d857d570d",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV11_en.txt",
+    "sha256": "bd7ce195c639491fd7d0905d539220823d5b877a3a22a9404fd3151a49c87e04",
+    "text_sha256": "c1e62ee542e7b695b02d9db768d5298c1650ed2c823eb8e518f1904219bfc7da",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV12_vi.txt",
+    "sha256": "4d5dcb81c179a30252bc47b5d1ec2c548edcce352e881eaa5faa2eed76683887",
+    "text_sha256": "212bfac64d5e5290ca073c70af1ef4d944e23381a96f3ea25c4c44f4a3b45190",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV13_bi.txt",
+    "sha256": "94e53b1a32e15f84a728cdcb37dca75590854fa1602c6c3f989f7986ef901a9d",
+    "text_sha256": "3270ca50c5bbb344c9256c99817b3d335016f13f4a43a91ee8416ba20d863fcf",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV14_vi.docx",
+    "sha256": "75908b2fcac38783aea56923744b59a3050f4c90d94327e3bdf5189d2a33236e",
+    "text_sha256": "d83a89939020712e3f1556a96b3a3e0212326dba42336b526227bc02f158bc95",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV15_bi.pdf",
+    "sha256": "5a03929a695e0d96677bc2820ef11b6c16abb73e020263551d07d9c21278d36b",
+    "text_sha256": "9a186ae3b8982c100e882316ab2b3cd0e26cbb51e61a4b397e1e8052f9f2ce59",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV16_en.docx",
+    "sha256": "0c0d0165d05c1c6407c492227eb63be42da10be2c02b8fd399ecd2ad21b8c566",
+    "text_sha256": "25235a6e6091666c4042bdb1e75205559014c5657fd1d1bc58291c40e0745552",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV17_en.txt",
+    "sha256": "3e8a744874efeb8ca97ec78bc2a913b1e9c91d3946713c1647cb8edd7b604619",
+    "text_sha256": "25a57d1932045c5dc157a3147913678b55757abba866364cd10a639602ee6ebd",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV18_en.pdf",
+    "sha256": "4b56708f93a3e0514ed250b4076100b57ba344b7d79bb05bf34353271c4c0b87",
+    "text_sha256": "ac986cae57773999735d42a364c54008d82b464b70e1d4b4dc26f0caff32d78b",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV19_en.docx",
+    "sha256": "1a940e69e3be61546e3b1acaf375cce81ba53102caf1e9f7ee31814560575b65",
+    "text_sha256": "83f630b0af5055dd88c3578662eb0810b4310b76899e2f21d736ef0802088a55",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  },
+  {
+    "jd_id": "JD04_QA_Automation_Engineer",
+    "cv_file": "JD04_CV20_en.pdf",
+    "sha256": "a69e04d76db1d59d42f18ad4f5fbaa1fd5aa5e89c582bfc72b74b178d106826d",
+    "text_sha256": "7b8dde0f8c913184f2ea462038afac15b3e7f6fcf824e013d76e1be13b9d3de0",
+    "jd_sha256": "ed73313ce0e314fcc9a4b49d1c2286bac108fc832938749be9c3fdc54ccce597"
+  }
+]

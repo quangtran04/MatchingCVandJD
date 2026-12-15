@@ -282,9 +282,7 @@ def _is_non_overview_line(line: str, title_value: str) -> bool:
     if stripped.isupper() and len(stripped.split()) <= 8:
         return True
     # Too short to be a descriptive overview sentence
-    if len(stripped.split()) < 5:
-        return True
-    return False
+    return len(stripped.split()) < 5
 
 
 def _is_preferred_line(line: str) -> bool:

@@ -10,7 +10,9 @@ from importlib.resources import files
 
 from rapidfuzz.fuzz import ratio
 
+from app.application.evidence_context import affirmative_text, fold
 from app.application.nlp_text import tfidf_cosine, tokenize
+from app.application.scoring_config import SkillTuning
 
 COSINE_THRESHOLD = 0.82
 
@@ -39,6 +41,12 @@ def _aliases() -> tuple[tuple[str, str], ...]:
 
 
 @lru_cache(maxsize=1)
+def _mention_patterns():
+    return tuple((re.compile(rf"(?<![\w]){re.escape(fold(alias))}(?![\w])"), canonical)
+                 for alias, canonical in _aliases())
+
+
+@lru_cache(maxsize=1)
 def _canonical_by_alias() -> dict[str, str]:
     return {_key(alias): canonical for alias, canonical in _aliases()}
 
@@ -63,17 +71,23 @@ def skill_mentions(line: str) -> list[dict[str, str]]:
     """Find named skills in a sentence, preferring the longest overlapping alias."""
     spans: list[tuple[int, int]] = []
     found: list[tuple[int, dict[str, str]]] = []
-    for alias, canonical in _aliases():
-        pattern = rf"(?<![\w]){re.escape(alias)}(?![\w])"
-        for match in re.finditer(pattern, line, re.IGNORECASE):
-            if any(match.start() < end and start < match.end() for start, end in spans):
+    normalized, offsets = [], []
+    for index, char in enumerate(line):
+        value = fold(char)
+        normalized.append(value)
+        offsets.extend([index] * len(value))
+    search_text = "".join(normalized)
+    for pattern, canonical in _mention_patterns():
+        for match in pattern.finditer(search_text):
+            start, end = offsets[match.start()], offsets[match.end() - 1] + 1
+            if any(start < b and a < end for a, b in spans):
                 continue
-            spans.append(match.span())
+            spans.append((start, end))
             found.append(
                 (
-                    match.start(),
+                    start,
                     {
-                        "name": match.group(),
+                        "name": line[start:end],
                         "canonical": canonical,
                         "evidence": line,
                     },
@@ -82,11 +96,15 @@ def skill_mentions(line: str) -> list[dict[str, str]]:
     return [entry for _, entry in sorted(found, key=lambda item: item[0])]
 
 
-def skills_from_lines(lines: list[str], *, standalone: bool = False) -> list[dict[str, str]]:
+def skills_from_lines(
+    lines: list[str], *, standalone: bool = False, enable_context: bool = True
+) -> list[dict[str, str]]:
     """Read JD requirement sentences or CV skill items without inventing skills."""
     found: list[dict[str, str]] = []
     seen: set[str] = set()
-    for line in lines:
+    for line in (part for raw_line in lines for part in (
+        affirmative_text(raw_line) if enable_context else [raw_line]
+    )):
         mentions = skill_mentions(line)
         if (
             not mentions
@@ -147,25 +165,28 @@ def requirements_from_lines(lines: list[str], *, standalone: bool = True) -> lis
     return requirements
 
 
+@lru_cache(maxsize=50000)
 def match_tier(
-    jd_skill: str, cv_skill: str, *, enable_semantic: bool = True
+    jd_skill: str, cv_skill: str, *, enable_semantic: bool = True,
+    tuning: SkillTuning | None = None,
 ) -> tuple[str, float] | None:
     """Return tier and confidence; semantic fulfilment is directional from JD to CV."""
+    params = tuning or SkillTuning()
     jd_key, cv_key = _key(jd_skill), _key(cv_skill)
     if jd_key == cv_key:
         return "exact", 1.0
     jd_canonical, cv_canonical = canonical_skill(jd_skill), canonical_skill(cv_skill)
     if _key(jd_canonical) == _key(cv_canonical):
-        return "normalized", 0.95
+        return "normalized", params.alias_confidence
     cosine = tfidf_cosine(jd_skill, cv_skill, _tfidf_corpus())
-    if cosine >= COSINE_THRESHOLD:
-        return "normalized", round(0.9 * cosine, 3)
+    if cosine >= params.cosine_threshold:
+        return "normalized", round(params.normalized_multiplier * cosine, 3)
     if min(len(jd_key), len(cv_key)) >= 5:
         similarity = ratio(jd_key, cv_key)
-        if similarity >= 92:
-            return "normalized", round(similarity / 100 * 0.9, 3)
+        if similarity >= params.fuzzy_threshold:
+            return "normalized", round(similarity / 100 * params.normalized_multiplier, 3)
     if enable_semantic and cv_canonical in taxonomy()["semantic_fulfills"].get(jd_canonical, []):
-        return "semantic", 0.8
+        return "semantic", params.semantic_confidence
     return None
 
 
@@ -176,6 +197,7 @@ def assign_skills(
     *,
     enable_semantic: bool = True,
     enable_one_to_one: bool = True,
+    tuning: SkillTuning | None = None,
 ) -> tuple[list[dict], list[str]]:
     """Assign each CV skill once (or greedily per JD when 1-to-1 is disabled for ablation)."""
     requirements = [("required", entry) for entry in required]
@@ -184,7 +206,8 @@ def assign_skills(
     for jd_index, (priority, jd) in enumerate(requirements):
         for cv_index, cv in enumerate(cv_skills):
             for option_index, option in enumerate(jd.get("options", [jd])):
-                match = match_tier(option["name"], cv["name"], enable_semantic=enable_semantic)
+                match = match_tier(option["name"], cv["name"],
+                                   enable_semantic=enable_semantic, tuning=tuning)
                 if match:
                     tier, confidence = match
                     edges.append(
@@ -220,7 +243,7 @@ def assign_skills(
             method = "taxonomy_semantic"
         elif _key(canonical_skill(option["name"])) == _key(canonical_skill(cv["name"])):
             method = "taxonomy_alias"
-        elif cosine >= COSINE_THRESHOLD:
+        elif cosine >= (tuning or SkillTuning()).cosine_threshold:
             method = "tfidf_cosine"
         else:
             method = "rapidfuzz"

@@ -82,7 +82,7 @@ def score_tfidf_fulltext_batch(jd_text: str, cv_texts: list[str]) -> list[float]
 def _load_sbert_model(model_name: str = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"):
     from sentence_transformers import SentenceTransformer
 
-    return SentenceTransformer(model_name)
+    return SentenceTransformer(model_name, local_files_only=True)
 
 
 def score_sbert_batch(

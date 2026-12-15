@@ -1,0 +1,41 @@
+﻿id,group,task,evidence,expect,actual,score,passed
+C01,negation_vi,Triển khai Docker.,Chưa từng triển khai Docker.,unverified,unverified,0.0,True
+C02,negation_vi,Xây dựng API bằng Python.,Không có kinh nghiệm xây dựng API bằng Python.,unverified,unverified,0.0,True
+C03,negation_vi,Vận hành Kubernetes.,Chưa vận hành Kubernetes.,unverified,unverified,0.0,True
+C04,negation_vi,Kiểm thử Selenium.,Tôi không dùng Selenium để kiểm thử.,unverified,unverified,0.0,True
+C05,negation_vi,Tích hợp REST API.,Chưa từng tích hợp REST API.,unverified,unverified,0.0,True
+C06,negation_vi,Huấn luyện PyTorch.,Chưa huấn luyện PyTorch.,unverified,unverified,0.0,True
+C07,negation_en,Deploy Docker.,Did not deploy Docker.,unverified,unverified,0.0,True
+C08,negation_en,Build Python APIs.,I have never built Python APIs.,unverified,unverified,0.0,True
+C09,negation_en,Operate Kubernetes.,No experience operating Kubernetes.,unverified,unverified,0.0,True
+C10,negation_en,Test with Selenium.,I have not tested with Selenium.,unverified,unverified,0.0,True
+C11,negation_en,Integrate REST APIs.,Never integrated REST APIs.,unverified,unverified,0.0,True
+C12,negation_en,Train PyTorch models.,I did not train PyTorch models.,unverified,unverified,0.0,True
+C13,exposure,Deploy Docker.,Learned to deploy Docker in a course.,not_strong,unverified,0.0,True
+C14,exposure,Build Python APIs.,Studied Python API development in a tutorial.,not_strong,unverified,0.0,True
+C15,exposure,Operate Kubernetes.,Familiar with operating Kubernetes.,not_strong,unverified,0.0,True
+C16,exposure,Test Selenium.,Knowledge of Selenium testing.,not_strong,unverified,0.0,True
+C17,exposure,Triển khai Docker.,Đã học cách triển khai Docker trong khóa học.,not_strong,unverified,0.0,True
+C18,exposure,Vận hành Kubernetes.,Đang học vận hành Kubernetes.,not_strong,unverified,0.0,True
+C19,exposure,Huấn luyện PyTorch.,Tìm hiểu huấn luyện PyTorch qua bài hướng dẫn.,not_strong,unverified,0.0,True
+C20,exposure,Tích hợp REST API.,Được học tích hợp REST API.,not_strong,unverified,0.0,True
+C21,compound,Develop REST APIs; write unit tests.,Developed REST APIs.,not_strong,partial,48.9,True
+C22,compound,Deploy Docker; operate Kubernetes.,Deployed Docker.,not_strong,partial,48.6,True
+C23,compound,Triển khai Docker; viết tài liệu kỹ thuật.,Đã triển khai Docker.,not_strong,partial,49.5,True
+C24,compound,Develop React interfaces; test with Jest.,Developed React interfaces.,not_strong,partial,49.1,True
+C25,contrast,Deploy Kubernetes.,Never used Docker but deployed Kubernetes.,strong,strong,98.1,True
+C26,contrast,Triển khai Kubernetes.,Chưa dùng Docker nhưng đã triển khai Kubernetes.,strong,strong,99.3,True
+C27,context,Deploy Docker.,Deployed Docker with no downtime.,strong,strong,94.7,True
+C28,context,Triển khai Docker.,Triển khai Docker không có gián đoạn.,strong,strong,96.1,True
+C29,vietnamese_plain,Trien khai Docker.,Da trien khai Docker.,strong,strong,99.1,True
+C30,vietnamese_plain,Van hanh Kubernetes.,Van hanh Kubernetes cho dich vu.,strong,strong,97.2,True
+C31,vietnamese_plain,Tich hop REST API.,Da tich hop REST API vao ung dung.,strong,strong,95.9,True
+C32,vietnamese_plain,Xay dung API Python.,Xay dung API Python cho dich vu.,strong,strong,97.0,True
+C33,vietnamese_plain,Huan luyen PyTorch.,Da huan luyen PyTorch.,strong,strong,99.1,True
+C34,vietnamese_plain,Kiem thu Selenium.,Kiem thu Selenium cho ung dung.,strong,strong,96.4,True
+C35,cross_language,Xây dựng FastAPI.,Built FastAPI services.,strong,strong,92.8,True
+C36,cross_language,Triển khai Docker.,Deployed Docker services.,strong,strong,92.0,True
+C37,cross_language,Vận hành Kubernetes.,Operated Kubernetes clusters.,strong,strong,93.3,True
+C38,cross_language,Huấn luyện PyTorch.,Trained PyTorch models.,strong,strong,92.5,True
+C39,cross_language,Tích hợp REST API.,Integrated REST APIs into services.,strong,strong,88.3,True
+C40,cross_language,Viết tài liệu kỹ thuật.,Documented technical documentation.,strong,strong,85.0,True

@@ -1,0 +1,777 @@
+{
+  "full_system": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.558749999999996,
+    "changed_cv_count": 0,
+    "development_challenge_passes": 40
+  },
+  "without_semantic": {
+    "config": {
+      "enable_semantic": false,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.558749999999996,
+    "changed_cv_count": 0,
+    "development_challenge_passes": 40
+  },
+  "without_one_to_one": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": false,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.7625,
+    "changed_cv_count": 11,
+    "development_challenge_passes": 40
+  },
+  "without_job_fit": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": false,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 71.55375000000001,
+    "changed_cv_count": 80,
+    "development_challenge_passes": 40
+  },
+  "without_dynamic_weights": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": false,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.558749999999996,
+    "changed_cv_count": 0,
+    "development_challenge_passes": 40
+  },
+  "without_project_bonus": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": false,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 59.80375,
+    "changed_cv_count": 28,
+    "development_challenge_passes": 40
+  },
+  "without_context": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": false,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.558749999999996,
+    "changed_cv_count": 0,
+    "development_challenge_passes": 20
+  },
+  "without_atomic_tasks": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": false
+    },
+    "mean_score": 62.11749999999999,
+    "changed_cv_count": 60,
+    "development_challenge_passes": 40
+  },
+  "cosine_threshold_0.7": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.7,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.558749999999996,
+    "changed_cv_count": 0,
+    "development_challenge_passes": 40
+  },
+  "cosine_threshold_0.9": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.9,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.558749999999996,
+    "changed_cv_count": 0,
+    "development_challenge_passes": 40
+  },
+  "fuzzy_threshold_85": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 85,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.558749999999996,
+    "changed_cv_count": 0,
+    "development_challenge_passes": 40
+  },
+  "fuzzy_threshold_98": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 98,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.558749999999996,
+    "changed_cv_count": 0,
+    "development_challenge_passes": 40
+  },
+  "alias_confidence_0.8": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.8,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.208749999999995,
+    "changed_cv_count": 31,
+    "development_challenge_passes": 39
+  },
+  "alias_confidence_1": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 1,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.86125,
+    "changed_cv_count": 34,
+    "development_challenge_passes": 40
+  },
+  "semantic_confidence_0.6": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.6
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.558749999999996,
+    "changed_cv_count": 0,
+    "development_challenge_passes": 40
+  },
+  "semantic_confidence_1": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 1
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.82125,
+    "changed_cv_count": 7,
+    "development_challenge_passes": 40
+  },
+  "normalized_multiplier_0.7": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.7,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.558749999999996,
+    "changed_cv_count": 0,
+    "development_challenge_passes": 40
+  },
+  "normalized_multiplier_0.95": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.95,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.558749999999996,
+    "changed_cv_count": 0,
+    "development_challenge_passes": 40
+  },
+  "partial_threshold_20": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 20,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.967499999999994,
+    "changed_cv_count": 12,
+    "development_challenge_passes": 40
+  },
+  "partial_threshold_40": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 40,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 59.370000000000005,
+    "changed_cv_count": 29,
+    "development_challenge_passes": 40
+  },
+  "strong_threshold_70": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 70,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.558749999999996,
+    "changed_cv_count": 0,
+    "development_challenge_passes": 40
+  },
+  "strong_threshold_90": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 90,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.558749999999996,
+    "changed_cv_count": 0,
+    "development_challenge_passes": 38
+  },
+  "project_bonus_max_0": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 59.80375,
+    "changed_cv_count": 28,
+    "development_challenge_passes": 40
+  },
+  "project_bonus_max_5": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 5,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.188750000000006,
+    "changed_cv_count": 28,
+    "development_challenge_passes": 40
+  },
+  "project_bonus_max_15": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": null,
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 15,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 60.94625,
+    "changed_cv_count": 28,
+    "development_challenge_passes": 40
+  },
+  "weights_25_25_25_25": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": {
+        "job_fit": 0.25,
+        "skill_match": 0.25,
+        "experience_match": 0.25,
+        "education_match": 0.25
+      },
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 71.13374999999999,
+    "changed_cv_count": 80,
+    "development_challenge_passes": 40
+  },
+  "weights_50_30_10_10": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": {
+        "job_fit": 0.5,
+        "skill_match": 0.3,
+        "experience_match": 0.1,
+        "education_match": 0.1
+      },
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 57.970000000000006,
+    "changed_cv_count": 77,
+    "development_challenge_passes": 40
+  },
+  "weights_30_45_15_10": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": {
+        "job_fit": 0.3,
+        "skill_match": 0.45,
+        "experience_match": 0.15,
+        "education_match": 0.1
+      },
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 62.11625,
+    "changed_cv_count": 78,
+    "development_challenge_passes": 40
+  },
+  "weights_35_35_20_10": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": {
+        "job_fit": 0.35,
+        "skill_match": 0.35,
+        "experience_match": 0.2,
+        "education_match": 0.1
+      },
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 62.364999999999995,
+    "changed_cv_count": 80,
+    "development_challenge_passes": 40
+  },
+  "weights_35_30_15_20": {
+    "config": {
+      "enable_semantic": true,
+      "enable_one_to_one": true,
+      "enable_job_fit": true,
+      "enable_dynamic_weights": true,
+      "enable_project_bonus": true,
+      "weights": {
+        "job_fit": 0.35,
+        "skill_match": 0.3,
+        "experience_match": 0.15,
+        "education_match": 0.2
+      },
+      "tuning": {
+        "cosine_threshold": 0.82,
+        "fuzzy_threshold": 92.0,
+        "alias_confidence": 0.95,
+        "normalized_multiplier": 0.9,
+        "semantic_confidence": 0.8
+      },
+      "partial_threshold": 30.0,
+      "strong_threshold": 80.0,
+      "project_bonus_max": 10.0,
+      "enable_context": true,
+      "enable_atomic_tasks": true
+    },
+    "mean_score": 65.455,
+    "changed_cv_count": 80,
+    "development_challenge_passes": 40
+  }
+}

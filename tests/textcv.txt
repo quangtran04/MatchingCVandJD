@@ -1,10 +1,10 @@
-TRAN ANH QUANG
+EXAMPLE CANDIDATE
 AI Developer Intern
-Ó +84 352 413 335 ⋄½ Ha Noi City, Viet Nam ⋄R taquangk63@gmail.com ⋄ quangtran04
+Ó +84 000 000 000 ⋄½ Ha Noi City, Viet Nam ⋄R candidate@example.com ⋄ candidate-demo
 SUMMARY
 I’m an Information Technology student at the University of Transport and Communications with a strong interest
 in Artificial Intelligence and Data. I have completed AI training through Viet Nguyen AI, participated in AI-related
-academic projects, and am currently working as an AI Intern at iVista Technology. I am seeking an AI Developer In-
+academic projects, and am currently working as an AI Intern at Example Technology. I am seeking an AI Developer In-
 ternship where I can apply my knowledge of Machine Learning, Large Language Models (LLMs), Retrieval-Augmented
 Generation (RAG), and software development while gaining hands-on experience in real-world AI applications.
 EDUCATION
@@ -30,7 +30,7 @@ Language
 • Reading technical documentation
 • Basic communication
 EXPERIENCE
-AI Intern — iVista Technology
+AI Intern — Example Technology
 07/2026 – Present
 • Participated in AI software development projects under the guidance of senior developers.
 • Worked with Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI chatbot systems.
@@ -38,7 +38,7 @@ AI Intern — iVista Technology
 • Learned prompt engineering, document chunking, vector databases, and AI model integration.
 • Collaborated with team members using Git, Docker, PostgreSQL, and REST APIs in an Agile environment.
 PROJECTS
-• Bee Assistant - AI Chatbot
+• Demo Assistant - AI Chatbot
 05/2026 – 07/2026
 – Developed an AI-powered chatbot to answer beekeeping-related questions using Large Language Models
 (LLMs) and Retrieval-Augmented Generation (RAG).

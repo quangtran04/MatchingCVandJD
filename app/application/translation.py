@@ -4,9 +4,9 @@ from __future__ import annotations
 
 import re
 from collections import OrderedDict
+from collections.abc import Iterable
 from concurrent.futures import ThreadPoolExecutor
 from threading import Lock
-from typing import Iterable
 
 import requests
 
@@ -106,9 +106,7 @@ def should_skip_translation(text: str, target_lang: str = "") -> bool:
     for pat in _SKIP_PATTERNS:
         if pat.fullmatch(stripped):
             return True
-    if target_lang == "vi" and _is_already_vietnamese(stripped):
-        return True
-    return False
+    return target_lang == "vi" and _is_already_vietnamese(stripped)
 
 
 def _cache_get(target_lang: str, text: str) -> str | None:
@@ -152,7 +150,7 @@ def _google_translate_raw(
             return None
         parts = [seg[0] for seg in data[0] if isinstance(seg, list) and seg and seg[0]]
         return "".join(parts) if parts else None
-    except Exception:
+    except (requests.RequestException, ValueError, TypeError):
         return None
 
 

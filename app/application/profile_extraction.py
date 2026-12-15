@@ -443,7 +443,7 @@ def _extract_entries(section: str, kind: str) -> list[dict[str, str]]:
             details = [
                 _strip_markdown(_strip_bullet(line)) for line in block[1:] if line != date_line
             ]
-        entry = {"title": title, "details": _collapse(" ".join(details))}
+        entry = {"title": title, "details": "\n".join(_collapse(line) for line in details)}
         if date:
             entry["date"] = date
         entries.append(entry)

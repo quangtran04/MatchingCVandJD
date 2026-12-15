@@ -178,7 +178,7 @@ def create_app() -> FastAPI:
             if request.include_sbert:
                 try:
                     sbert_scores = score_sbert_batch(request.jd_text, cv_texts)
-                except Exception:
+                except (ImportError, OSError, ValueError, RuntimeError):
                     sbert_scores = None
 
         rows: list[dict[str, Any]] = []
