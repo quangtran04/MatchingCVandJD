@@ -1,0 +1,42 @@
+TRỊNH QUỐC KHÁNH
+IT Intern
+Ngày sinh: 15/05/2004 | Giới tính: Nam | 0982 415 730 | quockhanh.trinh.it@gmail.com | Quận 9, TP. Thủ Đức, TP. Hồ Chí Minh
+========================================================================
+
+MỤC TIÊU NGHỀ NGHIỆP
+--------------------
+Sinh viên năm cuối ngành CNTT tại Cao đẳng Công nghệ Thủ Đức, có nền tảng về OOP, SQL và kinh nghiệm thực tập Backend cùng các dự án Web, Android. Mong muốn ứng tuyển vị trí IT Intern để vận dụng kiến thức kỹ thuật vào dự án thực tế, rèn luyện quy trình phát triển phần mềm chuyên nghiệp và định hướng trở thành Software Engineer trong 2 năm tới.
+
+HỌC VẤN
+-------
+Cao đẳng Công nghệ Thủ Đức  [2022 - Hiện tại]
+  Công nghệ thông tin • Tiếng Anh chuyên ngành: 8.0/10
+  * Các học phần trọng tâm: Phát triển ứng dụng Web, Python cơ bản & nâng cao, Lập trình hướng đối tượng (OOP), Hệ quản trị Cơ sở dữ liệu (SQL), Cấu trúc dữ liệu & Giải thuật.
+
+
+KINH NGHIỆM LÀM VIỆC
+--------------------
+Goldeneye Technologies — Backend Developer Intern  [07/2026 - 09/2026]
+  * Công nghệ sử dụng: Golang, gRPC (Protocol Buffers), Git, Postman.
+  * Mô tả công việc: Tham gia xây dựng, hoàn thiện các API gRPC và phối hợp quản lý mã nguồn qua Git.
+
+
+KỸ NĂNG CHUYÊN MÔN
+------------------
+- Phát triển Web: HTML, CSS, JavaScript, PHP (Laravel), Golang.
+- Kiến trúc & Giao thức: OOP, RESTful API, gRPC.
+- Ngôn ngữ khác: Python, Kotlin (Android), Java, C#.
+- Cơ sở dữ liệu & Công cụ: MySQL, SQLite, Git.
+
+CÁC KỸ NĂNG
+-----------
+Làm việc nhóm & độc lập, tư duy giải quyết vấn đề, chủ động tự học & thích nghi nhanh.
+
+DỰ ÁN
+-----
+Hệ thống bán hàng điện tử | Backend Developer  [02/2026 - 05/2026]
+  * Hệ thống Web Thương mại điện tử kinh doanh thiết bị công nghệ bao gồm hệ quản trị Admin Panel toàn diện và trang mua sắm phía Client.
+
+Ứng dụng Di động Quản lý Tiết kiệm Cá nhân | Mobile Developer & QA Lead  [09/2025 - 12/2025]
+  * Phát triển các màn hình và logic quản lý khoản tiết kiệm, theo dõi tiến độ mục tiêu tài chính cá nhân và lưu trữ dữ liệu cục bộ bằng SQLite.
+  * Lập kịch bản kiểm thử (test case), kiểm tra luồng nghiệp vụ và tổng hợp lỗi để đảm bảo tính ổn định trước khi hoàn thiện sản phẩm.

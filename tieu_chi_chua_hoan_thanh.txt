@@ -1,8 +1,14 @@
-Còn thiếu bằng chứng để hoàn tất đánh giá v2:
-1. Hai phiếu chấm độc lập 80 CV đã điền điểm, reviewer và source đúng nguồn.
-2. Hai phiếu kiểm tra 32 bằng chứng đã điền verdict.
-3. Ground truth trích xuất độc lập tối thiểu 50 CV phát triển.
-4. Tổng 20 CV giữ riêng và bộ nhãn tương ứng; người dùng bổ sung sau.
-5. Chạy thống kê có nhãn và cập nhật các bảng, kết luận, hạn chế trong DOCX.
+Còn thiếu duy nhất phần điền nhãn người thật để hoàn tất đánh giá v2:
+1. Hai phiếu chấm độc lập 80 CV phát triển (`labeling_kit/current_dataset/rater_1_labels.csv`, `rater_2_labels.csv`) và 20 CV holdout (`labeling_kit/holdout/rater_1_labels.csv`, `rater_2_labels.csv`) — điền `score_1_5`, `reviewer`, `source=human`.
+2. Hai phiếu kiểm tra 32 bằng chứng cho phát triển và holdout (`evidence_rater_1.csv`, `evidence_rater_2.csv`) — điền `verdict`, `reviewer`, `source=human`.
+3. Ground truth trích xuất độc lập tối thiểu 50 CV phát triển (`labeling_kit/current_dataset/extraction_ground_truth.jsonl`) và 20 CV holdout (`labeling_kit/holdout/extraction_ground_truth.jsonl`).
+4. Sau khi điền xong các phiếu trên:
+   - Chạy `python -m scripts.reproduce_all` (bằng môi trường có `sentence-transformers` để `baseline_sbert=complete`).
+   - Chạy `python -m scripts.update_report_v2` để tự động cập nhật bảng số liệu Chương 5 trong `baocao/baocao_hoan_chinh_da_ra_soat.docx` và xuất `evaluation_results/v2/report_tables_v2.md`.
+
+Đã hoàn thành trong đợt này:
+- Tích hợp 20 CV giữ riêng (`CV_JD_Holdout/`, 4 JD × 5 CV, 0 trùng lặp) và sinh đủ bộ phiếu chấm `labeling_kit/holdout/`.
+- Rút gọn toàn bộ câu dài (> 45 từ về 0 câu), cập nhật 114 unit test và bổ sung tài liệu tham khảo tiếng Việt (tổng 17 mục) trong `baocao/baocao_hoan_chinh_da_ra_soat.docx`.
+- Tạo giao diện web chấm nhãn cục bộ (`python -m scripts.labeling_ui`) và script tự động đổ số liệu v2 vào DOCX (`python -m scripts.update_report_v2`).
 
 Điểm gợi ý tự động không thay nhãn người. Xem nhanxet.md và docs/EVALUATION_PROTOCOL.md.

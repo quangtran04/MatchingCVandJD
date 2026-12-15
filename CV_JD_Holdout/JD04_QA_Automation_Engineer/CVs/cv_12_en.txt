@@ -1,0 +1,41 @@
+TRẦN THANH PHONG
+Software Engineering Student / Full-Stack Developer
+Quận 1, TP. Hồ Chí Minh, Việt Nam | 0905 678 901 | thanhphong.tran.cs@gmail.com
+========================================================================
+
+EDUCATION
+---------
+VNUHCM – University of Science  [Sep. 2024 – 2028 (Expected)]
+  Third-year undergraduate, Faculty of Information Technology • Ho Chi Minh City, Vietnam
+  * GPA 3.46/4.00 | English IELTS 7.0 (Overall)
+  * Coursework: Web Development, Software Engineering, Databases, DSA, OOP
+
+
+PROJECTS
+--------
+Froódge  [Oct. 2026 – Nov. 2026]
+  Full-stack team project | React, Node.js, Express, Prisma, PostgreSQL
+  * React screens and Express REST APIs for registration, sign-in, and household invitations. Prisma migrations define accounts, sessions, and memberships in PostgreSQL.
+  * Server-side role checks for ownership transfers, with Vitest integration tests and Playwright end-to-end tests for account, household, and recipe workflows.
+  * Private and published recipes, bookmarks, and bilingual filters. A data migration standardized existing tags and preserved custom tags.
+  * Collaborated in Scrum sprints using Jira and pull requests. Automated CI checks formatting and documentation on pull requests.
+
+DietDiary  [Oct. 2026 – Present]
+  Personal project | React, TypeScript, Supabase, PostgreSQL
+  * A sort index and pagination before JSON serialization reduced median first-page query time from 22.28 ms to 3.06 ms across 12 QA runs on 1,005 USDA records.
+  * Accent-insensitive Vietnamese search with typo suggestions and 24-item pages. The shared React frontend runs on Android and Windows via Capacitor and Electron.
+  * Diary writes use retry keys to prevent duplicates. QA verified PostgreSQL row-level security with two Google accounts.
+  * Nutrition-label scanning uses a Supabase Edge Function with server-side request limits and returns an editable draft for review.
+
+RemotePC  [Aug. 2026]
+  Windows administration project | C#, .NET 8, ASP.NET Core, WinForms, JavaScript
+  * JavaScript dashboard backed by ASP.NET Core APIs, with a WinForms interface for starting, stopping, and monitoring the server.
+  * ASP.NET Core middleware checks authentication and CSRF tokens. The self-contained Windows x64 package includes a SHA-256 checksum.
+
+
+TECHNICAL SKILLS
+----------------
+- Languages & Web: JavaScript, TypeScript, C#, SQL, HTML, CSS
+- Frontend & Backend: React, Node.js, Express, .NET 8, ASP.NET Core, REST APIs
+- Data & Testing: PostgreSQL, Prisma, Supabase, Vitest, Playwright
+- Tools & Workflow: Git, Jira, Scrum

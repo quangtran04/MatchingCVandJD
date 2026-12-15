@@ -1,0 +1,60 @@
+PHẠM TRUNG HIẾU
+Embedded Software Intern
+Quận 10, TP. Hồ Chí Minh | 0914 256 890 | trunghieu.pham.embedded@gmail.com
+========================================================================
+
+PROFILE
+-------
+Computer Engineering student at Ho Chi Minh City University of Technology (HCMUT) seeking an Embedded Software Intern role. Strong foundation in C/C++, microcontroller firmware development (STM32, ESP32), peripheral interfacing, and hardware-software debugging. Experienced in bridging software logic with physical sensors and hardware boards, optimizing workflows under resource constraints, and applying systematic testing on both simulators and real devices.
+
+EDUCATION
+---------
+Ho Chi Minh City University of Technology, VNU-HCM  [2023 – Present]
+  Bachelor of Computer Engineering
+  * Relevant coursework: Embedded Systems, Microprocessors, Computer Architecture, Operating Systems, Digital Logic Design, and Data Structures & Algorithms.
+
+
+PROJECT EXPERIENCE
+------------------
+STM32 Embedded Systems Lab Projects  [2025]
+  * Developed microcontroller firmware in C using STM32 HAL, structuring deterministic finite state machines (FSMs) and cooperative task scheduling for responsive real-time control.
+  * Interfaced and configured MCU peripherals including UART, ADC, timer interrupts, button debouncing, and LED displays; debugged and verified behavior using STM32CubeIDE and Proteus.
+
+PlatformIO IoT System with YoloUNO (ESP32) & TinyML  [Nov 2025 – Dec 2025]
+  * Built an ESP32-based smart IoT system in PlatformIO, integrating physical sensors and displays with MQTT and WebSocket telemetry for real-time data collection and cloud remote control.
+  * Deployed on-device TinyML anomaly detection directly on resource-constrained microcontroller hardware, balancing inference execution with sensing and network communication tasks.
+
+Neural Network Systems Coursework (C++)  [2024]
+  * Implemented modular C++ classification pipelines from scratch using custom linked-list and dynamic-array data structures, dataset/dataloader abstractions, FC/ReLU/Softmax layers, and Makefile build automation.
+
+GCD Arithmetic Core on AMD Xilinx Arty Z7  [2026]
+  * Designed parameterized, synthesizable Verilog-2001 cores (Euclidean, binary Stein, extended, and rational GCD) with a standardized start/ready/busy/done handshake interface and deployed a hardware demo on the Arty Z7 FPGA board.
+  * Built automated Vivado XSim Tcl and Icarus Verilog/PowerShell regression suites with directed/random testcases, software reference-model comparisons, and timeout watchdogs to validate edge cases on simulation and hardware.
+
+Petri Net Analysis Toolkit  [2025]
+  * Analyzed 1-safe Petri nets from PNML using BFS, BDD, and ILP for deadlock detection and optimal marking, benchmarking up to 1,048,576 states with roughly 900x speedup over BFS.
+
+
+TECHNICAL SKILLS
+----------------
+- Embedded & Firmware: C, STM32 HAL, PlatformIO (ESP32), FSMs, Timer Interrupts, Cooperative Scheduling, TinyML
+- Peripherals & Protocols: UART, ADC, GPIO (Button Debouncing, LED Displays), MQTT, WebSocket
+- Programming & CS: C/C++ (OOP, Custom Data Structures), Python, Algorithms, Operating Systems
+- Hardware, Debug & Tools: STM32CubeIDE, Proteus, Arty Z7 FPGA, Verilog-2001, VHDL, Vivado XSim, Makefile, Git, Linux/Unix
+
+CERTIFICATIONS
+--------------
+- Microsoft Office Specialist: Excel (900/1000): 2026 – 2030
+- IELTS Academic (6.5): 2022 – 2024
+
+ACTIVITIES
+----------
+NASA Space Apps Challenge 2026 — Participant  [14–15 November 2026]
+
+University of Science Astronomy Club (USAC)  [2023 – Present]
+  Technical Board Member; contributed to astronomy outreach and scientific-learning events.
+
+
+LANGUAGES
+---------
+Vietnamese: Native • English: Fluent

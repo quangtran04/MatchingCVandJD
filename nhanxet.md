@@ -15,9 +15,9 @@ Nhận xét gốc của thầy giữ nguyên trong `chamlai.txt`. Tệp này ghi
 | Ablation/độ nhạy | Đã chạy nhiều cấu hình, có điểm từng CV và số ca hành vi đạt; thống kê so nhãn đang chờ. |
 | CI, đồng thuận, phân tích lỗi | Đã triển khai, chặn khi thiếu nhãn; bootstrap theo JD, xử lý hòa điểm/metric không xác định. |
 | Độ phủ taxonomy | Có phép đo trên kỹ năng gold; chưa có gold để xuất giá trị. |
-| 20 CV giữ riêng | Chờ người dùng bổ sung; có loader chống trùng và luồng đánh giá riêng. |
+| 20 CV giữ riêng | Đã tích hợp đủ 20 CV mới (4 JD × 5 CV, 0 trùng lặp) vào `CV_JD_Holdout/` và sinh đủ phiếu chấm trong `labeling_kit/holdout/`. |
 | Dọn mã/dữ liệu cá nhân | Đã bỏ phụ thuộc và placeholder không dùng, ẩn danh fixture, chuyển kết quả cũ vào legacy; có bản sao lưu cục bộ các tệp đã bỏ. |
-| Pytest/lint/tái lập | 114 test đạt, Ruff đạt; script reproduce_all chạy toàn bộ. |
-| DOCX: kết luận, tham khảo, phân công, văn phong | Chưa cập nhật theo số liệu v2 trong đợt sửa mã này. Cần chốt nhãn và thực nghiệm trước khi thay các bảng kết quả. |
+| Pytest/lint/tái lập | 114 test đạt, Ruff đạt; script reproduce_all chạy toàn bộ; đã thêm giao diện chấm nhãn cục bộ (`scripts/labeling_ui.py`). |
+| DOCX: kết luận, tham khảo, phân công, văn phong | Đã rút gọn toàn bộ câu dài (>45 từ về 0 câu), cập nhật 114 test và bổ sung 17 tài liệu tham khảo (gồm CV IE & person-job fit tiếng Việt). Bảng số liệu Chương 5 chờ nhãn người thật rồi chạy `python -m scripts.update_report_v2`. |
 
 Xem `evaluation_results/v2/run_status.json` để biết đầu ra nào đầy đủ. Hiện `official_results_complete=false`; không đủ căn cứ kết luận đạt 8,5–10 điểm. Điểm gợi ý tự động được ghi rõ nguồn, không gán cho Quang hoặc Lâm. Hướng dẫn: `docs/EVALUATION_PROTOCOL.md`.

@@ -1,0 +1,56 @@
+NGUYỄN GIA BẢO
+Backend Developer
+Quận 7, TP. Hồ Chí Minh | 0915 753 707 | giabao.nguyen.be@gmail.com
+========================================================================
+
+SUMMARY
+-------
+Computer Science student at Laney College focused on Java backend development, with a habit of tracking down hard bugs like race conditions and out-of-sync payments and learning the tools to fix them. Seeking a Backend Developer Internship.
+
+EDUCATION
+---------
+Laney College  [2024 – Present]
+  Computer Science | GPA: 3.8/4.0 | Expected Transfer: Spring 2028
+  * Relevant Coursework: Data Structures, Object-Oriented Programming (Java), Discrete Math
+
+
+TECH STACK
+----------
+- Languages: Java, C++, SQL
+- Backend: Spring Boot, Spring Security, Spring Data JPA, JWT, OAuth2, Stripe API
+- Data: MySQL, Redis, Elasticsearch
+- Testing & Tools: JUnit, Mockito, Swagger/OpenAPI, Git, Gradle, Docker, Postman
+
+PROJECTS
+--------
+Mini-OTA  [Jul 2026 – Present]
+  Backend Developer (team of 2) | Spring Boot, MySQL, Redis, Elasticsearch, Stripe
+  * Hotel booking platform for Vietnam with map search and online card payments.
+  * Led the backend: designed and built the booking, payment and search modules, with REST APIs documented in Swagger (OpenAPI) for the frontend.
+  * Double booking: two guests could book the same room for the same night. Fixed with MySQL row locks and a room-night calendar table, plus an idempotency key so a retried request never creates a second booking.
+  * Payment state out of sync: a booking could stay pending after the guest had paid. Synced Stripe through webhooks, plus a cron job that checks Stripe before it cancels an expired booking.
+  * Slow, strict hotel search: SQL couldn't handle typos or Vietnamese accents. Moved search to Elasticsearch, which tolerates typos, ignores accents, and filters by map area.
+  * Access rules locked in code: changing permissions needed a redeploy, and old JWTs kept old rights. Built RBAC where admins assign any of 56 permissions from the dashboard, plus a token version checked against Redis so changes take effect instantly.
+  * Slow listing pages: loading a hotel's bookings with guests, rooms and room types fired one extra query per row (N+1). Used JPQL fetch joins so the manager booking list loads in a single query.
+
+Blackjack  [Apr 2026 – May 2026]
+  Solo project | C++14, libcurl, Spring Boot, MySQL
+  * Terminal Blackjack game with full casino rules and saved game history.
+  * Game rules: 3-deck shoe that reshuffles below 25%, split up to 4 times, double down, surrender and insurance, built with OOP classes for Deck, Hand, Player and Dealer.
+  * Ace scoring: counted each Ace as 11 and turned Aces into 1 one at a time whenever the hand went over 21.
+  * Split: each hand keeps its own bet and action history; tested edge cases (A+A split, double down, blackjack, push) by stacking the deck in a fixed order.
+  * Game history: saves every round as JSON to a small Spring Boot + MySQL REST API through libcurl; the game keeps running if the API is down.
+
+
+EXPERIENCE
+----------
+Gia Truyen Pho | Kitchen Assistant & Server — Ho Chi Minh City, Vietnam  [Jan 2022 – Feb 2024]
+  * Worked kitchen and floor: prepped and plated dishes, took orders and served tables during rush hours.
+
+APA Milk Tea | Waiter — Bien Hoa, Vietnam  [Aug 2019 – Dec 2021]
+  * Took orders, served drinks and handled cash in a busy shop, working closely with teammates to keep service fast.
+
+
+LANGUAGES
+---------
+Vietnamese (native), English

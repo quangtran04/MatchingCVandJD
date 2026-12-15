@@ -6,12 +6,13 @@
   "pending": {
     "human_ratings": "Human annotations require source=human and reviewer ID",
     "extraction_ground_truth": "Need >= 50 independent extraction labels; have 0",
-    "evidence_review": "Missing/invalid evidence verdict: ('E32',)"
+    "evidence_review": "Missing/invalid evidence verdict: ('E32',)",
+    "baseline_sbert": "unavailable: ModuleNotFoundError"
   },
   "ranking": null,
   "extraction": null,
   "human_evidence": null,
-  "baseline_sbert": "complete",
+  "baseline_sbert": "unavailable: ModuleNotFoundError",
   "development_challenges": {
     "n": 40,
     "passed": 40,

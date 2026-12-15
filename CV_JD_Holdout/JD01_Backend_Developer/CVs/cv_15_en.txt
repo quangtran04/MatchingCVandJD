@@ -1,0 +1,51 @@
+LÊ HOÀNG PHÚC
+Java Backend Developer
+TP. Thủ Đức, TP. Hồ Chí Minh, Việt Nam | 0933 617 824 | hoangphuc.le.java@gmail.com
+========================================================================
+
+EDUCATION
+---------
+University of Information Technology  [Sep 2023 — Expected Sep 2027]
+  Information Technology • Ho Chi Minh City, Vietnam
+  * Cumulative GPA: 3.0/4.0
+  * Relevant Coursework: Data Structures & Algorithms, Object Oriented Programming, Database Management Systems, Operating Systems, Computer Networks, Software Analysis and Design, Internet and Web Technologies, etc.
+
+
+PROJECTS
+--------
+Uniclub E-Commerce  [June 2026 — Sep 2026]
+  Team Project
+  * Architected and developed a robust RESTful API backend using Spring Boot for an e-commerce platform, handling products, variants, orders, and payments with integration to VietQR for dynamic payment generation.
+  * Implemented secure user authentication and role-based access control using Spring Security and JWT, including login attempt monitoring to prevent brute-force attacks.
+  * Optimized system performance and reduced database load by integrating Redis for caching frequently accessed data.
+  * Engineered an asynchronous, event-driven Mail Notification Service using Apache Kafka, applying the Transactional Outbox pattern to ensure reliable message delivery and system consistency.
+  * Designed and managed complex relational database schemas using Spring Data JPA and MySQL.
+  * Technologies: Java, Spring Boot, Spring Security, MySQL, Redis, Apache Kafka, JWT, VietQR API, Git.
+
+Customer Relationship Management System  [April 2026 — June 2026]
+  Personal Project
+  * Developed a layered MVC architecture using Java Servlet, ensuring clean code separation and maintainability.
+  * Implemented secure authentication and authorization mechanisms using custom servlet filters to protect routes and manage user sessions.
+  * Built a responsive server-side rendered UI using JSP and Bootstrap 5, delivering complete CRUD operations for User, Role, Task, and Job management modules.
+  * Technologies: Java Servlet, JSP, MySQL, Bootstrap 5, Git
+
+Dynamic News Portal Website  [Oct 2025 — Dec 2025]
+  Academic Assignment - Internet and Web Technologies
+  * Developed a full-featured Content Management System using Flask Python and MySQL, enabling seamless digital content administration and scalable backend architecture.
+  * Implemented secure user management and authentication, including role-based access control, password encryption, and comprehensive profile management features.
+  * Engineered an administrative dashboard with full CRUD capabilities for managing articles, users, and comments, while optimizing data handling for stable system performance.
+
+
+TECHNICAL SKILLS
+----------------
+- Programming Languages: Java (Core, OOP, Collections), JavaScript, Python, C++.
+- Back-End Development: Spring Boot (Spring Web/MVC, Spring Security, Spring Data JPA), RESTful API, JWT, Layered Architecture (Controller-Service-Repository).
+- Databases & Messaging: MySQL, Microsoft SQL Server, Redis, Apache Kafka.
+- Front-End Development: HTML5, CSS3, JavaScript, Bootstrap 5, JSP.
+- Development Tools: Docker, Git (GitLab), Postman, IntelliJ IDEA, AI Coding Assistants (Claude, Codex).
+- System Design & Modeling: PlantUML, Draw.io, Figma.
+
+LANGUAGES
+---------
+  * Vietnamese: Native.
+  * English: Professional Working Proficiency (TOEIC: 885/990).

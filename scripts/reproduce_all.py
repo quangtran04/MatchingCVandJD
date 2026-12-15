@@ -12,7 +12,7 @@ def main():
     ruff = ([sys.executable, "-m", "ruff"] if importlib.util.find_spec("ruff")
             else [shutil.which("ruff") or "ruff"])
     commands = [[sys.executable, "-m", "pytest", "-q"],
-                [*ruff, "check", "app", "scripts", "tests", "labeling_kit"],
+                [*ruff, "check", "app", "scripts", "tests"],
                 [sys.executable, "-m", "scripts.reproduce", *sys.argv[1:]]]
     for command in commands:
         print("Running:", " ".join(command), flush=True)

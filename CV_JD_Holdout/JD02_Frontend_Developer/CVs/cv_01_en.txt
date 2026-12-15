@@ -1,0 +1,49 @@
+NGUYEN MINH DUC
+Full-Stack Developer (React, Next.js, NestJS, PostgreSQL)
+Quận 7, TP. Hồ Chí Minh | +84 912 345 678 | minhduc.nguyen.dev@gmail.com | linkedin.com/in/nguyen-minh-duc-dev
+========================================================================
+
+SUMMARY
+-------
+Full-stack TypeScript developer who ships end to end: interned at OptiSigns (US SaaS), taking a multi-tenant product from spec to live in 3 months, and launched Wordmet, a live app with real payments, in Nov 2026. Fixes bugs test-first and verifies AI-written code with tests and review before it ships.
+
+EDUCATION
+---------
+University of Information Technology – VNU-HCM  [Sep 2023 – Jun 2027]
+  Bachelor of Software Engineering (expected Jun 2027) • GPA 3.24/4.0 • Coursework completed, available full-time
+
+
+EXPERIENCE
+----------
+OptiSigns Inc.  [Jul 2026 – Sep 2026]
+  Full Stack Engineer Intern — Ho Chi Minh City (on-site)
+  * Venue staff had no single place to schedule media to many screens: built the React console and NestJS API (120+ endpoints, RBAC for 4 roles) from a written spec and took it live in 3 months.
+  * Two operators editing one playlist silently overwrote each other: wrote the failing test first, then added optimistic concurrency so the second save gets a 409; one of 18 defects fixed test-first, all under mentor code review.
+  * Shop screens lose internet, and a blank screen is visible: built an offline-first player PWA (IndexedDB, service worker) and a Google Drive sync (OAuth PKCE, webhooks, backoff on 429s).
+  * AI-generated code is hard to trust at speed: built a Claude Code harness (spec, build, test-first checkpoints) and shipped with 1,700+ unit and 26 Playwright tests.
+
+
+PROJECTS
+--------
+Wordmet – English Vocabulary Learning App | wordmet.vn  [Oct 2026 – Nov 2026]
+  Solo developer, live since Nov 2026 • Next.js, React, NestJS, Prisma, PostgreSQL, Redis, BullMQ
+  * Vietnamese learners review words daily on phone and desktop: took the product from a Figma design to production with a Next.js 16 learner app (vi/en, light/dark), a 30+ screen React admin console, and a NestJS API.
+  * Payment webhooks arrive late, twice, or never: integrated payOS with HMAC checks, a unique dedupe key, an hourly reconcile job, and a review queue for wrong amounts; a real order has been paid end to end.
+  * A retried request must not write twice: built Idempotency-Key replay on a 240+ endpoint REST API with PostgreSQL advisory locks, plus row locks so a second device answering gets a 409.
+  * AI questions can be wrong and cost money: built a gateway over OpenAI and Anthropic (timeout, retry, daily caps, cost ledger); rules, not the model, grade answers, with a non-AI fallback.
+  * A failed release must not reach users: every PR runs 7,000+ Vitest and Playwright tests and a migration-drift check; deploys back up, migrate, health-check, and auto-revert on failure.
+
+ATS Platform – AI Recruiting & Mock Interview System  [Mar 2026 – Oct 2026]
+  Full-stack developer • Next.js, React, NestJS, Prisma, PostgreSQL, Redis, BullMQ, Socket.IO
+  * CV screening is slow and an LLM's score is hard to audit: Gemini returns sub-scores, code applies the weights and decides interview or reject, and bulk screening queues up to 50 applications on BullMQ.
+  * Recruiters need to move and compare candidates fast: built a drag-and-drop Kanban with optimistic updates, 1–5 interview scorecards, and a side-by-side view of 2 to 4 candidates in Next.js.
+  * A nested DTO let a candidate PATCH their own role to admin: found it in a self-run audit; the same request now returns 400 and the role is unchanged.
+
+
+SKILLS
+------
+- Frontend: TypeScript, JavaScript, React, Next.js (App Router), TanStack Query, Tailwind CSS, Vite, HTML/CSS
+- Backend & Data: Node.js, NestJS, REST API design, SQL, PostgreSQL, Prisma, MongoDB, Redis, BullMQ, Socket.IO
+- Testing & Delivery: Vitest, Jest, Playwright, Git, CI/CD, Docker, Linux, Cloudflare Workers
+- AI-Assisted Dev: Claude Code (custom workflows, hooks), OpenAI Codex, OpenAI / Anthropic / Gemini APIs
+- Other: Data structures & algorithms, OOP, code review • English (IELTS 6.0), Vietnamese (native)
