@@ -1,23 +1,22 @@
-# Đối chiếu việc sửa theo chamlai.txt — 15/12/2026
+# Đối chiếu việc sửa theo chamlai.txt — 16/12/2026
 
-Nhận xét gốc của thầy giữ nguyên trong `chamlai.txt`. Tệp này ghi trạng thái thực hiện, không phải đánh giá mới của thầy hoặc cam kết điểm số.
+Nhận xét gốc giữ nguyên trong chamlai.txt. Trạng thái dưới đây dựa trên lần kiểm tra và tái chạy hiện tại.
 
-| Yêu cầu | Trạng thái hiện tại |
+| Yêu cầu | Trạng thái đã kiểm tra |
 | --- | --- |
-| 4 JD × 20 CV, đa ngôn ngữ | Dataset hiện có; manifest và hash trong evaluation_results/v2/development. |
-| Xóa tự sinh nhãn người | Đã thay pipeline cũ; nhãn tự động không được nhận làm ground truth. |
-| Hai người chấm độc lập 80 CV | Chưa có phiếu điền hợp lệ trong ZIP; đã tạo mẫu khớp dataset. |
-| Kiểm tra 32 bằng chứng | Đã đóng băng, tạo hai phiếu và file nhận xét AI riêng; chưa có verdict người chấm hợp lệ. |
-| Trích xuất trên ít nhất 50 CV | Đã có validator/metric, chưa có đáp án độc lập điền đủ. |
-| Job Fit, phủ định, tiếng Việt | Đã sửa luật, giữ bằng chứng/mức độ; phạm vi xử lý hữu hạn. |
-| 40 ca thử thách | Đã có 40 ca phát triển, đạt 40/40; không phải tập giữ riêng. |
-| 3 baseline | Đã chạy điểm keyword/TF-IDF/SBERT cho cùng 80 CV. Chưa có nhãn để kết luận hệ thống nào tốt hơn. |
-| Ablation/độ nhạy | Đã chạy nhiều cấu hình, có điểm từng CV và số ca hành vi đạt; thống kê so nhãn đang chờ. |
-| CI, đồng thuận, phân tích lỗi | Đã triển khai, chặn khi thiếu nhãn; bootstrap theo JD, xử lý hòa điểm/metric không xác định. |
-| Độ phủ taxonomy | Có phép đo trên kỹ năng gold; chưa có gold để xuất giá trị. |
-| 20 CV giữ riêng | Đã tích hợp đủ 20 CV mới (4 JD × 5 CV, 0 trùng lặp) vào `CV_JD_Holdout/` và sinh đủ phiếu chấm trong `labeling_kit/holdout/`. |
-| Dọn mã/dữ liệu cá nhân | Đã bỏ phụ thuộc và placeholder không dùng, ẩn danh fixture, chuyển kết quả cũ vào legacy; có bản sao lưu cục bộ các tệp đã bỏ. |
-| Pytest/lint/tái lập | 114 test đạt, Ruff đạt; script reproduce_all chạy toàn bộ; đã thêm giao diện chấm nhãn cục bộ (`scripts/labeling_ui.py`). |
-| DOCX: kết luận, tham khảo, phân công, văn phong | Đã rút gọn toàn bộ câu dài (>45 từ về 0 câu), cập nhật 114 test và bổ sung 17 tài liệu tham khảo (gồm CV IE & person-job fit tiếng Việt). Bảng số liệu Chương 5 chờ nhãn người thật rồi chạy `python -m scripts.update_report_v2`. |
+| 4 JD × 20 CV, đa ngôn ngữ | Đủ 80 CV phát triển; có manifest/hash. |
+| Loại nhãn tự động khỏi đánh giá người | Pipeline chặn nguồn tự động và phiếu thiếu; kết quả lịch sử không dùng làm nhãn v2. |
+| Hai người chấm độc lập 80 CV | Phiếu 1 có 11/80 điểm; phiếu 2 chưa có điểm. Chưa đo xếp hạng phát triển. |
+| 20 CV giữ riêng | Đủ 4 JD × 5 CV mới; không trùng nội dung chuẩn hóa chính xác với phát triển. |
+| Điểm người cho giữ riêng | Đủ hai phiếu 20 CV; đồng thuận thấp: kappa −0,0909, 13/20 lệch ít nhất 2 điểm. Cần đối soát. |
+| Gold trích xuất độc lập | Phát triển có 6 đối tượng expected nhưng toàn bộ nội dung rỗng; giữ riêng chưa có. Chưa đạt yêu cầu. |
+| 32 bằng chứng bằng người | Hai phiếu ở mỗi tập đều chưa có verdict; chưa có tỷ lệ đúng hợp lệ. |
+| Job Fit / ngữ cảnh / tiếng Việt | Đã kiểm tra luật v2; ca thử thách phát triển đạt 40/40, phạm vi xử lý hữu hạn. |
+| Ba baseline | Chạy lại keyword/TF-IDF/SBERT thành công trên cả hai tập. |
+| Xếp hạng giữ riêng | Đề xuất: rho −0,4883, nDCG@5 0,8054; SBERT nDCG@5 0,8439. Kết quả thăm dò do nhãn bất đồng. |
+| Ablation / độ nhạy | Đủ 30 cấu hình; thống kê hành vi/đổi điểm, chưa có nhãn phát triển để kết luận chất lượng. |
+| CI / kiểm định | Đã có bootstrap theo JD, xử lý hòa điểm. Chỉ 4 JD, không đủ tuyên bố ưu thế ở p<0,05 bằng đổi dấu chính xác. |
+| Kiểm thử / lint | 114 test đạt trong 0,93 giây; Ruff đạt. |
+| Báo cáo | Đã tạo DOCX/PDF cập nhật từ bản đã rà soát; thay Chương 5, sửa kết luận và thông tin lệch với mã. Giữ nguyên bản gốc. |
 
-Xem `evaluation_results/v2/run_status.json` để biết đầu ra nào đầy đủ. Hiện `official_results_complete=false`; không đủ căn cứ kết luận đạt 8,5–10 điểm. Điểm gợi ý tự động được ghi rõ nguồn, không gán cho Quang hoặc Lâm. Hướng dẫn: `docs/EVALUATION_PROTOCOL.md`.
+Xem evaluation_results/v2/run_status.json: official_results_complete=false. Điểm ước lượng theo rubric trong baocao/danh_gia_lai_bao_cao_20261216.md, chưa đạt kỳ vọng ổn định 8,5–10/10.
