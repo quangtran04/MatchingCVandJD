@@ -9,3 +9,6 @@ coverage.xml
 htmlcov/
 storage/uploads/
 *.sqlite3
+~$*
+cv_output.zip
+*.egg-info/

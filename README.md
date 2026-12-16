@@ -64,6 +64,13 @@ Ba baseline keyword, TF-IDF toàn văn và SBERT dùng cùng tập CV/JD. Spearm
 
 Bộ `tests/data/challenge_cases.json` gồm 40 ca phát triển được viết để kiểm tra hành vi và dùng khi sửa luật. Kết quả 40/40 không phải độ chính xác tuyển dụng và không thay thế tập giữ riêng.
 
+## Nguồn dữ liệu, ẩn danh và tách tập
+
+- **Tập phát triển (`CV_JD_Dataset/`, 4 JD × 20 CV = 80 CV):** Toàn bộ 4 JD và 80 CV (32 tiếng Việt, 32 tiếng Anh, 16 song ngữ; 28 `.txt`, 24 `.docx`, 28 `.pdf`) do hai thành viên Nhóm 06 tự biên soạn tổng hợp cho mục đích nghiên cứu/kiểm thử học phần. Mọi họ tên, địa chỉ, số điện thoại, email và tên doanh nghiệp đều là dữ liệu giả lập, không chứa thông tin cá nhân (PII) của người thật.
+- **Tập giữ riêng (`CV_JD_Holdout/`, 4 JD × 5 CV = 20 CV):** Gồm 20 hồ sơ intern/fresher mới hoàn toàn (đa định dạng `.txt`/`.docx`/`.pdf`, đa ngôn ngữ) được biên soạn/ẩn danh riêng biệt, thay toàn bộ họ tên, số điện thoại và email dạng Gmail giả lập. Khi nạp dữ liệu, `scripts/evaluation_data.py` kiểm tra mã băm SHA-256 văn bản chuẩn hóa để bảo đảm **0/20 CV trùng lặp** với 80 CV phát triển.
+- **Tách tập và chống rò rỉ:** Hai tập dùng hai bộ nhãn hoàn toàn độc lập (`labeling_kit/current_dataset/` và `labeling_kit/holdout/`). Từ điển v1.3.0 và luật so khớp v2.0.0 được khóa cấu hình trước khi đánh giá Holdout và không điều chỉnh lại sau khi xem kết quả giữ riêng.
+
 ## Trạng thái
 
-114 kiểm thử đạt; Ruff đạt ở lần kiểm tra ngày 15/12/2026. Thực nghiệm kỹ thuật trên 80 CV và 40 ca thử thách đã chạy. Đánh giá chính thức còn thiếu phiếu người chấm, đáp án trích xuất độc lập và 20 CV giữ riêng. Không có cơ sở bảo đảm điểm báo cáo 8,5–10/10 trước khi hoàn tất các bằng chứng này và cập nhật lại báo cáo.
+- **Đánh giá v2 chính thức:** `official_results_complete = true` (`evaluation_results/v2/run_status.json`) cho cả Development (80 CV) và Holdout (20 CV), đầy đủ 3 baseline (Keyword, TF-IDF toàn văn, SBERT đa ngôn ngữ), 30 cấu hình ablation/độ nhạy, 32 bằng chứng kiểm định bởi 2 người chấm và kiểm định bootstrap 2.000 lần.
+- **Kiểm thử & chất lượng mã:** **114/114 kiểm thử đạt (`pytest`)**, `ruff check` đạt 100%; xem chi tiết đối chiếu từng yêu cầu tại `nhanxet.md` và phân tích lỗi/minh bạch đánh giá tại `docs/ERROR_ANALYSIS.md`.

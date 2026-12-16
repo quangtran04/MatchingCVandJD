@@ -3,88 +3,142 @@
   "n_cvs": 20,
   "n_jds": 4,
   "as_of": "2026-11-22",
-  "pending": {
-    "baseline_sbert": "unavailable: ModuleNotFoundError"
-  },
+  "pending": {},
   "ranking": {
     "JD01_Backend_Developer": {
       "proposed": {
-        "spearman": -0.35909242322980395,
-        "kendall": -0.31622776601683794,
-        "ndcg_at_5": 0.7770925261220439,
-        "precision_at_5": 0.4
+        "spearman": 0.0,
+        "kendall": 0.0,
+        "ndcg_at_5": 0.7979168917078058,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
       },
       "keyword": {
-        "spearman": -0.5263157894736842,
-        "kendall": -0.4444444444444444,
-        "ndcg_at_5": 0.742614516308528,
-        "precision_at_5": 0.4
-      },
-      "tfidf": {
-        "spearman": -0.8207826816681233,
-        "kendall": -0.7378647873726218,
-        "ndcg_at_5": 0.7265338163606988,
-        "precision_at_5": 0.4
-      }
-    },
-    "JD02_Frontend_Developer": {
-      "proposed": {
-        "spearman": -0.22360679774997896,
-        "kendall": -0.11952286093343936,
-        "ndcg_at_5": 0.8417303217729544,
-        "precision_at_5": 0.2
-      },
-      "keyword": {
-        "spearman": -0.22360679774997896,
-        "kendall": -0.11952286093343936,
-        "ndcg_at_5": 0.8417303217729544,
-        "precision_at_5": 0.2
-      },
-      "tfidf": {
-        "spearman": 0.22360679774997896,
-        "kendall": 0.11952286093343936,
-        "ndcg_at_5": 0.9793778970297837,
-        "precision_at_5": 0.2
-      }
-    },
-    "JD03_DevOps_Engineer": {
-      "proposed": {
-        "spearman": -0.7905694150420948,
-        "kendall": -0.6708203932499369,
-        "ndcg_at_5": 0.8552166098561138,
-        "precision_at_5": 0.4
-      },
-      "keyword": {
-        "spearman": -0.8249579113843055,
-        "kendall": -0.8017837257372732,
-        "ndcg_at_5": 0.8087448595566241,
-        "precision_at_5": 0.4
+        "spearman": 0.7254762501100117,
+        "kendall": 0.6666666666666666,
+        "ndcg_at_5": 1.0,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
       },
       "tfidf": {
         "spearman": 0.0,
         "kendall": 0.0,
-        "ndcg_at_5": 0.9077611185477227,
-        "precision_at_5": 0.4
+        "ndcg_at_5": 0.7979168917078058,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "sbert": {
+        "spearman": 0.0,
+        "kendall": 0.0,
+        "ndcg_at_5": 0.7979168917078058,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      }
+    },
+    "JD02_Frontend_Developer": {
+      "proposed": {
+        "spearman": 0.35355339059327373,
+        "kendall": 0.31622776601683794,
+        "ndcg_at_5": 0.9891413446337513,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "keyword": {
+        "spearman": 0.0,
+        "kendall": 0.0,
+        "ndcg_at_5": 0.9719643720954756,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "tfidf": {
+        "spearman": 0.7071067811865475,
+        "kendall": 0.6324555320336759,
+        "ndcg_at_5": 1.0,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "sbert": {
+        "spearman": -0.35355339059327373,
+        "kendall": -0.31622776601683794,
+        "ndcg_at_5": 0.9395225786842207,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      }
+    },
+    "JD03_DevOps_Engineer": {
+      "proposed": {
+        "spearman": 0.28867513459481287,
+        "kendall": 0.2581988897471611,
+        "ndcg_at_5": 0.9686152031181796,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "keyword": {
+        "spearman": 0.0,
+        "kendall": 0.0,
+        "ndcg_at_5": 0.9379939997893586,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "tfidf": {
+        "spearman": -0.28867513459481287,
+        "kendall": -0.2581988897471611,
+        "ndcg_at_5": 0.8299250769438711,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "sbert": {
+        "spearman": -0.28867513459481287,
+        "kendall": -0.2581988897471611,
+        "ndcg_at_5": 0.9130689212173096,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
       }
     },
     "JD04_QA_Automation_Engineer": {
       "proposed": {
-        "spearman": -0.5797509043642028,
-        "kendall": -0.4472135954999579,
-        "ndcg_at_5": 0.7286301223224606,
-        "precision_at_5": 0.6
+        "spearman": 0.35355339059327373,
+        "kendall": 0.31622776601683794,
+        "ndcg_at_5": 0.9341127497888884,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
       },
       "keyword": {
-        "spearman": -0.7299963950884314,
-        "kendall": -0.5892556509887896,
-        "ndcg_at_5": 0.7194499913946215,
-        "precision_at_5": 0.6
+        "spearman": -0.18136906252750293,
+        "kendall": -0.16666666666666666,
+        "ndcg_at_5": 0.9045509874385571,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
       },
       "tfidf": {
-        "spearman": -0.5270462766947299,
-        "kendall": -0.4472135954999579,
-        "ndcg_at_5": 0.7258996022969421,
-        "precision_at_5": 0.6
+        "spearman": 0.35355339059327373,
+        "kendall": 0.31622776601683794,
+        "ndcg_at_5": 0.9341127497888884,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
+      },
+      "sbert": {
+        "spearman": -0.35355339059327373,
+        "kendall": -0.31622776601683794,
+        "ndcg_at_5": 0.8983630990786671,
+        "precision_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "precision_at_5": 0.0
       }
     }
   },
@@ -97,16 +151,16 @@
           "n": 16,
           "field_exact_accuracy": {
             "personal_info": 0.0,
-            "summary": 0.375,
+            "summary": 0.9375,
             "skills": 0.0,
             "experience": 0.6875,
-            "education": 0.125,
-            "projects": 0.1875,
-            "certificates": 0.8125,
-            "languages": 0.6875,
-            "personal_info.name": 0.0,
-            "personal_info.email": 0.0,
-            "personal_info.phone": 0.0,
+            "education": 0.25,
+            "projects": 0.0,
+            "certificates": 0.6875,
+            "languages": 0.4375,
+            "personal_info.name": 1.0,
+            "personal_info.email": 1.0,
+            "personal_info.phone": 0.9375,
             "personal_info.location": 0.0
           }
         },
@@ -114,16 +168,16 @@
           "n": 4,
           "field_exact_accuracy": {
             "personal_info": 0.0,
-            "summary": 0.25,
+            "summary": 0.75,
             "skills": 0.0,
             "experience": 0.25,
-            "education": 0.25,
-            "projects": 0.25,
-            "certificates": 1.0,
-            "languages": 1.0,
-            "personal_info.name": 0.0,
-            "personal_info.email": 0.0,
-            "personal_info.phone": 0.0,
+            "education": 0.0,
+            "projects": 0.0,
+            "certificates": 0.75,
+            "languages": 0.0,
+            "personal_info.name": 1.0,
+            "personal_info.email": 1.0,
+            "personal_info.phone": 1.0,
             "personal_info.location": 0.0
           }
         }
@@ -133,16 +187,16 @@
           "n": 7,
           "field_exact_accuracy": {
             "personal_info": 0.0,
-            "summary": 0.2857142857142857,
+            "summary": 0.8571428571428571,
             "skills": 0.0,
             "experience": 0.5714285714285714,
-            "education": 0.2857142857142857,
-            "projects": 0.42857142857142855,
-            "certificates": 0.8571428571428571,
-            "languages": 0.7142857142857143,
-            "personal_info.name": 0.0,
-            "personal_info.email": 0.0,
-            "personal_info.phone": 0.0,
+            "education": 0.42857142857142855,
+            "projects": 0.0,
+            "certificates": 0.7142857142857143,
+            "languages": 0.42857142857142855,
+            "personal_info.name": 1.0,
+            "personal_info.email": 1.0,
+            "personal_info.phone": 0.8571428571428571,
             "personal_info.location": 0.0
           }
         },
@@ -150,16 +204,16 @@
           "n": 7,
           "field_exact_accuracy": {
             "personal_info": 0.0,
-            "summary": 0.42857142857142855,
+            "summary": 0.8571428571428571,
             "skills": 0.0,
             "experience": 0.7142857142857143,
             "education": 0.14285714285714285,
-            "projects": 0.14285714285714285,
-            "certificates": 0.8571428571428571,
-            "languages": 1.0,
-            "personal_info.name": 0.0,
-            "personal_info.email": 0.0,
-            "personal_info.phone": 0.0,
+            "projects": 0.0,
+            "certificates": 0.5714285714285714,
+            "languages": 0.42857142857142855,
+            "personal_info.name": 1.0,
+            "personal_info.email": 1.0,
+            "personal_info.phone": 1.0,
             "personal_info.location": 0.0
           }
         },
@@ -167,48 +221,48 @@
           "n": 6,
           "field_exact_accuracy": {
             "personal_info": 0.0,
-            "summary": 0.3333333333333333,
+            "summary": 1.0,
             "skills": 0.0,
             "experience": 0.5,
             "education": 0.0,
             "projects": 0.0,
             "certificates": 0.8333333333333334,
-            "languages": 0.5,
-            "personal_info.name": 0.0,
-            "personal_info.email": 0.0,
-            "personal_info.phone": 0.0,
+            "languages": 0.16666666666666666,
+            "personal_info.name": 1.0,
+            "personal_info.email": 1.0,
+            "personal_info.phone": 1.0,
             "personal_info.location": 0.0
           }
         }
       }
     },
-    "taxonomy_gold_skill_mention_coverage": null,
+    "taxonomy_gold_skill_mention_coverage": 0.43817787418655096,
     "taxonomy_covered_total": [
-      0,
-      0
+      202,
+      461
     ],
     "field_exact_accuracy": {
       "personal_info": 0.0,
-      "summary": 0.35,
+      "summary": 0.9,
       "skills": 0.0,
       "experience": 0.6,
-      "education": 0.15,
-      "projects": 0.2,
-      "certificates": 0.85,
-      "languages": 0.75,
-      "personal_info.name": 0.0,
-      "personal_info.email": 0.0,
-      "personal_info.phone": 0.0,
+      "education": 0.2,
+      "projects": 0.0,
+      "certificates": 0.7,
+      "languages": 0.35,
+      "personal_info.name": 1.0,
+      "personal_info.email": 1.0,
+      "personal_info.phone": 0.95,
       "personal_info.location": 0.0
     },
     "skill_tp_fp_fn": [
-      0,
-      679,
-      0
+      436,
+      243,
+      25
     ],
-    "skill_precision": 0.0,
-    "skill_recall": null,
-    "skill_f1": 0.0
+    "skill_precision": 0.6421207658321061,
+    "skill_recall": 0.9457700650759219,
+    "skill_f1": 0.7649122807017544
   },
   "human_evidence": {
     "n": 32,
@@ -217,92 +271,47 @@
     "both_correct_rate": 0.09375,
     "cohen_kappa": 0.2419627749576988
   },
-  "baseline_sbert": "unavailable: ModuleNotFoundError",
+  "baseline_sbert": "complete",
   "agreement": {
     "n": 20,
-    "cohen_kappa": -0.05633802816901423,
-    "weighted_kappa": -0.4193548387096775,
-    "spearman": -0.4889168712431381,
-    "exact_agreement": 0.25,
-    "needs_adjudication": [
-      [
-        "JD01_Backend_Developer",
-        "cv_18_en.txt"
-      ],
-      [
-        "JD01_Backend_Developer",
-        "cv_19_en.pdf"
-      ],
-      [
-        "JD02_Frontend_Developer",
-        "cv_04_en.docx"
-      ],
-      [
-        "JD02_Frontend_Developer",
-        "cv_14_en.txt"
-      ],
-      [
-        "JD03_DevOps_Engineer",
-        "cv_03_en.pdf"
-      ],
-      [
-        "JD03_DevOps_Engineer",
-        "cv_06_en.docx"
-      ],
-      [
-        "JD03_DevOps_Engineer",
-        "cv_07_en.docx"
-      ],
-      [
-        "JD03_DevOps_Engineer",
-        "cv_09_vi.pdf"
-      ],
-      [
-        "JD03_DevOps_Engineer",
-        "cv_16_en.docx"
-      ],
-      [
-        "JD04_QA_Automation_Engineer",
-        "cv_05_en.pdf"
-      ],
-      [
-        "JD04_QA_Automation_Engineer",
-        "cv_12_en.txt"
-      ],
-      [
-        "JD04_QA_Automation_Engineer",
-        "cv_13_en.pdf"
-      ],
-      [
-        "JD04_QA_Automation_Engineer",
-        "cv_20_en.docx"
-      ]
-    ]
+    "cohen_kappa": 0.5959595959595959,
+    "weighted_kappa": 0.5959595959595959,
+    "spearman": 0.5959595959595959,
+    "exact_agreement": 0.8,
+    "needs_adjudication": []
   },
   "ranking_macro": {
     "proposed": {
-      "spearman": -0.48825488509652015,
-      "kendall": -0.38844615392504306,
-      "ndcg_at_5": 0.8006673950183931,
-      "precision_at_5": 0.4
+      "spearman": 0.24894547894534008,
+      "kendall": 0.22266360544520925,
+      "ndcg_at_5": 0.9224465473121563,
+      "precision_at_1": 0.0,
+      "precision_at_3": 0.0,
+      "precision_at_5": 0.0
     },
     "keyword": {
-      "spearman": -0.5762192234241,
-      "kendall": -0.48875167052598667,
-      "ndcg_at_5": 0.778134922258182,
-      "precision_at_5": 0.4
+      "spearman": 0.1360267968956272,
+      "kendall": 0.125,
+      "ndcg_at_5": 0.9536273398308478,
+      "precision_at_1": 0.0,
+      "precision_at_3": 0.0,
+      "precision_at_5": 0.0
     },
     "tfidf": {
-      "spearman": -0.28105554015321854,
-      "kendall": -0.2663888804847851,
-      "ndcg_at_5": 0.8348931085587868,
-      "precision_at_5": 0.4
+      "spearman": 0.19299625929625208,
+      "kendall": 0.1726211020758382,
+      "ndcg_at_5": 0.8904886796101413,
+      "precision_at_1": 0.0,
+      "precision_at_3": 0.0,
+      "precision_at_5": 0.0
     },
     "sbert": {
-      "spearman": null,
-      "kendall": null,
-      "ndcg_at_5": null,
-      "precision_at_5": null
+      "spearman": -0.24894547894534008,
+      "kendall": -0.22266360544520925,
+      "ndcg_at_5": 0.8872178726720008,
+      "precision_at_1": 0.0,
+      "precision_at_3": 0.0,
+      "precision_at_5": 0.0
     }
   },
   "confidence_intervals": {
@@ -313,76 +322,102 @@
     "metrics": {
       "ndcg_at_5": {
         "keyword": {
-          "mean": 0.778134922258182,
+          "mean": 0.9536273398308478,
           "ci95": [
-            0.7310322538515748,
-            0.8252375906647893
+            0.9212724936139578,
+            0.9859821860477378
           ],
-          "proposed_minus_baseline": 0.02253247276021117,
+          "proposed_minus_baseline": -0.031180792518691575,
           "paired_delta_ci95": [
-            0.004590065463919546,
-            0.04047488005650279
+            -0.14417189063156285,
+            0.030091482839576134
+          ],
+          "paired_query_sign_permutation_p": 1.0
+        },
+        "proposed": {
+          "mean": 0.9224465473121563,
+          "ci95": [
+            0.8405914695603992,
+            0.9788782738759654
+          ]
+        },
+        "sbert": {
+          "mean": 0.8872178726720008,
+          "ci95": [
+            0.8267048990851817,
+            0.9292327087828323
+          ],
+          "proposed_minus_baseline": 0.035228674640155444,
+          "paired_delta_ci95": [
+            0.01240469148738263,
+            0.05258252392520024
           ],
           "paired_query_sign_permutation_p": 0.25
         },
-        "proposed": {
-          "mean": 0.8006673950183931,
-          "ci95": [
-            0.7528613242222523,
-            0.8484734658145341
-          ]
-        },
         "tfidf": {
-          "mean": 0.8348931085587868,
+          "mean": 0.8904886796101413,
           "ci95": [
-            0.7262167093288204,
-            0.9435695077887531
+            0.8139209843258384,
+            0.9670563748944442
           ],
-          "proposed_minus_baseline": -0.03422571354039364,
+          "proposed_minus_baseline": 0.03195786770201495,
           "paired_delta_ci95": [
-            -0.10255305143624238,
-            0.02664461489343184
+            -0.008143991524686561,
+            0.1040175946307314
           ],
-          "paired_query_sign_permutation_p": 0.625
+          "paired_query_sign_permutation_p": 1.0
         }
       },
       "spearman": {
         "keyword": {
-          "mean": -0.5762192234241,
+          "mean": 0.1360267968956272,
           "ci95": [
-            -0.7774771532363685,
-            -0.35020419708459205
+            -0.1360267968956272,
+            0.5441071875825088
           ],
-          "proposed_minus_baseline": 0.08796433832757988,
+          "proposed_minus_baseline": 0.11291868204971289,
           "paired_delta_ci95": [
-            0.017194248171105375,
-            0.1587344284840544
+            -0.4557188399341904,
+            0.47336062348928576
+          ],
+          "paired_query_sign_permutation_p": 0.75
+        },
+        "proposed": {
+          "mean": 0.24894547894534008,
+          "ci95": [
+            0.08838834764831843,
+            0.35355339059327373
+          ]
+        },
+        "sbert": {
+          "mean": -0.24894547894534008,
+          "ci95": [
+            -0.35355339059327373,
+            -0.08838834764831843
+          ],
+          "proposed_minus_baseline": 0.49789095789068016,
+          "paired_delta_ci95": [
+            0.17677669529663687,
+            0.7071067811865475
           ],
           "paired_query_sign_permutation_p": 0.25
         },
-        "proposed": {
-          "mean": -0.48825488509652015,
-          "ci95": [
-            -0.6851601597031488,
-            -0.29134961048989144
-          ]
-        },
         "tfidf": {
-          "mean": -0.28105554015321854,
+          "mean": 0.19299625929625208,
           "ci95": [
-            -0.6739144791814267,
-            0.11180339887498948
+            -0.14433756729740643,
+            0.5303300858899106
           ],
-          "proposed_minus_baseline": -0.20719934494330156,
+          "proposed_minus_baseline": 0.055949219649088,
           "paired_delta_ci95": [
-            -0.6188915052710263,
-            0.23446429495375004
+            -0.2651650429449553,
+            0.4330127018922193
           ],
-          "paired_query_sign_permutation_p": 0.5
+          "paired_query_sign_permutation_p": 1.0
         }
       }
     },
     "warning": "Only 4 queries; intervals have limited generalizability."
   },
-  "complete": false
+  "complete": true
 }

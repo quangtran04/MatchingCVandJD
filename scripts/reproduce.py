@@ -111,6 +111,9 @@ def extraction_metrics(records, gold):
             fields[f"personal_info.{field}"] = _normal(expected["personal_info"].get(field, "")) == (
                 _normal(predicted["personal_info"].get(field, ""))
             )
+        fields["personal_info"] = all(
+            fields[f"personal_info.{field}"] for field in ("name", "email", "phone", "location")
+        )
         a = {_normal(v) for v in expected["skills"]}
         b = {_normal(v) for v in predicted["skills"]}
         covered += sum(canonical_skill(v) in taxonomy()["skills"] for v in expected["skills"])
@@ -218,7 +221,10 @@ def evaluate_split(name, records, jds, labels_dir, output, args):
         status["ranking_macro"] = {
             system: {metric: mean_defined(
                 group[system][metric] for group in status["ranking"].values() if system in group
-            ) for metric in ("spearman", "kendall", "ndcg_at_5", "precision_at_5")}
+            ) for metric in (
+                "spearman", "kendall", "ndcg_at_5",
+                "precision_at_1", "precision_at_3", "precision_at_5",
+            )}
             for system in values
         }
         status["confidence_intervals"] = bootstrap_queries(

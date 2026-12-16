@@ -26,34 +26,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6715913951961617,
-          "kendall": 0.4955093201611032,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7122325100891663,
+          "kendall": 0.5149397122655918,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7583171081224089,
-          "kendall": 0.6251540175478802,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7466181657137515,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7005993306916214,
-          "kendall": 0.5542468245138262,
-          "ndcg_at_5": 0.8884849812842274,
+          "spearman": 0.7244929012046895,
+          "kendall": 0.5814341130424062,
+          "ndcg_at_5": 0.8129715001958271,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -85,34 +93,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6715913951961617,
-          "kendall": 0.4955093201611032,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7122325100891663,
+          "kendall": 0.5149397122655918,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7583171081224089,
-          "kendall": 0.6251540175478802,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7466181657137515,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7005993306916214,
-          "kendall": 0.5542468245138262,
-          "ndcg_at_5": 0.8884849812842274,
+          "spearman": 0.7244929012046895,
+          "kendall": 0.5814341130424062,
+          "ndcg_at_5": 0.8129715001958271,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -144,34 +160,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6715913951961617,
-          "kendall": 0.4955093201611032,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7122325100891663,
+          "kendall": 0.5149397122655918,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7583171081224089,
-          "kendall": 0.6251540175478802,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7466181657137515,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7084141586971051,
-          "kendall": 0.56603931014178,
-          "ndcg_at_5": 0.8884849812842274,
+          "spearman": 0.7332505077027681,
+          "kendall": 0.59367483121172,
+          "ndcg_at_5": 0.8129715001958271,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -203,34 +227,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.708300573985648,
-          "kendall": 0.5221712783071515,
-          "ndcg_at_5": 0.6650649368481358,
-          "precision_at_5": 0.6
+          "spearman": 0.7088383144625116,
+          "kendall": 0.5190538099774933,
+          "ndcg_at_5": 0.7103461271881029,
+          "precision_at_1": 0.5,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.7
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.8286441073792851,
-          "kendall": 0.7126282737432807,
-          "ndcg_at_5": 0.9720565774128436,
-          "precision_at_5": 0.8
+          "spearman": 0.8155086133009359,
+          "kendall": 0.6698479860445199,
+          "ndcg_at_5": 0.9654619255862706,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7674161101385077,
-          "kendall": 0.6485867095374563,
-          "ndcg_at_5": 0.9306024588412241,
+          "spearman": 0.760319473242284,
+          "kendall": 0.6365173448043184,
+          "ndcg_at_5": 0.868067296916265,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.7108169157383217,
-          "kendall": 0.513777536670976,
-          "ndcg_at_5": 0.7432434539605416,
-          "precision_at_5": 0.8
+          "spearman": 0.6990304604099077,
+          "kendall": 0.4963213023405063,
+          "ndcg_at_5": 0.7633616949208722,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -262,34 +294,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6715913951961617,
-          "kendall": 0.4955093201611032,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7122325100891663,
+          "kendall": 0.5149397122655918,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7583171081224089,
-          "kendall": 0.6251540175478802,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7466181657137515,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7005993306916214,
-          "kendall": 0.5542468245138262,
-          "ndcg_at_5": 0.8884849812842274,
+          "spearman": 0.7244929012046895,
+          "kendall": 0.5814341130424062,
+          "ndcg_at_5": 0.8129715001958271,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -321,34 +361,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6810159475823112,
-          "kendall": 0.5137554550164167,
-          "ndcg_at_5": 0.6234335163988107,
-          "precision_at_5": 0.6
+          "spearman": 0.7178403566482421,
+          "kendall": 0.5275241065994879,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7505554181723331,
-          "kendall": 0.6134688957245553,
-          "ndcg_at_5": 0.9540477349282505,
-          "precision_at_5": 0.8
+          "spearman": 0.748951347481607,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9739379736650905,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.6908307956847666,
-          "kendall": 0.5424543388858726,
-          "ndcg_at_5": 0.8654542401692773,
+          "spearman": 0.7161333677292507,
+          "kendall": 0.5691933948730924,
+          "ndcg_at_5": 0.7759914208209897,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.8333333333333334,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -380,34 +428,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6715913951961617,
-          "kendall": 0.4955093201611032,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7122325100891663,
+          "kendall": 0.5149397122655918,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7583171081224089,
-          "kendall": 0.6251540175478802,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7466181657137515,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7005993306916214,
-          "kendall": 0.5542468245138262,
-          "ndcg_at_5": 0.8884849812842274,
+          "spearman": 0.7244929012046895,
+          "kendall": 0.5814341130424062,
+          "ndcg_at_5": 0.8129715001958271,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -439,34 +495,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.74035501927768,
-          "kendall": 0.5518171974521376,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7663743818411265,
+          "kendall": 0.5821057616915385,
+          "ndcg_at_5": 0.6848660930161166,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7847068539526668,
-          "kendall": 0.64852426119453,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7730608924161135,
+          "kendall": 0.6174654780291237,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7046322377367626,
-          "kendall": 0.55865924202635,
-          "ndcg_at_5": 0.9228409508054486,
+          "spearman": 0.7274036650617639,
+          "kendall": 0.5859980337052092,
+          "ndcg_at_5": 0.868067296916265,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6714762212244253,
-          "kendall": 0.4954324763712032,
-          "ndcg_at_5": 0.7837269089033406,
-          "precision_at_5": 0.9
+          "spearman": 0.6414760261752438,
+          "kendall": 0.4316648680667968,
+          "ndcg_at_5": 0.7497254014744756,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -498,34 +562,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6715913951961617,
-          "kendall": 0.4955093201611032,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7122325100891663,
+          "kendall": 0.5149397122655918,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7583171081224089,
-          "kendall": 0.6251540175478802,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7466181657137515,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7005993306916214,
-          "kendall": 0.5542468245138262,
-          "ndcg_at_5": 0.8884849812842274,
+          "spearman": 0.7244929012046895,
+          "kendall": 0.5814341130424062,
+          "ndcg_at_5": 0.8129715001958271,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -557,34 +629,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6715913951961617,
-          "kendall": 0.4955093201611032,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7122325100891663,
+          "kendall": 0.5149397122655918,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7583171081224089,
-          "kendall": 0.6251540175478802,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7466181657137515,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7005993306916214,
-          "kendall": 0.5542468245138262,
-          "ndcg_at_5": 0.8884849812842274,
+          "spearman": 0.7244929012046895,
+          "kendall": 0.5814341130424062,
+          "ndcg_at_5": 0.8129715001958271,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -616,34 +696,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6715913951961617,
-          "kendall": 0.4955093201611032,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7122325100891663,
+          "kendall": 0.5149397122655918,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7583171081224089,
-          "kendall": 0.6251540175478802,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7466181657137515,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7005993306916214,
-          "kendall": 0.5542468245138262,
-          "ndcg_at_5": 0.8884849812842274,
+          "spearman": 0.7244929012046895,
+          "kendall": 0.5814341130424062,
+          "ndcg_at_5": 0.8129715001958271,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -675,34 +763,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6715913951961617,
-          "kendall": 0.4955093201611032,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7122325100891663,
+          "kendall": 0.5149397122655918,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7583171081224089,
-          "kendall": 0.6251540175478802,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7466181657137515,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7005993306916214,
-          "kendall": 0.5542468245138262,
-          "ndcg_at_5": 0.8884849812842274,
+          "spearman": 0.7244929012046895,
+          "kendall": 0.5814341130424062,
+          "ndcg_at_5": 0.8129715001958271,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -734,34 +830,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6715913951961617,
-          "kendall": 0.4955093201611032,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7160453179590226,
+          "kendall": 0.5261340538365828,
+          "ndcg_at_5": 0.6848660930161166,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7606456151074317,
-          "kendall": 0.6368391393712051,
-          "ndcg_at_5": 0.9776336053819635,
-          "precision_at_5": 0.8
+          "spearman": 0.7505068019935106,
+          "kendall": 0.605704230828569,
+          "ndcg_at_5": 0.9739379736650905,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7005993306916214,
-          "kendall": 0.5542468245138262,
-          "ndcg_at_5": 0.8884849812842274,
+          "spearman": 0.7244929012046895,
+          "kendall": 0.5814341130424062,
+          "ndcg_at_5": 0.8129715001958271,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6598990449964179,
-          "kendall": 0.48967163362270083,
-          "ndcg_at_5": 0.7837269089033406,
-          "precision_at_5": 0.9
+          "spearman": 0.6302492278897386,
+          "kendall": 0.4258315590388671,
+          "ndcg_at_5": 0.7497254014744756,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -793,34 +897,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6875127327163736,
-          "kendall": 0.5024641263347372,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7208917503003068,
+          "kendall": 0.5331360651803335,
+          "ndcg_at_5": 0.6848660930161166,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7583171081224089,
-          "kendall": 0.6251540175478802,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7466181657137515,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7005993306916214,
-          "kendall": 0.5542468245138262,
-          "ndcg_at_5": 0.8884849812842274,
+          "spearman": 0.7244929012046895,
+          "kendall": 0.5814341130424062,
+          "ndcg_at_5": 0.8129715001958271,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6596503549385958,
-          "kendall": 0.48836059610640703,
-          "ndcg_at_5": 0.7837269089033406,
-          "precision_at_5": 0.9
+          "spearman": 0.6300117116846241,
+          "kendall": 0.42469144572376333,
+          "ndcg_at_5": 0.7497254014744756,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -852,34 +964,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6715913951961617,
-          "kendall": 0.4955093201611032,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7122325100891663,
+          "kendall": 0.5149397122655918,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7583171081224089,
-          "kendall": 0.6251540175478802,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7466181657137515,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7005993306916214,
-          "kendall": 0.5542468245138262,
-          "ndcg_at_5": 0.8884849812842274,
+          "spearman": 0.7244929012046895,
+          "kendall": 0.5814341130424062,
+          "ndcg_at_5": 0.8129715001958271,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -911,34 +1031,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6777037173367412,
-          "kendall": 0.5067708956193101,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.719858125828879,
+          "kendall": 0.5261340538365828,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7583171081224089,
-          "kendall": 0.6251540175478802,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7466181657137515,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7005993306916214,
-          "kendall": 0.5542468245138262,
-          "ndcg_at_5": 0.8884849812842274,
+          "spearman": 0.7244929012046895,
+          "kendall": 0.5814341130424062,
+          "ndcg_at_5": 0.8129715001958271,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -970,34 +1098,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6715913951961617,
-          "kendall": 0.4955093201611032,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7122325100891663,
+          "kendall": 0.5149397122655918,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7583171081224089,
-          "kendall": 0.6251540175478802,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7466181657137515,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7005993306916214,
-          "kendall": 0.5542468245138262,
-          "ndcg_at_5": 0.8884849812842274,
+          "spearman": 0.7244929012046895,
+          "kendall": 0.5814341130424062,
+          "ndcg_at_5": 0.8129715001958271,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -1029,34 +1165,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6715913951961617,
-          "kendall": 0.4955093201611032,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7122325100891663,
+          "kendall": 0.5149397122655918,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7583171081224089,
-          "kendall": 0.6251540175478802,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7466181657137515,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7005993306916214,
-          "kendall": 0.5542468245138262,
-          "ndcg_at_5": 0.8884849812842274,
+          "spearman": 0.7244929012046895,
+          "kendall": 0.5814341130424062,
+          "ndcg_at_5": 0.8129715001958271,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -1088,34 +1232,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.7159057307153625,
-          "kendall": 0.5292940465357239,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.748072904065816,
+          "kendall": 0.5485227369785651,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7583171081224089,
-          "kendall": 0.6251540175478802,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7466181657137515,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7005993306916214,
-          "kendall": 0.5542468245138262,
-          "ndcg_at_5": 0.8884849812842274,
+          "spearman": 0.7244929012046895,
+          "kendall": 0.5814341130424062,
+          "ndcg_at_5": 0.8129715001958271,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -1147,34 +1299,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6542644793832305,
-          "kendall": 0.462944475948859,
-          "ndcg_at_5": 0.611625554160181,
-          "precision_at_5": 0.6
+          "spearman": 0.6980062979098209,
+          "kendall": 0.5050762722761054,
+          "ndcg_at_5": 0.6836203190410161,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7412413902322421,
-          "kendall": 0.6017837739012305,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7295081660828114,
+          "kendall": 0.5704204892269047,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7163500687412543,
-          "kendall": 0.5704204892269047,
-          "ndcg_at_5": 0.8617502172818904,
+          "spearman": 0.7210368933763217,
+          "kendall": 0.5737897413363507,
+          "ndcg_at_5": 0.7390033337817987,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6728984768886688,
-          "kendall": 0.48132991492077026,
-          "ndcg_at_5": 0.7913150734668847,
-          "precision_at_5": 0.8
+          "spearman": 0.6529848248829228,
+          "kendall": 0.4293626390218095,
+          "ndcg_at_5": 0.7917903285301484,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -1206,34 +1366,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6715913951961617,
-          "kendall": 0.4955093201611032,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7122325100891663,
+          "kendall": 0.5149397122655918,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7583171081224089,
-          "kendall": 0.6251540175478802,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7466181657137515,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7005993306916214,
-          "kendall": 0.5542468245138262,
-          "ndcg_at_5": 0.8884849812842274,
+          "spearman": 0.7244929012046895,
+          "kendall": 0.5814341130424062,
+          "ndcg_at_5": 0.8129715001958271,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -1265,34 +1433,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6715913951961617,
-          "kendall": 0.4955093201611032,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7122325100891663,
+          "kendall": 0.5149397122655918,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7583171081224089,
-          "kendall": 0.6251540175478802,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7466181657137515,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7005993306916214,
-          "kendall": 0.5542468245138262,
-          "ndcg_at_5": 0.8884849812842274,
+          "spearman": 0.7244929012046895,
+          "kendall": 0.5814341130424062,
+          "ndcg_at_5": 0.8129715001958271,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -1324,34 +1500,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6810159475823112,
-          "kendall": 0.5137554550164167,
-          "ndcg_at_5": 0.6234335163988107,
-          "precision_at_5": 0.6
+          "spearman": 0.7178403566482421,
+          "kendall": 0.5275241065994879,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7505554181723331,
-          "kendall": 0.6134688957245553,
-          "ndcg_at_5": 0.9540477349282505,
-          "precision_at_5": 0.8
+          "spearman": 0.748951347481607,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9739379736650905,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.6908307956847666,
-          "kendall": 0.5424543388858726,
-          "ndcg_at_5": 0.8654542401692773,
+          "spearman": 0.7161333677292507,
+          "kendall": 0.5691933948730924,
+          "ndcg_at_5": 0.7759914208209897,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.8333333333333334,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -1383,34 +1567,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6715913951961617,
-          "kendall": 0.4955093201611032,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7122325100891663,
+          "kendall": 0.5149397122655918,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7583171081224089,
-          "kendall": 0.6251540175478802,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7466181657137515,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.6983827278677005,
-          "kendall": 0.5468979948257953,
-          "ndcg_at_5": 0.8722691761845923,
+          "spearman": 0.7210368933763217,
+          "kendall": 0.5737897413363507,
+          "ndcg_at_5": 0.7791121253539324,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -1442,34 +1634,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.687894896547789,
-          "kendall": 0.5081097906755769,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7258502649849121,
+          "kendall": 0.5331360651803335,
+          "ndcg_at_5": 0.6798805808140572,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7606456151074317,
-          "kendall": 0.6368391393712051,
-          "ndcg_at_5": 0.9776336053819635,
-          "precision_at_5": 0.8
+          "spearman": 0.7505068019935106,
+          "kendall": 0.605704230828569,
+          "ndcg_at_5": 0.9739379736650905,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7015074828022315,
-          "kendall": 0.55865924202635,
-          "ndcg_at_5": 0.8941818274811605,
+          "spearman": 0.718649353994281,
+          "kendall": 0.5737897413363507,
+          "ndcg_at_5": 0.806722083465588,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6583554214993503,
-          "kendall": 0.48391079087419847,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6279264420375651,
+          "kendall": 0.41999825001093744,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -1506,34 +1706,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.7755008715860116,
-          "kendall": 0.5743403483685514,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7953517216520347,
+          "kendall": 0.6044944448335208,
+          "ndcg_at_5": 0.6848660930161166,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.8041110788278564,
-          "kendall": 0.6718945048411796,
-          "ndcg_at_5": 0.9776336053819635,
-          "precision_at_5": 0.8
+          "spearman": 0.7940595283268128,
+          "kendall": 0.6409879724302332,
+          "ndcg_at_5": 0.9739379736650905,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.722480849106976,
-          "kendall": 0.5896242813976875,
-          "ndcg_at_5": 0.9113123044991548,
+          "spearman": 0.740813895132927,
+          "kendall": 0.6059155493810339,
+          "ndcg_at_5": 0.8267764792516549,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.7022052300368286,
-          "kendall": 0.5157106231293968,
-          "ndcg_at_5": 0.7837269089033406,
-          "precision_at_5": 0.9
+          "spearman": 0.6707794350396848,
+          "kendall": 0.4525714303202857,
+          "ndcg_at_5": 0.7497254014744756,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -1570,34 +1778,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.5965577408394993,
-          "kendall": 0.42342482556298083,
-          "ndcg_at_5": 0.611625554160181,
-          "precision_at_5": 0.6
+          "spearman": 0.6419369395531304,
+          "kendall": 0.4657925622101861,
+          "ndcg_at_5": 0.6836203190410161,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7287088102195164,
-          "kendall": 0.6092402190227993,
-          "ndcg_at_5": 0.953114823849027,
-          "precision_at_5": 0.8
+          "spearman": 0.7192795083471472,
+          "kendall": 0.5778317957697338,
+          "ndcg_at_5": 0.9542336987915124,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.6694787447232878,
-          "kendall": 0.4998530060235763,
-          "ndcg_at_5": 0.8535312382201551,
+          "spearman": 0.68601964910639,
+          "kendall": 0.5249565718609166,
+          "ndcg_at_5": 0.7390033337817987,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6073438974783113,
-          "kendall": 0.43548897064260167,
-          "ndcg_at_5": 0.7686097629631651,
-          "precision_at_5": 0.9
+          "spearman": 0.5756169546361309,
+          "kendall": 0.371340660775619,
+          "ndcg_at_5": 0.7357449959637793,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -1634,34 +1850,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.679231797871886,
-          "kendall": 0.48424774470289633,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.6992689633316547,
+          "kendall": 0.5149397122655918,
+          "ndcg_at_5": 0.6848660930161166,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7598694461124241,
-          "kendall": 0.6251540175478802,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7481736202256551,
+          "kendall": 0.5939429836280142,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7486605229253466,
-          "kendall": 0.6250017382815488,
-          "ndcg_at_5": 0.9306024588412241,
+          "spearman": 0.7515618667442053,
+          "kendall": 0.6242766266350046,
+          "ndcg_at_5": 0.868067296916265,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6721272465426645,
-          "kendall": 0.48132991492077026,
-          "ndcg_at_5": 0.7837269089033406,
-          "precision_at_5": 0.9
+          "spearman": 0.6406059656434361,
+          "kendall": 0.4177582433725714,
+          "ndcg_at_5": 0.7497254014744756,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -1698,34 +1922,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.7159057307153625,
-          "kendall": 0.5292940465357239,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7457852193439022,
+          "kendall": 0.5485227369785651,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7847068539526668,
-          "kendall": 0.64852426119453,
-          "ndcg_at_5": 0.9285960423160903,
-          "precision_at_5": 0.8
+          "spearman": 0.7730608924161135,
+          "kendall": 0.6174654780291237,
+          "ndcg_at_5": 0.9345294239179346,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.720527142105605,
-          "kendall": 0.5837280385837107,
-          "ndcg_at_5": 0.9228409508054486,
+          "spearman": 0.7451926983819663,
+          "kendall": 0.6120359084656908,
+          "ndcg_at_5": 0.868067296916265,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6860093927707402,
-          "kendall": 0.5042503870598546,
-          "ndcg_at_5": 0.7837269089033406,
-          "precision_at_5": 0.9
+          "spearman": 0.6560795396927944,
+          "kendall": 0.4409670346710476,
+          "ndcg_at_5": 0.7497254014744756,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }
@@ -1762,34 +1994,42 @@
     "ranking": {
       "JD01_Backend_Developer": {
         "proposed": {
-          "spearman": 0.6876362408151827,
-          "kendall": 0.5067708956193101,
-          "ndcg_at_5": 0.618829363959309,
-          "precision_at_5": 0.6
+          "spearman": 0.7236709336987354,
+          "kendall": 0.5261340538365828,
+          "ndcg_at_5": 0.6748950686119979,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "precision_at_5": 0.8
         }
       },
       "JD02_Frontend_Developer": {
         "proposed": {
-          "spearman": 0.7768494029031712,
-          "kendall": 0.6443886931971916,
-          "ndcg_at_5": 0.953114823849027,
-          "precision_at_5": 0.8
+          "spearman": 0.7659607095378761,
+          "kendall": 0.613209252653595,
+          "ndcg_at_5": 0.9542336987915124,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       },
       "JD03_DevOps_Engineer": {
         "proposed": {
-          "spearman": 0.7076326758965568,
-          "kendall": 0.56603931014178,
-          "ndcg_at_5": 0.8953318174016438,
+          "spearman": 0.7320562886348483,
+          "kendall": 0.59367483121172,
+          "ndcg_at_5": 0.8267764792516549,
+          "precision_at_1": 1.0,
+          "precision_at_3": 0.6666666666666666,
           "precision_at_5": 0.8
         }
       },
       "JD04_QA_Automation_Engineer": {
         "proposed": {
-          "spearman": 0.6615791571460186,
-          "kendall": 0.48836059610640703,
-          "ndcg_at_5": 0.7761683359332527,
-          "precision_at_5": 0.9
+          "spearman": 0.6315596520081735,
+          "kendall": 0.42469144572376333,
+          "ndcg_at_5": 0.7427351987191274,
+          "precision_at_1": 1.0,
+          "precision_at_3": 1.0,
+          "precision_at_5": 1.0
         }
       }
     }

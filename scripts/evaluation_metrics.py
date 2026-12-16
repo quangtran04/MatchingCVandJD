@@ -104,7 +104,9 @@ def ranking(predicted, truth):
     return {"spearman": spearman_rho(predicted, truth),
             "kendall": kendall_tau_b(predicted, truth),
             "ndcg_at_5": ndcg_at_k(predicted, truth),
-            "precision_at_5": precision_at_k(predicted, truth)}
+            "precision_at_1": precision_at_k(predicted, truth, k=1),
+            "precision_at_3": precision_at_k(predicted, truth, k=3),
+            "precision_at_5": precision_at_k(predicted, truth, k=5)}
 
 
 def mean_defined(values):

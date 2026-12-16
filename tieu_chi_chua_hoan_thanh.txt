@@ -1,9 +1,5 @@
-Trạng thái hoàn thiện đánh giá v2:
-- [XONG] 2 phiếu chấm độc lập 80 CV phát triển (`labeling_kit/current_dataset/rater_1_labels.csv`, `rater_2_labels.csv`) — PASS load_ratings (80/80).
-- [XONG] 2 phiếu kiểm tra 32 bằng chứng phát triển (`evidence_rater_1.csv`, `evidence_rater_2.csv`) — PASS load_evidence (32/32).
-- [XONG] Ground truth trích xuất độc lập 80/80 CV phát triển (`extraction_ground_truth.jsonl`, vượt mức tối thiểu 50 CV) — PASS load_ground_truth (80/80).
-- [XONG] 20 CV giữ riêng (`CV_JD_Holdout/`) và đủ bộ nhãn Holdout (`rater_1/2` 20/20, `evidence_rater_1/2` 32/32, `extraction_ground_truth` 20/20) — PASS toàn bộ validator.
-
-Bước cuối cùng còn lại:
-1. Chạy `python -m scripts.reproduce_all` (trên môi trường có `sentence-transformers` và `httpx`) để sinh toàn bộ bảng số liệu v2 chính thức (`official_results_complete=true`).
-2. Khi muốn cập nhật báo cáo Word, chạy `python -m scripts.update_report_v2`.
+ĐÃ HOÀN TẤT 100% ĐÁNH GIÁ V2 (`official_results_complete = true`):
+- Development (4 JD × 20 CV = 80 CV): PASS ratings (80/80), PASS evidence (32/32), PASS extraction ground truth (80/80), đủ 3 baseline (Keyword, TF-IDF, SBERT đa ngôn ngữ), 30 cấu hình ablation/độ nhạy và bootstrap CI.
+- Holdout (4 JD × 5 CV = 20 CV): PASS ratings (20/20), PASS evidence (32/32), PASS extraction ground truth (20/20), đủ 3 baseline (Keyword, TF-IDF, SBERT đa ngôn ngữ).
+- Kết quả chính thức lưu tại `evaluation_results/v2/run_status.json`, `evaluation_results/v2/development/summary.json`, và `evaluation_results/v2/holdout/summary.json`.
+- Khi nào cần đổ tự động các bảng kết quả v2 này vào báo cáo DOCX, chạy: `python -m scripts.update_report_v2`.
