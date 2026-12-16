@@ -96,6 +96,33 @@ def get_ratings(split: str = "development", rater: int = 1):
     return {"rows": rows}
 
 
+@app.get("/api/compare")
+def get_compare(split: str = "holdout"):
+    _, labels_dir = _paths(split)
+    r1_rows, _ = _read_csv(labels_dir / "rater_1_labels.csv")
+    r2_rows, _ = _read_csv(labels_dir / "rater_2_labels.csv")
+    by_key_2 = {(r["jd_id"], r["cv_file"]): r for r in r2_rows}
+    merged = []
+    for r1 in sorted(r1_rows, key=lambda x: (x["jd_id"], x["cv_file"])):
+        k = (r1["jd_id"], r1["cv_file"])
+        r2 = by_key_2.get(k, {})
+        s1 = r1.get("score_1_5", "").strip()
+        s2 = r2.get("score_1_5", "").strip()
+        diff = abs(int(s1) - int(s2)) if s1.isdigit() and s2.isdigit() else None
+        merged.append({
+            "jd_id": r1["jd_id"],
+            "cv_file": r1["cv_file"],
+            "r1_score": s1,
+            "r1_reviewer": r1.get("reviewer", "").strip() or "quang",
+            "r1_note": r1.get("ghi_chu", "").strip(),
+            "r2_score": s2,
+            "r2_reviewer": r2.get("reviewer", "").strip() or "lam",
+            "r2_note": r2.get("ghi_chu", "").strip(),
+            "diff": diff,
+        })
+    return {"rows": merged}
+
+
 @app.post("/api/ratings")
 def save_rating(payload: RatingPayload, split: str = "development", rater: int = 1):
     if payload.score_1_5 not in {"1", "2", "3", "4", "5"}:
@@ -200,6 +227,7 @@ input[type=text],textarea{width:100%;padding:7px;border:1px solid #d1d5db;border
     <button id="t-ratings" class="active" onclick="setTab('ratings')">1. Chấm điểm 1–5</button>
     <button id="t-evidence" onclick="setTab('evidence')">2. Duyệt bằng chứng</button>
     <button id="t-extraction" onclick="setTab('extraction')">3. Trích xuất</button>
+    <button id="t-compare" onclick="setTab('compare')">4. Đối soát 2 Rater</button>
   </div>
 </header>
 <main id="app"></main>
@@ -208,23 +236,34 @@ let tab='ratings', rows=[], idx=0;
 function setTab(t){tab=t; idx=0; document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active')); document.getElementById('t-'+t).classList.add('active'); loadAll();}
 async function loadAll(){
   const sp=document.getElementById('split').value, rt=document.getElementById('rater').value;
-  const url=tab==='extraction'?`/api/extraction?split=${sp}`:`/api/${tab}?split=${sp}&rater=${rt}`;
+  const url=tab==='extraction'?`/api/extraction?split=${sp}`:tab==='compare'?`/api/compare?split=${sp}`:`/api/${tab}?split=${sp}&rater=${rt}`;
   const data=await (await fetch(url)).json(); rows=data.rows; idx=0; render();
 }
 function nextUnlabeled(){
-  const i=rows.findIndex((r,k)=>k>idx && (tab==='ratings'?!r.score_1_5:tab==='evidence'?!r.verdict:!r.expected));
+  const i=rows.findIndex((r,k)=>k>idx && (tab==='ratings'?!r.score_1_5:tab==='evidence'?!r.verdict:tab==='compare'?(r.diff>=2):!r.expected));
   idx = i>=0 ? i : Math.min(rows.length-1, idx+1); render();
 }
 async function render(){
   const root=document.getElementById('app'); if(!rows.length){root.innerHTML='<p>Không có dữ liệu.</p>'; return;}
   const r=rows[idx], sp=document.getElementById('split').value;
-  const done=rows.filter(x=>tab==='ratings'?x.score_1_5:tab==='evidence'?x.verdict:x.expected).length;
+  const done=rows.filter(x=>tab==='ratings'?x.score_1_5:tab==='evidence'?x.verdict:tab==='compare'?(x.diff!==null&&x.diff<2):x.expected).length;
+  const nextLabel=tab==='compare'?'Tới cặp chênh ≥2 ⏭':'Tới mục chưa chấm ⏭';
   const nav=`<div class="bar"><button onclick="idx=Math.max(0,idx-1);render()">← Trước</button>
-    <strong>${idx+1} / ${rows.length}</strong> (Đã chấm: ${done}/${rows.length})
+    <strong>${idx+1} / ${rows.length}</strong> (${tab==='compare'?'Đồng thuận (<2):':'Đã chấm:'} ${done}/${rows.length})
     <button onclick="idx=Math.min(rows.length-1,idx+1);render()">Sau →</button>
-    <button onclick="nextUnlabeled()">Tới mục chưa chấm ⏭</button>
+    <button onclick="nextUnlabeled()">${nextLabel}</button>
     <span class="status" id="msg"></span></div>`;
-  if(tab==='ratings'){
+  if(tab==='compare'){
+    const doc=await (await fetch(`/api/doc?split=${sp}&jd_id=${encodeURIComponent(r.jd_id)}&cv_file=${encodeURIComponent(r.cv_file)}`)).json();
+    const warn=r.diff>=2?` <span style="color:#dc2626;font-weight:700">(Chênh ${r.diff} điểm!)</span>`:'';
+    root.innerHTML=nav+`<div class="card" style="margin-bottom:12px"><div><strong>${r.jd_id}</strong> — ${r.cv_file}${warn}</div>
+      <div class="bar" style="margin-top:8px"><strong>Rater 1 (${esc(r.r1_reviewer)}):</strong>
+        ${[1,2,3,4,5].map(s=>`<button class="score ${r.r1_score==s?'sel':''}" onclick="savePair(1,'${s}')">${s}</button>`).join('')}
+        <strong style="margin-left:16px">Rater 2 (${esc(r.r2_reviewer)}):</strong>
+        ${[1,2,3,4,5].map(s=>`<button class="score ${r.r2_score==s?'sel':''}" onclick="savePair(2,'${s}')">${s}</button>`).join('')}
+      </div></div>
+      <div class="grid"><div class="card"><h4>JD</h4><pre>${esc(doc.jd_text)}</pre></div><div class="card"><h4>CV</h4><pre>${esc(doc.cv_text)}</pre></div></div>`;
+  } else if(tab==='ratings'){
     const doc=await (await fetch(`/api/doc?split=${sp}&jd_id=${encodeURIComponent(r.jd_id)}&cv_file=${encodeURIComponent(r.cv_file)}`)).json();
     root.innerHTML=nav+`<div class="card" style="margin-bottom:12px"><div><strong>${r.jd_id}</strong> — ${r.cv_file}</div>
       <div class="bar" style="margin-top:8px">${[1,2,3,4,5].map(s=>`<button class="score ${r.score_1_5==s?'sel':''}" onclick="saveRating('${s}')">${s}</button>`).join('')}
@@ -245,6 +284,14 @@ async function render(){
 }
 function esc(s){return (s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
 function rev(){const v=document.getElementById('reviewer').value.trim(); if(!v){alert('Nhập mã reviewer ở thanh trên trước!'); throw 0;} return v;}
+async function savePair(rt,s){
+  const r=rows[idx], sp=document.getElementById('split').value;
+  const rv=rt===1?r.r1_reviewer:r.r2_reviewer, note=rt===1?r.r1_note:r.r2_note;
+  await fetch(`/api/ratings?split=${sp}&rater=${rt}`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({jd_id:r.jd_id,cv_file:r.cv_file,score_1_5:s,reviewer:rv,ghi_chu:note})});
+  if(rt===1) r.r1_score=s; else r.r2_score=s;
+  r.diff=(r.r1_score&&r.r2_score)?Math.abs(parseInt(r.r1_score)-parseInt(r.r2_score)):null;
+  render(); document.getElementById('msg').textContent=`Đã lưu Rater ${rt}!`;
+}
 async function saveRating(s){
   const r=rows[idx], sp=document.getElementById('split').value, rt=document.getElementById('rater').value, rv=rev(), note=document.getElementById('note').value;
   await fetch(`/api/ratings?split=${sp}&rater=${rt}`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({jd_id:r.jd_id,cv_file:r.cv_file,score_1_5:s,reviewer:rv,ghi_chu:note})});
