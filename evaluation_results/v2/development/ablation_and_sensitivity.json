@@ -22,7 +22,41 @@
     },
     "mean_score": 60.558749999999996,
     "changed_cv_count": 0,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6715913951961617,
+          "kendall": 0.4955093201611032,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7583171081224089,
+          "kendall": 0.6251540175478802,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7005993306916214,
+          "kendall": 0.5542468245138262,
+          "ndcg_at_5": 0.8884849812842274,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "without_semantic": {
     "config": {
@@ -47,7 +81,41 @@
     },
     "mean_score": 60.558749999999996,
     "changed_cv_count": 0,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6715913951961617,
+          "kendall": 0.4955093201611032,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7583171081224089,
+          "kendall": 0.6251540175478802,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7005993306916214,
+          "kendall": 0.5542468245138262,
+          "ndcg_at_5": 0.8884849812842274,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "without_one_to_one": {
     "config": {
@@ -72,7 +140,41 @@
     },
     "mean_score": 60.7625,
     "changed_cv_count": 11,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6715913951961617,
+          "kendall": 0.4955093201611032,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7583171081224089,
+          "kendall": 0.6251540175478802,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7084141586971051,
+          "kendall": 0.56603931014178,
+          "ndcg_at_5": 0.8884849812842274,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "without_job_fit": {
     "config": {
@@ -97,7 +199,41 @@
     },
     "mean_score": 71.55375000000001,
     "changed_cv_count": 80,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.708300573985648,
+          "kendall": 0.5221712783071515,
+          "ndcg_at_5": 0.6650649368481358,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.8286441073792851,
+          "kendall": 0.7126282737432807,
+          "ndcg_at_5": 0.9720565774128436,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7674161101385077,
+          "kendall": 0.6485867095374563,
+          "ndcg_at_5": 0.9306024588412241,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.7108169157383217,
+          "kendall": 0.513777536670976,
+          "ndcg_at_5": 0.7432434539605416,
+          "precision_at_5": 0.8
+        }
+      }
+    }
   },
   "without_dynamic_weights": {
     "config": {
@@ -122,7 +258,41 @@
     },
     "mean_score": 60.558749999999996,
     "changed_cv_count": 0,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6715913951961617,
+          "kendall": 0.4955093201611032,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7583171081224089,
+          "kendall": 0.6251540175478802,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7005993306916214,
+          "kendall": 0.5542468245138262,
+          "ndcg_at_5": 0.8884849812842274,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "without_project_bonus": {
     "config": {
@@ -147,7 +317,41 @@
     },
     "mean_score": 59.80375,
     "changed_cv_count": 28,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6810159475823112,
+          "kendall": 0.5137554550164167,
+          "ndcg_at_5": 0.6234335163988107,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7505554181723331,
+          "kendall": 0.6134688957245553,
+          "ndcg_at_5": 0.9540477349282505,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.6908307956847666,
+          "kendall": 0.5424543388858726,
+          "ndcg_at_5": 0.8654542401692773,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "without_context": {
     "config": {
@@ -172,7 +376,41 @@
     },
     "mean_score": 60.558749999999996,
     "changed_cv_count": 0,
-    "development_challenge_passes": 20
+    "development_challenge_passes": 20,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6715913951961617,
+          "kendall": 0.4955093201611032,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7583171081224089,
+          "kendall": 0.6251540175478802,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7005993306916214,
+          "kendall": 0.5542468245138262,
+          "ndcg_at_5": 0.8884849812842274,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "without_atomic_tasks": {
     "config": {
@@ -197,7 +435,41 @@
     },
     "mean_score": 62.11749999999999,
     "changed_cv_count": 60,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.74035501927768,
+          "kendall": 0.5518171974521376,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7847068539526668,
+          "kendall": 0.64852426119453,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7046322377367626,
+          "kendall": 0.55865924202635,
+          "ndcg_at_5": 0.9228409508054486,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6714762212244253,
+          "kendall": 0.4954324763712032,
+          "ndcg_at_5": 0.7837269089033406,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "cosine_threshold_0.7": {
     "config": {
@@ -222,7 +494,41 @@
     },
     "mean_score": 60.558749999999996,
     "changed_cv_count": 0,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6715913951961617,
+          "kendall": 0.4955093201611032,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7583171081224089,
+          "kendall": 0.6251540175478802,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7005993306916214,
+          "kendall": 0.5542468245138262,
+          "ndcg_at_5": 0.8884849812842274,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "cosine_threshold_0.9": {
     "config": {
@@ -247,7 +553,41 @@
     },
     "mean_score": 60.558749999999996,
     "changed_cv_count": 0,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6715913951961617,
+          "kendall": 0.4955093201611032,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7583171081224089,
+          "kendall": 0.6251540175478802,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7005993306916214,
+          "kendall": 0.5542468245138262,
+          "ndcg_at_5": 0.8884849812842274,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "fuzzy_threshold_85": {
     "config": {
@@ -272,7 +612,41 @@
     },
     "mean_score": 60.558749999999996,
     "changed_cv_count": 0,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6715913951961617,
+          "kendall": 0.4955093201611032,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7583171081224089,
+          "kendall": 0.6251540175478802,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7005993306916214,
+          "kendall": 0.5542468245138262,
+          "ndcg_at_5": 0.8884849812842274,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "fuzzy_threshold_98": {
     "config": {
@@ -297,7 +671,41 @@
     },
     "mean_score": 60.558749999999996,
     "changed_cv_count": 0,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6715913951961617,
+          "kendall": 0.4955093201611032,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7583171081224089,
+          "kendall": 0.6251540175478802,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7005993306916214,
+          "kendall": 0.5542468245138262,
+          "ndcg_at_5": 0.8884849812842274,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "alias_confidence_0.8": {
     "config": {
@@ -322,7 +730,41 @@
     },
     "mean_score": 60.208749999999995,
     "changed_cv_count": 31,
-    "development_challenge_passes": 39
+    "development_challenge_passes": 39,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6715913951961617,
+          "kendall": 0.4955093201611032,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7606456151074317,
+          "kendall": 0.6368391393712051,
+          "ndcg_at_5": 0.9776336053819635,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7005993306916214,
+          "kendall": 0.5542468245138262,
+          "ndcg_at_5": 0.8884849812842274,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6598990449964179,
+          "kendall": 0.48967163362270083,
+          "ndcg_at_5": 0.7837269089033406,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "alias_confidence_1": {
     "config": {
@@ -347,7 +789,41 @@
     },
     "mean_score": 60.86125,
     "changed_cv_count": 34,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6875127327163736,
+          "kendall": 0.5024641263347372,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7583171081224089,
+          "kendall": 0.6251540175478802,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7005993306916214,
+          "kendall": 0.5542468245138262,
+          "ndcg_at_5": 0.8884849812842274,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6596503549385958,
+          "kendall": 0.48836059610640703,
+          "ndcg_at_5": 0.7837269089033406,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "semantic_confidence_0.6": {
     "config": {
@@ -372,7 +848,41 @@
     },
     "mean_score": 60.558749999999996,
     "changed_cv_count": 0,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6715913951961617,
+          "kendall": 0.4955093201611032,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7583171081224089,
+          "kendall": 0.6251540175478802,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7005993306916214,
+          "kendall": 0.5542468245138262,
+          "ndcg_at_5": 0.8884849812842274,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "semantic_confidence_1": {
     "config": {
@@ -397,7 +907,41 @@
     },
     "mean_score": 60.82125,
     "changed_cv_count": 7,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6777037173367412,
+          "kendall": 0.5067708956193101,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7583171081224089,
+          "kendall": 0.6251540175478802,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7005993306916214,
+          "kendall": 0.5542468245138262,
+          "ndcg_at_5": 0.8884849812842274,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "normalized_multiplier_0.7": {
     "config": {
@@ -422,7 +966,41 @@
     },
     "mean_score": 60.558749999999996,
     "changed_cv_count": 0,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6715913951961617,
+          "kendall": 0.4955093201611032,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7583171081224089,
+          "kendall": 0.6251540175478802,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7005993306916214,
+          "kendall": 0.5542468245138262,
+          "ndcg_at_5": 0.8884849812842274,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "normalized_multiplier_0.95": {
     "config": {
@@ -447,7 +1025,41 @@
     },
     "mean_score": 60.558749999999996,
     "changed_cv_count": 0,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6715913951961617,
+          "kendall": 0.4955093201611032,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7583171081224089,
+          "kendall": 0.6251540175478802,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7005993306916214,
+          "kendall": 0.5542468245138262,
+          "ndcg_at_5": 0.8884849812842274,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "partial_threshold_20": {
     "config": {
@@ -472,7 +1084,41 @@
     },
     "mean_score": 60.967499999999994,
     "changed_cv_count": 12,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.7159057307153625,
+          "kendall": 0.5292940465357239,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7583171081224089,
+          "kendall": 0.6251540175478802,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7005993306916214,
+          "kendall": 0.5542468245138262,
+          "ndcg_at_5": 0.8884849812842274,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "partial_threshold_40": {
     "config": {
@@ -497,7 +1143,41 @@
     },
     "mean_score": 59.370000000000005,
     "changed_cv_count": 29,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6542644793832305,
+          "kendall": 0.462944475948859,
+          "ndcg_at_5": 0.611625554160181,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7412413902322421,
+          "kendall": 0.6017837739012305,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7163500687412543,
+          "kendall": 0.5704204892269047,
+          "ndcg_at_5": 0.8617502172818904,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6728984768886688,
+          "kendall": 0.48132991492077026,
+          "ndcg_at_5": 0.7913150734668847,
+          "precision_at_5": 0.8
+        }
+      }
+    }
   },
   "strong_threshold_70": {
     "config": {
@@ -522,7 +1202,41 @@
     },
     "mean_score": 60.558749999999996,
     "changed_cv_count": 0,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6715913951961617,
+          "kendall": 0.4955093201611032,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7583171081224089,
+          "kendall": 0.6251540175478802,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7005993306916214,
+          "kendall": 0.5542468245138262,
+          "ndcg_at_5": 0.8884849812842274,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "strong_threshold_90": {
     "config": {
@@ -547,7 +1261,41 @@
     },
     "mean_score": 60.558749999999996,
     "changed_cv_count": 0,
-    "development_challenge_passes": 38
+    "development_challenge_passes": 38,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6715913951961617,
+          "kendall": 0.4955093201611032,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7583171081224089,
+          "kendall": 0.6251540175478802,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7005993306916214,
+          "kendall": 0.5542468245138262,
+          "ndcg_at_5": 0.8884849812842274,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "project_bonus_max_0": {
     "config": {
@@ -572,7 +1320,41 @@
     },
     "mean_score": 59.80375,
     "changed_cv_count": 28,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6810159475823112,
+          "kendall": 0.5137554550164167,
+          "ndcg_at_5": 0.6234335163988107,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7505554181723331,
+          "kendall": 0.6134688957245553,
+          "ndcg_at_5": 0.9540477349282505,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.6908307956847666,
+          "kendall": 0.5424543388858726,
+          "ndcg_at_5": 0.8654542401692773,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "project_bonus_max_5": {
     "config": {
@@ -597,7 +1379,41 @@
     },
     "mean_score": 60.188750000000006,
     "changed_cv_count": 28,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6715913951961617,
+          "kendall": 0.4955093201611032,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7583171081224089,
+          "kendall": 0.6251540175478802,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.6983827278677005,
+          "kendall": 0.5468979948257953,
+          "ndcg_at_5": 0.8722691761845923,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "project_bonus_max_15": {
     "config": {
@@ -622,7 +1438,41 @@
     },
     "mean_score": 60.94625,
     "changed_cv_count": 28,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.687894896547789,
+          "kendall": 0.5081097906755769,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7606456151074317,
+          "kendall": 0.6368391393712051,
+          "ndcg_at_5": 0.9776336053819635,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7015074828022315,
+          "kendall": 0.55865924202635,
+          "ndcg_at_5": 0.8941818274811605,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6583554214993503,
+          "kendall": 0.48391079087419847,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "weights_25_25_25_25": {
     "config": {
@@ -652,7 +1502,41 @@
     },
     "mean_score": 71.13374999999999,
     "changed_cv_count": 80,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.7755008715860116,
+          "kendall": 0.5743403483685514,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.8041110788278564,
+          "kendall": 0.6718945048411796,
+          "ndcg_at_5": 0.9776336053819635,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.722480849106976,
+          "kendall": 0.5896242813976875,
+          "ndcg_at_5": 0.9113123044991548,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.7022052300368286,
+          "kendall": 0.5157106231293968,
+          "ndcg_at_5": 0.7837269089033406,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "weights_50_30_10_10": {
     "config": {
@@ -682,7 +1566,41 @@
     },
     "mean_score": 57.970000000000006,
     "changed_cv_count": 77,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.5965577408394993,
+          "kendall": 0.42342482556298083,
+          "ndcg_at_5": 0.611625554160181,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7287088102195164,
+          "kendall": 0.6092402190227993,
+          "ndcg_at_5": 0.953114823849027,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.6694787447232878,
+          "kendall": 0.4998530060235763,
+          "ndcg_at_5": 0.8535312382201551,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6073438974783113,
+          "kendall": 0.43548897064260167,
+          "ndcg_at_5": 0.7686097629631651,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "weights_30_45_15_10": {
     "config": {
@@ -712,7 +1630,41 @@
     },
     "mean_score": 62.11625,
     "changed_cv_count": 78,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.679231797871886,
+          "kendall": 0.48424774470289633,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7598694461124241,
+          "kendall": 0.6251540175478802,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7486605229253466,
+          "kendall": 0.6250017382815488,
+          "ndcg_at_5": 0.9306024588412241,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6721272465426645,
+          "kendall": 0.48132991492077026,
+          "ndcg_at_5": 0.7837269089033406,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "weights_35_35_20_10": {
     "config": {
@@ -742,7 +1694,41 @@
     },
     "mean_score": 62.364999999999995,
     "changed_cv_count": 80,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.7159057307153625,
+          "kendall": 0.5292940465357239,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7847068539526668,
+          "kendall": 0.64852426119453,
+          "ndcg_at_5": 0.9285960423160903,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.720527142105605,
+          "kendall": 0.5837280385837107,
+          "ndcg_at_5": 0.9228409508054486,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6860093927707402,
+          "kendall": 0.5042503870598546,
+          "ndcg_at_5": 0.7837269089033406,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   },
   "weights_35_30_15_20": {
     "config": {
@@ -772,6 +1758,40 @@
     },
     "mean_score": 65.455,
     "changed_cv_count": 80,
-    "development_challenge_passes": 40
+    "development_challenge_passes": 40,
+    "ranking": {
+      "JD01_Backend_Developer": {
+        "proposed": {
+          "spearman": 0.6876362408151827,
+          "kendall": 0.5067708956193101,
+          "ndcg_at_5": 0.618829363959309,
+          "precision_at_5": 0.6
+        }
+      },
+      "JD02_Frontend_Developer": {
+        "proposed": {
+          "spearman": 0.7768494029031712,
+          "kendall": 0.6443886931971916,
+          "ndcg_at_5": 0.953114823849027,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD03_DevOps_Engineer": {
+        "proposed": {
+          "spearman": 0.7076326758965568,
+          "kendall": 0.56603931014178,
+          "ndcg_at_5": 0.8953318174016438,
+          "precision_at_5": 0.8
+        }
+      },
+      "JD04_QA_Automation_Engineer": {
+        "proposed": {
+          "spearman": 0.6615791571460186,
+          "kendall": 0.48836059610640703,
+          "ndcg_at_5": 0.7761683359332527,
+          "precision_at_5": 0.9
+        }
+      }
+    }
   }
 }

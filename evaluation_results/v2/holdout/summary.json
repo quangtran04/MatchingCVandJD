@@ -4,14 +4,385 @@
   "n_jds": 4,
   "as_of": "2026-11-22",
   "pending": {
-    "human_ratings": "Human annotations require source=human and reviewer ID",
-    "extraction_ground_truth": "Need >= 20 independent extraction labels; have 0",
-    "evidence_review": "Missing/invalid evidence verdict: ('E32',)",
     "baseline_sbert": "unavailable: ModuleNotFoundError"
   },
-  "ranking": null,
-  "extraction": null,
-  "human_evidence": null,
+  "ranking": {
+    "JD01_Backend_Developer": {
+      "proposed": {
+        "spearman": -0.35909242322980395,
+        "kendall": -0.31622776601683794,
+        "ndcg_at_5": 0.7770925261220439,
+        "precision_at_5": 0.4
+      },
+      "keyword": {
+        "spearman": -0.5263157894736842,
+        "kendall": -0.4444444444444444,
+        "ndcg_at_5": 0.742614516308528,
+        "precision_at_5": 0.4
+      },
+      "tfidf": {
+        "spearman": -0.8207826816681233,
+        "kendall": -0.7378647873726218,
+        "ndcg_at_5": 0.7265338163606988,
+        "precision_at_5": 0.4
+      }
+    },
+    "JD02_Frontend_Developer": {
+      "proposed": {
+        "spearman": -0.22360679774997896,
+        "kendall": -0.11952286093343936,
+        "ndcg_at_5": 0.8417303217729544,
+        "precision_at_5": 0.2
+      },
+      "keyword": {
+        "spearman": -0.22360679774997896,
+        "kendall": -0.11952286093343936,
+        "ndcg_at_5": 0.8417303217729544,
+        "precision_at_5": 0.2
+      },
+      "tfidf": {
+        "spearman": 0.22360679774997896,
+        "kendall": 0.11952286093343936,
+        "ndcg_at_5": 0.9793778970297837,
+        "precision_at_5": 0.2
+      }
+    },
+    "JD03_DevOps_Engineer": {
+      "proposed": {
+        "spearman": -0.7905694150420948,
+        "kendall": -0.6708203932499369,
+        "ndcg_at_5": 0.8552166098561138,
+        "precision_at_5": 0.4
+      },
+      "keyword": {
+        "spearman": -0.8249579113843055,
+        "kendall": -0.8017837257372732,
+        "ndcg_at_5": 0.8087448595566241,
+        "precision_at_5": 0.4
+      },
+      "tfidf": {
+        "spearman": 0.0,
+        "kendall": 0.0,
+        "ndcg_at_5": 0.9077611185477227,
+        "precision_at_5": 0.4
+      }
+    },
+    "JD04_QA_Automation_Engineer": {
+      "proposed": {
+        "spearman": -0.5797509043642028,
+        "kendall": -0.4472135954999579,
+        "ndcg_at_5": 0.7286301223224606,
+        "precision_at_5": 0.6
+      },
+      "keyword": {
+        "spearman": -0.7299963950884314,
+        "kendall": -0.5892556509887896,
+        "ndcg_at_5": 0.7194499913946215,
+        "precision_at_5": 0.6
+      },
+      "tfidf": {
+        "spearman": -0.5270462766947299,
+        "kendall": -0.4472135954999579,
+        "ndcg_at_5": 0.7258996022969421,
+        "precision_at_5": 0.6
+      }
+    }
+  },
+  "extraction": {
+    "n_cvs": 20,
+    "reference_source": "independent_human_annotations",
+    "breakdown": {
+      "language": {
+        "en": {
+          "n": 16,
+          "field_exact_accuracy": {
+            "personal_info": 0.0,
+            "summary": 0.375,
+            "skills": 0.0,
+            "experience": 0.6875,
+            "education": 0.125,
+            "projects": 0.1875,
+            "certificates": 0.8125,
+            "languages": 0.6875,
+            "personal_info.name": 0.0,
+            "personal_info.email": 0.0,
+            "personal_info.phone": 0.0,
+            "personal_info.location": 0.0
+          }
+        },
+        "vi": {
+          "n": 4,
+          "field_exact_accuracy": {
+            "personal_info": 0.0,
+            "summary": 0.25,
+            "skills": 0.0,
+            "experience": 0.25,
+            "education": 0.25,
+            "projects": 0.25,
+            "certificates": 1.0,
+            "languages": 1.0,
+            "personal_info.name": 0.0,
+            "personal_info.email": 0.0,
+            "personal_info.phone": 0.0,
+            "personal_info.location": 0.0
+          }
+        }
+      },
+      "format": {
+        ".docx": {
+          "n": 7,
+          "field_exact_accuracy": {
+            "personal_info": 0.0,
+            "summary": 0.2857142857142857,
+            "skills": 0.0,
+            "experience": 0.5714285714285714,
+            "education": 0.2857142857142857,
+            "projects": 0.42857142857142855,
+            "certificates": 0.8571428571428571,
+            "languages": 0.7142857142857143,
+            "personal_info.name": 0.0,
+            "personal_info.email": 0.0,
+            "personal_info.phone": 0.0,
+            "personal_info.location": 0.0
+          }
+        },
+        ".pdf": {
+          "n": 7,
+          "field_exact_accuracy": {
+            "personal_info": 0.0,
+            "summary": 0.42857142857142855,
+            "skills": 0.0,
+            "experience": 0.7142857142857143,
+            "education": 0.14285714285714285,
+            "projects": 0.14285714285714285,
+            "certificates": 0.8571428571428571,
+            "languages": 1.0,
+            "personal_info.name": 0.0,
+            "personal_info.email": 0.0,
+            "personal_info.phone": 0.0,
+            "personal_info.location": 0.0
+          }
+        },
+        ".txt": {
+          "n": 6,
+          "field_exact_accuracy": {
+            "personal_info": 0.0,
+            "summary": 0.3333333333333333,
+            "skills": 0.0,
+            "experience": 0.5,
+            "education": 0.0,
+            "projects": 0.0,
+            "certificates": 0.8333333333333334,
+            "languages": 0.5,
+            "personal_info.name": 0.0,
+            "personal_info.email": 0.0,
+            "personal_info.phone": 0.0,
+            "personal_info.location": 0.0
+          }
+        }
+      }
+    },
+    "taxonomy_gold_skill_mention_coverage": null,
+    "taxonomy_covered_total": [
+      0,
+      0
+    ],
+    "field_exact_accuracy": {
+      "personal_info": 0.0,
+      "summary": 0.35,
+      "skills": 0.0,
+      "experience": 0.6,
+      "education": 0.15,
+      "projects": 0.2,
+      "certificates": 0.85,
+      "languages": 0.75,
+      "personal_info.name": 0.0,
+      "personal_info.email": 0.0,
+      "personal_info.phone": 0.0,
+      "personal_info.location": 0.0
+    },
+    "skill_tp_fp_fn": [
+      0,
+      679,
+      0
+    ],
+    "skill_precision": 0.0,
+    "skill_recall": null,
+    "skill_f1": 0.0
+  },
+  "human_evidence": {
+    "n": 32,
+    "rater_1_correct_rate": 0.28125,
+    "rater_2_correct_rate": 0.125,
+    "both_correct_rate": 0.09375,
+    "cohen_kappa": 0.2419627749576988
+  },
   "baseline_sbert": "unavailable: ModuleNotFoundError",
+  "agreement": {
+    "n": 20,
+    "cohen_kappa": -0.05633802816901423,
+    "weighted_kappa": -0.4193548387096775,
+    "spearman": -0.4889168712431381,
+    "exact_agreement": 0.25,
+    "needs_adjudication": [
+      [
+        "JD01_Backend_Developer",
+        "cv_18_en.txt"
+      ],
+      [
+        "JD01_Backend_Developer",
+        "cv_19_en.pdf"
+      ],
+      [
+        "JD02_Frontend_Developer",
+        "cv_04_en.docx"
+      ],
+      [
+        "JD02_Frontend_Developer",
+        "cv_14_en.txt"
+      ],
+      [
+        "JD03_DevOps_Engineer",
+        "cv_03_en.pdf"
+      ],
+      [
+        "JD03_DevOps_Engineer",
+        "cv_06_en.docx"
+      ],
+      [
+        "JD03_DevOps_Engineer",
+        "cv_07_en.docx"
+      ],
+      [
+        "JD03_DevOps_Engineer",
+        "cv_09_vi.pdf"
+      ],
+      [
+        "JD03_DevOps_Engineer",
+        "cv_16_en.docx"
+      ],
+      [
+        "JD04_QA_Automation_Engineer",
+        "cv_05_en.pdf"
+      ],
+      [
+        "JD04_QA_Automation_Engineer",
+        "cv_12_en.txt"
+      ],
+      [
+        "JD04_QA_Automation_Engineer",
+        "cv_13_en.pdf"
+      ],
+      [
+        "JD04_QA_Automation_Engineer",
+        "cv_20_en.docx"
+      ]
+    ]
+  },
+  "ranking_macro": {
+    "proposed": {
+      "spearman": -0.48825488509652015,
+      "kendall": -0.38844615392504306,
+      "ndcg_at_5": 0.8006673950183931,
+      "precision_at_5": 0.4
+    },
+    "keyword": {
+      "spearman": -0.5762192234241,
+      "kendall": -0.48875167052598667,
+      "ndcg_at_5": 0.778134922258182,
+      "precision_at_5": 0.4
+    },
+    "tfidf": {
+      "spearman": -0.28105554015321854,
+      "kendall": -0.2663888804847851,
+      "ndcg_at_5": 0.8348931085587868,
+      "precision_at_5": 0.4
+    },
+    "sbert": {
+      "spearman": null,
+      "kendall": null,
+      "ndcg_at_5": null,
+      "precision_at_5": null
+    }
+  },
+  "confidence_intervals": {
+    "unit": "JD",
+    "n_queries": 4,
+    "seed": 7,
+    "iterations": 2000,
+    "metrics": {
+      "ndcg_at_5": {
+        "keyword": {
+          "mean": 0.778134922258182,
+          "ci95": [
+            0.7310322538515748,
+            0.8252375906647893
+          ],
+          "proposed_minus_baseline": 0.02253247276021117,
+          "paired_delta_ci95": [
+            0.004590065463919546,
+            0.04047488005650279
+          ],
+          "paired_query_sign_permutation_p": 0.25
+        },
+        "proposed": {
+          "mean": 0.8006673950183931,
+          "ci95": [
+            0.7528613242222523,
+            0.8484734658145341
+          ]
+        },
+        "tfidf": {
+          "mean": 0.8348931085587868,
+          "ci95": [
+            0.7262167093288204,
+            0.9435695077887531
+          ],
+          "proposed_minus_baseline": -0.03422571354039364,
+          "paired_delta_ci95": [
+            -0.10255305143624238,
+            0.02664461489343184
+          ],
+          "paired_query_sign_permutation_p": 0.625
+        }
+      },
+      "spearman": {
+        "keyword": {
+          "mean": -0.5762192234241,
+          "ci95": [
+            -0.7774771532363685,
+            -0.35020419708459205
+          ],
+          "proposed_minus_baseline": 0.08796433832757988,
+          "paired_delta_ci95": [
+            0.017194248171105375,
+            0.1587344284840544
+          ],
+          "paired_query_sign_permutation_p": 0.25
+        },
+        "proposed": {
+          "mean": -0.48825488509652015,
+          "ci95": [
+            -0.6851601597031488,
+            -0.29134961048989144
+          ]
+        },
+        "tfidf": {
+          "mean": -0.28105554015321854,
+          "ci95": [
+            -0.6739144791814267,
+            0.11180339887498948
+          ],
+          "proposed_minus_baseline": -0.20719934494330156,
+          "paired_delta_ci95": [
+            -0.6188915052710263,
+            0.23446429495375004
+          ],
+          "paired_query_sign_permutation_p": 0.5
+        }
+      }
+    },
+    "warning": "Only 4 queries; intervals have limited generalizability."
+  },
   "complete": false
 }

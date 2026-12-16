@@ -1,0 +1,61 @@
+{
+  "fitness": {
+    "n": 80,
+    "cohen_kappa": 0.3624811544260176,
+    "weighted_kappa": 0.7571884984025559,
+    "spearman": 0.7503516059992377,
+    "exact_agreement": 0.5375,
+    "needs_adjudication": [
+      [
+        "JD01_Backend_Developer",
+        "JD01_CV02_vi.pdf"
+      ],
+      [
+        "JD01_Backend_Developer",
+        "JD01_CV03_en.pdf"
+      ],
+      [
+        "JD01_Backend_Developer",
+        "JD01_CV08_vi.pdf"
+      ],
+      [
+        "JD01_Backend_Developer",
+        "JD01_CV20_vi.pdf"
+      ],
+      [
+        "JD02_Frontend_Developer",
+        "JD02_CV02_en.docx"
+      ],
+      [
+        "JD02_Frontend_Developer",
+        "JD02_CV03_en.txt"
+      ],
+      [
+        "JD02_Frontend_Developer",
+        "JD02_CV07_vi.pdf"
+      ],
+      [
+        "JD03_DevOps_Engineer",
+        "JD03_CV12_bi.txt"
+      ],
+      [
+        "JD03_DevOps_Engineer",
+        "JD03_CV13_bi.pdf"
+      ],
+      [
+        "JD04_QA_Automation_Engineer",
+        "JD04_CV04_vi.pdf"
+      ],
+      [
+        "JD04_QA_Automation_Engineer",
+        "JD04_CV06_vi.txt"
+      ],
+      [
+        "JD04_QA_Automation_Engineer",
+        "JD04_CV12_vi.txt"
+      ]
+    ]
+  },
+  "evidence_kappa": 0.2432432432432432,
+  "evidence_n": 32
+}
