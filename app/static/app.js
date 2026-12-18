@@ -593,6 +593,7 @@ function collectJdTexts(profile, lang = resultLang) {
   [
     ...filterBilingualList(desc.responsibilities || [], lang),
     ...filterBilingualList(req.mandatory_skills || [], lang),
+    ...filterBilingualList(req.technologies_tools || [], lang),
     ...filterBilingualList(req.experience || [], lang),
     ...filterBilingualList(req.education || [], lang),
     ...filterBilingualList(req.fields_of_study || [], lang),
@@ -677,8 +678,11 @@ async function ensureTranslated(texts, lang) {
       if (!res.ok) continue;
       const body = await res.json();
       const map = body.translations || {};
+      const failedSet = new Set(body.failed_texts || []);
       Object.entries(map).forEach(([orig, translated]) => {
-        cache.set(orig, translated);
+        if (!failedSet.has(orig)) {
+          cache.set(orig, translated);
+        }
       });
     } catch {
       // Graceful fallback: keep original strings if network fails
@@ -977,6 +981,15 @@ function formatEntryDetails(detailsText) {
   return `${paragraphsHtml}${techChips}`;
 }
 
+function localizeDateText(value, lang = resultLang) {
+  const text = pickBilingualText(value, lang);
+  if (!text) return "";
+  if (lang === "en") {
+    return text.replace(/\b(?:Hiện tại|Hiện nay|Nay)\b/gi, "Present");
+  }
+  return text.replace(/\b(?:Present|Current|Now)\b/gi, "Hiện tại");
+}
+
 function renderEntries(entries, emptyText = t().cv_empty_entry) {
   if (!entries?.length) {
     return `<div class="empty-state-box"><span>—</span><p class="empty-value">${escapeHtml(emptyText)}</p></div>`;
@@ -994,7 +1007,7 @@ function renderEntries(entries, emptyText = t().cv_empty_entry) {
             <span class="entry-index">${String(idx + 1).padStart(2, "0")}</span>
             <b>${escapeHtml(mainTitle)}</b>
           </div>
-          ${entry.date ? `<time>${escapeHtml(pickBilingualText(entry.date, resultLang))}</time>` : ""}
+          ${entry.date ? `<time>${escapeHtml(localizeDateText(entry.date, resultLang))}</time>` : ""}
         </div>
         ${
           metaBadges.length

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+import time
 from collections import OrderedDict
 from collections.abc import Iterable
 from concurrent.futures import ThreadPoolExecutor
@@ -11,13 +12,17 @@ from threading import Lock
 import requests
 
 GOOGLE_TRANSLATE_URL = "https://translate.googleapis.com/translate_a/single"
+MYMEMORY_TRANSLATE_URL = "https://api.mymemory.translated.net/get"
 MAX_CACHE_ENTRIES = 6000
-MAX_CHUNK_CHARS = 2200
+MAX_CHUNK_CHARS = 1500
+MYMEMORY_MAX_CHARS = 450
+GOOGLE_COOLDOWN_SECONDS = 120.0
 SEGMENT_SEP = "\n[[[TL_SEG_9X]]]\n"
-SEGMENT_SEP_RE = re.compile(r"\s*\[\[\[\s*TL_SEG_9X\s*\]\]\]\s*")
+SEGMENT_SEP_RE = re.compile(r"\s*\[\[\[\s*TL_SEG_9X\s*\]\]\]\s*", re.IGNORECASE)
 
 _CACHE: OrderedDict[tuple[str, str], str] = OrderedDict()
 _CACHE_LOCK = Lock()
+_GOOGLE_COOLDOWN_UNTIL = 0.0
 
 _VN_ACCENT_RE = re.compile(
     r"[ÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚĂĐĨŨƠƯẠẢẤẦẨẪẬẮẰẲẴẶẸẺẼẾỀỂỄỆỈỊỌỎỐỒỔỖỘỚỜỞỠỢỤỦỨỪỬỮỰỲỴỶỸ"
@@ -84,6 +89,14 @@ _EN_CLAUSE_WORD_RE = re.compile(
 )
 
 
+_UNACCENTED_VI_HINT_RE = re.compile(
+    r"\b(?:khong|cong ty|kinh nghiem|ky nang|du an|xay dung|phat trien|"
+    r"dai hoc|sinh vien|hien tai|he thong|ung dung|quan ly|thiet ke|"
+    r"yeu cau|trach nhiem|chuyen nganh|tieng anh|ha noi|ho chi minh)\b",
+    re.IGNORECASE,
+)
+
+
 def _contains_english_clauses(text: str) -> bool:
     return len(_EN_CLAUSE_WORD_RE.findall(text)) >= 2
 
@@ -97,6 +110,14 @@ def _is_already_vietnamese(text: str) -> bool:
     return len(accents) == 1 and len(text.split()) <= 4
 
 
+def _is_already_english(text: str) -> bool:
+    if _VN_ACCENT_RE.search(text):
+        return False
+    if not re.search(r"[A-Za-z]", text):
+        return False
+    return not _UNACCENTED_VI_HINT_RE.search(text)
+
+
 def should_skip_translation(text: str, target_lang: str = "") -> bool:
     stripped = text.strip()
     if not stripped or len(stripped) <= 1:
@@ -106,7 +127,11 @@ def should_skip_translation(text: str, target_lang: str = "") -> bool:
     for pat in _SKIP_PATTERNS:
         if pat.fullmatch(stripped):
             return True
-    return target_lang == "vi" and _is_already_vietnamese(stripped)
+    if target_lang == "vi":
+        return _is_already_vietnamese(stripped)
+    if target_lang == "en":
+        return _is_already_english(stripped)
+    return False
 
 
 def _cache_get(target_lang: str, text: str) -> str | None:
@@ -130,19 +155,25 @@ def _cache_set(target_lang: str, text: str, translated: str) -> None:
 def _google_translate_raw(
     text: str, target_lang: str, source_lang: str = "auto", timeout: float = 8.0
 ) -> str | None:
+    global _GOOGLE_COOLDOWN_UNTIL
+    if time.monotonic() < _GOOGLE_COOLDOWN_UNTIL:
+        return None
     try:
-        resp = requests.get(
+        resp = requests.post(
             GOOGLE_TRANSLATE_URL,
             params={
                 "client": "gtx",
                 "sl": source_lang,
                 "tl": target_lang,
                 "dt": "t",
-                "q": text,
             },
+            data={"q": text},
             timeout=timeout,
             headers={"User-Agent": "Mozilla/5.0"},
         )
+        if resp.status_code in (403, 429):
+            _GOOGLE_COOLDOWN_UNTIL = time.monotonic() + GOOGLE_COOLDOWN_SECONDS
+            return None
         if resp.status_code != 200:
             return None
         data = resp.json()
@@ -152,6 +183,89 @@ def _google_translate_raw(
         return "".join(parts) if parts else None
     except (requests.RequestException, ValueError, TypeError):
         return None
+
+
+def _split_for_mymemory(text: str, max_chars: int = MYMEMORY_MAX_CHARS) -> list[str]:
+    if len(text) <= max_chars:
+        return [text]
+    pieces: list[str] = []
+    # Split on sentence boundaries or newlines while keeping reasonable chunks
+    parts = re.split(r"(?<=[.!?\n])\s+", text)
+    current = ""
+    for part in parts:
+        if not part:
+            continue
+        if len(part) > max_chars:
+            if current:
+                pieces.append(current)
+                current = ""
+            for idx in range(0, len(part), max_chars):
+                pieces.append(part[idx : idx + max_chars])
+        elif current and len(current) + 1 + len(part) > max_chars:
+            pieces.append(current)
+            current = part
+        else:
+            current = f"{current} {part}".strip() if current else part
+    if current:
+        pieces.append(current)
+    return pieces
+
+
+def _mymemory_translate_single(
+    text: str, target_lang: str, source_lang: str = "auto", timeout: float = 8.0
+) -> str | None:
+    sl = source_lang if source_lang in ("vi", "en") else ("vi" if target_lang == "en" else "en")
+    if sl == target_lang:
+        return text
+    try:
+        resp = requests.get(
+            MYMEMORY_TRANSLATE_URL,
+            params={"q": text, "langpair": f"{sl}|{target_lang}"},
+            timeout=timeout,
+            headers={"User-Agent": "Mozilla/5.0"},
+        )
+        if resp.status_code != 200:
+            return None
+        data = resp.json()
+        if not isinstance(data, dict) or data.get("responseStatus") != 200:
+            return None
+        translated = (data.get("responseData") or {}).get("translatedText")
+        if not isinstance(translated, str) or not translated.strip():
+            return None
+        upper = translated.upper()
+        if "MYMEMORY WARNING" in upper or "QUERY LENGTH LIMIT" in upper:
+            return None
+        return translated.strip()
+    except (requests.RequestException, ValueError, TypeError):
+        return None
+
+
+def _mymemory_translate_raw(
+    text: str, target_lang: str, source_lang: str = "auto", timeout: float = 8.0
+) -> str | None:
+    pieces = _split_for_mymemory(text, MYMEMORY_MAX_CHARS)
+    translated_pieces: list[str] = []
+    for piece in pieces:
+        translated = _mymemory_translate_single(
+            piece, target_lang, source_lang=source_lang, timeout=timeout
+        )
+        if translated is None:
+            return None
+        translated_pieces.append(translated)
+    return " ".join(translated_pieces) if translated_pieces else None
+
+
+def _translate_raw(
+    text: str, target_lang: str, source_lang: str = "auto", timeout: float = 8.0
+) -> str | None:
+    translated = _google_translate_raw(
+        text, target_lang, source_lang=source_lang, timeout=timeout
+    )
+    if translated is not None:
+        return translated
+    return _mymemory_translate_raw(
+        text, target_lang, source_lang=source_lang, timeout=timeout
+    )
 
 
 _DEGREE_PRE_REPLACEMENTS_VI: tuple[tuple[re.Pattern[str], str], ...] = (
@@ -196,17 +310,19 @@ def _source_lang_for(text: str, target_lang: str) -> str:
     return "auto"
 
 
-def _translate_chunk(chunk: list[str], target_lang: str) -> dict[str, str]:
+def _translate_chunk(chunk: list[str], target_lang: str) -> tuple[dict[str, str], set[str]]:
     if not chunk:
-        return {}
+        return {}, set()
     if len(chunk) == 1:
         item = chunk[0]
         prepared = _prepare_for_translation(item, target_lang)
         sl = _source_lang_for(prepared, target_lang)
-        translated = _google_translate_raw(prepared, target_lang, source_lang=sl) or item
+        translated = _translate_raw(prepared, target_lang, source_lang=sl)
+        if translated is None:
+            return {item: item}, {item}
         cleaned = _postprocess_translation(translated, target_lang) or item
         _cache_set(target_lang, item, cleaned)
-        return {item: cleaned}
+        return {item: cleaned}, set()
 
     prepared_chunk = [_prepare_for_translation(item, target_lang) for item in chunk]
     joined = SEGMENT_SEP.join(prepared_chunk)
@@ -220,21 +336,28 @@ def _translate_chunk(chunk: list[str], target_lang: str) -> dict[str, str]:
                 cleaned = _postprocess_translation(trans.strip(), target_lang) or orig
                 _cache_set(target_lang, orig, cleaned)
                 result[orig] = cleaned
-            return result
+            return result, set()
 
-    # Fallback: translate items individually if separator count mismatched
+    # Fallback: translate items individually (uses MyMemory automatically if Google is rate-limited)
     result = {}
+    failed: set[str] = set()
     for orig, prep in zip(chunk, prepared_chunk, strict=True):
         item_sl = _source_lang_for(prep, target_lang)
-        translated = _google_translate_raw(prep, target_lang, source_lang=item_sl) or orig
+        translated = _translate_raw(prep, target_lang, source_lang=item_sl)
+        if translated is None:
+            result[orig] = orig
+            failed.add(orig)
+            continue
         cleaned = _postprocess_translation(translated, target_lang) or orig
         _cache_set(target_lang, orig, cleaned)
         result[orig] = cleaned
-    return result
+    return result, failed
 
 
-def translate_texts(texts: Iterable[str], target_lang: str) -> dict[str, str]:
-    """Translate a batch of strings to `target_lang` ('en' or 'vi'), with caching and batching."""
+def translate_texts_with_status(
+    texts: Iterable[str], target_lang: str
+) -> tuple[dict[str, str], list[str]]:
+    """Translate a batch of strings and also return any strings that failed to translate."""
     lang = "en" if str(target_lang).lower().startswith("en") else "vi"
     unique_texts: list[str] = []
     seen: set[str] = set()
@@ -247,6 +370,7 @@ def translate_texts(texts: Iterable[str], target_lang: str) -> dict[str, str]:
         unique_texts.append(raw)
 
     result: dict[str, str] = {}
+    failed: list[str] = []
     to_translate: list[str] = []
     builtin = _BUILTIN_TRANSLATIONS.get(lang, {})
     for item in unique_texts:
@@ -264,7 +388,7 @@ def translate_texts(texts: Iterable[str], target_lang: str) -> dict[str, str]:
             to_translate.append(item)
 
     if not to_translate:
-        return result
+        return result, failed
 
     # Pack into bounded chunks
     chunks: list[list[str]] = []
@@ -283,11 +407,21 @@ def translate_texts(texts: Iterable[str], target_lang: str) -> dict[str, str]:
         chunks.append(current_chunk)
 
     if len(chunks) == 1:
-        result.update(_translate_chunk(chunks[0], lang))
+        chunk_res, chunk_failed = _translate_chunk(chunks[0], lang)
+        result.update(chunk_res)
+        failed.extend(chunk_failed)
     else:
-        with ThreadPoolExecutor(max_workers=min(4, len(chunks))) as pool:
+        with ThreadPoolExecutor(max_workers=min(2, len(chunks))) as pool:
             futures = [pool.submit(_translate_chunk, chunk, lang) for chunk in chunks]
             for fut in futures:
-                result.update(fut.result())
+                chunk_res, chunk_failed = fut.result()
+                result.update(chunk_res)
+                failed.extend(chunk_failed)
 
-    return result
+    return result, failed
+
+
+def translate_texts(texts: Iterable[str], target_lang: str) -> dict[str, str]:
+    """Translate a batch of strings to `target_lang` ('en' or 'vi'), with caching and batching."""
+    translations, _ = translate_texts_with_status(texts, target_lang)
+    return translations

@@ -89,4 +89,52 @@ def test_mixed_vietnamese_and_english_text_is_not_skipped_for_vi() -> None:
     assert translation.should_skip_translation(pure_vi, "vi")
 
 
+def test_skip_already_english_when_target_is_en() -> None:
+    assert translation.should_skip_translation("Develop web interfaces with React", "en")
+    assert not translation.should_skip_translation("Phát triển giao diện web với React", "en")
+    assert not translation.should_skip_translation("Kinh nghiem lam viec tai Ha Noi", "en")
+
+
+def test_fallback_to_mymemory_when_google_fails(monkeypatch) -> None:
+    translation._CACHE.clear()
+    monkeypatch.setattr(translation, "_GOOGLE_COOLDOWN_UNTIL", 0.0)
+    monkeypatch.setattr(translation, "_google_translate_raw", lambda *args, **kwargs: None)
+    monkeypatch.setattr(
+        translation,
+        "_mymemory_translate_raw",
+        lambda text, target_lang, source_lang="auto", timeout=8.0: (
+            "Build backend API" if text == "Xây dựng API backend" else None
+        ),
+    )
+
+    translations, failed = translation.translate_texts_with_status(
+        ["Xây dựng API backend"], "en"
+    )
+    assert translations["Xây dựng API backend"] == "Build backend API"
+    assert failed == []
+
+
+def test_failed_translation_does_not_poison_cache(monkeypatch) -> None:
+    translation._CACHE.clear()
+    monkeypatch.setattr(translation, "_GOOGLE_COOLDOWN_UNTIL", 0.0)
+    monkeypatch.setattr(translation, "_google_translate_raw", lambda *args, **kwargs: None)
+    monkeypatch.setattr(translation, "_mymemory_translate_raw", lambda *args, **kwargs: None)
+
+    first, failed = translation.translate_texts_with_status(["Quản lý cơ sở dữ liệu"], "en")
+    assert first["Quản lý cơ sở dữ liệu"] == "Quản lý cơ sở dữ liệu"
+    assert failed == ["Quản lý cơ sở dữ liệu"]
+    assert ("en", "Quản lý cơ sở dữ liệu") not in translation._CACHE
+
+    # Once a provider recovers, retry should translate instead of returning stale untranslated cache
+    monkeypatch.setattr(
+        translation,
+        "_mymemory_translate_raw",
+        lambda text, target_lang, source_lang="auto", timeout=8.0: "Database management",
+    )
+    second, failed2 = translation.translate_texts_with_status(["Quản lý cơ sở dữ liệu"], "en")
+    assert second["Quản lý cơ sở dữ liệu"] == "Database management"
+    assert failed2 == []
+
+
+
 
